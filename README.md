@@ -97,6 +97,13 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `product-listing-writer` | Finished product listings ready to paste: titles, descriptions, bullets, specs, search terms and SEO fields for an online store and for marketplaces |
 | `product-truth-sheet` | One finished brand context file every writer and assistant starts from: products, buyers, their words, the difference from alternatives, the voice, what to say and never say |
 | `review-requests-and-replies` | A finished review ask kit (in person, text, email, card in the box, reminder) and a finished reply under every review, with a plain call on each |
+| `brand-voice-guide` | A finished brand voice guide: how the brand sounds, how it shifts by audience and channel, and what it never says, each rule shown as a write-this-not-that pair |
+| `claims-registry` | A brand's claims sheet in one table: claims it can use today with exact words and proof, claims that need proof first, and lines to avoid and why |
+| `comment-replies` | Finished replies to the comments on a brand's own social posts, one under each comment, with a plain call on each |
+| `creator-brief-pack` | A finished creator pack: a shortlist of creators who fit the buyer, a one-page brief per creator and a first message, with deal shape, rough price, disclosure and tracking |
+| `organic-social-plan` | An organic social plan with the posts written: platforms and their jobs, a weekly rhythm priced in hours, a daily reply routine, and two weeks of dated posts |
+| `pre-post-check` | A last-minute check of any finished piece against the product's facts: a plain call (send it, send with fixes, or hold) and the piece back, corrected |
+| `tiktok-shop-content-plan` | A dated run of TikTok Shop videos with the scripts written: product, format, first frame, spoken lines, on-screen text, caption and buy link, batched into filming sessions |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 

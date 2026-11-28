@@ -68,6 +68,8 @@ Take the facts one at a time, in this order, and stop at the first that applies.
    - a brand-level fact (a donation, a shipping policy, a certification the record lists) said of the brand, even where one product's record also mentions it;
    - the piece says the same as the record or less (the record says limited and out of stock; the piece says it sells through fast);
    - a body claim in the record's own words or weaker.
+
+   A match is only as right as the record. When a kept line says where an ingredient comes from or what the product does in the body, the row stays out of the table, and the reply carries one combined confirm line for all such lines: "The record supports <the claims, in a few words each>; confirm against the label." One line however many there are; never cut or reword the claim for this reason.
 3. **Wrong value.** The record for this product holds a different value for this fact. Replace it with the record's value. Quote those record words in the row; with no record words to quote, it is not wrong.
 4. **Belongs to another product.** True of a different product, not this one. Replace it with this product's value, or cut it if this product has none.
 5. **Said of a range where it varies.** The piece states it for a whole line, and the record shows it true for only some products in it (an ingredient list that fits only the 9g flavours). Add the record's limit ("in the 9g flavours"); do not cut. Never apply this to a brand-level fact.
@@ -108,7 +110,7 @@ Fix every failure before handing over. A fail is a fix in the reply, not a note.
 - **Never "send it" over a fault:** a line that breaks a check or a brand rule and is still in the piece means the call is not "send it".
 - **The count is right:** the number in the first line equals the fact rows. Post-check rows (a label, a banned word, a length cut) are listed, not counted.
 - **Clean is clean:** zero rows means "Send it: 0 facts wrong or unsupported", the whole piece word for word, no table. Confirm lines are not counted.
-- **Nothing added to the reply:** no caveat on a passed line, no extra confirm lines, no internal labels (pillar, audience or field names) in the piece.
+- **Nothing added to the reply:** no caveat on a passed line, no confirm lines beyond those step 8 allows, no internal labels (pillar, audience or field names) in the piece.
 - **Never a seal:** never call it approved, compliant, legal or verified. Say what it was checked against.
 
 **The call.** Send it: nothing changed. Send with fixes: the corrected piece fixes every fault and still makes the same point. Hold: a person's yes is needed, a rights problem words cannot fix, a date has passed with no new one, or the piece's main point rested on a fact that had to be cut.
@@ -118,7 +120,7 @@ Fix every failure before handing over. A fail is a fix in the reply, not a note.
 1. One line: the call and the count. "Send with fixes: 2 facts wrong, 1 not in the record." On hold, add the reason in the same line.
 2. The piece in full, ready to paste, labelled by channel when there are several.
 3. The table: | Words | What was wrong | What the record says |. "What was wrong" is one of: wrong value, belongs to another product (name it), not in the record, said of the whole range, body claim not backed, required line missing, or a post check by name.
-4. At most three lines of things only the customer can confirm (an offer is live, who posts it, a person's yes, two record values for one fact). With no record at all, the last line says: "Checked only against what you gave me." Add "not legal advice" when the piece touches health, money or disclosure.
+4. At most three lines of things only the customer can confirm (an offer is live, who posts it, a person's yes, two record values for one fact, the one combined label line for ingredient-source and body claims the record supports). With no record at all, the last line says: "Checked only against what you gave me." Add "not legal advice" when the piece touches health, money or disclosure.
 
 ## If a Jinn MCP connection is present
 
