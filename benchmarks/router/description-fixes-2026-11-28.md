@@ -2,7 +2,7 @@
 
 A skill-choice test of 884 requests recorded wrong first picks, and a reader of one-line job statements thought some skills were the same job. This file covers the 38 skills on those two lists. For each one it gives the old description, the new one and the pair it was fixed for. Only the frontmatter `description` changed; no skill body was touched.
 
-Each new description opens with what the customer gets and names its nearest neighbour as "For <job>, use <skill>." A script checked that both sides of every pair name each other and that every description is under 900 characters.
+Each new description names its nearest neighbour as "For <job>, use <skill>." Eleven openings were rewritten to lead with what the customer gets: brand-voice-checker, claim-provenance-checker, messaging-framework, product-truth-sheet, value-proposition, messaging-ab-tester, competitor-positioning-map, citability-checker, aeo-formatter, brand-messaging-audit and know-your-brand-dna. The other 27 already opened on what the customer gets, so their openings were kept and their trigger phrases left in place. A script checked that both sides of every pair name each other and that every description is under 900 characters.
 
 ## Per skill
 
@@ -14,9 +14,9 @@ Old (483 chars):
 
 > Decide what to post and on which day when several products or properties share one feed: a dated plan for a week, two weeks or a month, the single next post written ready to paste, or an audit of what has gone quiet. It remembers what already ran, so nothing gets pushed every day or forgotten for a month, and hands each plan slot to social-posts to write. Use when you need a rotation across things you sell, not one-off posts. Sharpest when connected to Jinn's Brand DNA over MCP.
 
-New (710 chars):
+New (701 chars):
 
-> Know which product to post about on which day when several products, offers, services or locations share one feed: a dated plan for a week, two weeks or a month with the right mix of promo and other posts, the single next post written ready to paste, or an audit of what has gone quiet. It remembers what already ran, so nothing gets pushed every day or forgotten for a month, and hands each plan slot to social-posts to write. Use when you need a rotation across things you sell, not one-off posts. For a dated calendar of one brand's content with nothing to rotate, use calendar-planner; for a social plan with the posts written, use organic-social-plan. Sharpest when connected to Jinn's Brand DNA over MCP.
+> Decide what to post and on which day when several products, offers, services or locations share one feed: a dated plan for a week, two weeks or a month with the right mix of promo and other posts, the single next post written ready to paste, or an audit of what has gone quiet. It remembers what already ran, so nothing gets pushed every day or forgotten for a month, and hands each plan slot to social-posts to write. Use when you need a rotation across things you sell, not one-off posts. For a dated calendar of one brand's content with nothing to rotate, use calendar-planner; for a social plan with the posts written, use organic-social-plan. Sharpest when connected to Jinn's Brand DNA over MCP.
 
 ### calendar-planner
 
@@ -74,9 +74,9 @@ Old (817 chars):
 
 > Check any finished piece in the last minute before it goes out (an email, a product listing, a page, ads, a reply to a customer, a sell sheet, social posts): every fact is looked up against the product it belongs to, and you get a plain call (send it, send with fixes, or hold) with the count of facts that were wrong or unsupported, the full piece ready to paste with every line that passed left word for word, and a short table of what changed. On a social post it also applies the brand's own formatting, voice and banned words, checks the call to action fits the audience, cuts implied body effects and keeps the post selling, and checks the first screen, the #ad label, rights and length. Use after any writing skill, when the piece is done, not to write it. Sharpest when connected to Jinn's Brand DNA over MCP.
 
-New (891 chars):
+New (881 chars):
 
-> Know the facts are right before it goes out: any finished piece (an email, a product listing, a page, ads, a reply to a customer, a sell sheet, social posts) has every fact looked up against its product, and you get a plain call (send it, send with fixes, or hold) with the count of facts wrong or unsupported, the full piece ready to paste with every passing line left word for word, and a table of what changed. On a social post it also applies the brand's formatting, voice and banned-word rules, cuts implied body effects, and checks the call to action, first screen, #ad label, rights and length. Use after any writing skill, when the piece is done. For a red-line against your voice and rules, use brand-guardrails-review; for AI tells, use brand-voice-checker; for strategy claims sorted by evidence, use claim-provenance-checker. Sharpest when connected to Jinn's Brand DNA over MCP.
+> Check any finished piece in the last minute before it goes out (an email, a product listing, a page, ads, a reply to a customer, a sell sheet, social posts): every fact is looked up against the product it belongs to, and you get a plain call (send it, send with fixes, or hold) with the count of facts that were wrong or unsupported, the piece ready to paste with every line that passed left word for word, and a table of what changed. On a social post it also applies the brand's formatting, voice and banned words, cuts implied body effects and keeps the post selling, and checks the call to action, first screen, #ad label, rights and length. Use when the piece is done. For a red-line against voice and rules, use brand-guardrails-review; for AI tells, brand-voice-checker; for claims by evidence, claim-provenance-checker. Sharpest when connected to Jinn's Brand DNA over MCP.
 
 ### brand-voice-checker
 
@@ -110,9 +110,9 @@ Old (397 chars):
 
 > Write a finished messaging framework for a brand or product: main message, three supporting points with proof, the line against the alternative, a block per main audience, the voice, how it flexes by channel, objections answered, and tagline, pitch and boilerplate. Use when a team needs one set of words every page, pitch and post draws from. Sharpest when connected to Jinn's Brand DNA over MCP.
 
-New (656 chars):
+New (593 chars):
 
-> One set of words every page, pitch and post draws from: a finished messaging framework for a brand or product with the main message, three supporting points with proof, the line against the alternative, a block per main audience, the voice, how it flexes by channel, objections answered, and tagline, pitch and boilerplate. Use when a team needs one source of words, or the site, deck and posts all describe you differently. For a brand file of products, buyers and proof that writers start from, use product-truth-sheet; for value statements per channel once positioning is set, use value-proposition. Sharpest when connected to Jinn's Brand DNA over MCP.
+> The complete messaging framework a team can use today, for a brand or product: main message, three supporting points with proof, the line against the alternative, a block per main audience, the voice, how it flexes by channel, objections answered, and tagline, pitch and boilerplate. Use when a team needs one set of words every page, pitch and post draws from. For a brand file of products, buyers and proof that writers start from, use product-truth-sheet; for value statements per channel once positioning is set, use value-proposition. Sharpest when connected to Jinn's Brand DNA over MCP.
 
 ### product-truth-sheet
 
@@ -134,9 +134,9 @@ Old (371 chars):
 
 > Write finished value proposition statements from one positioning, told to each customer group, buyer or channel (homepage, online store, marketplace listing, shelf tag, email, ad, sales or wholesale pitch), complete and ready to paste. Use when the positioning is set and each audience or channel needs its own words. Sharpest when connected to Jinn's Brand DNA over MCP.
 
-New (597 chars):
+New (588 chars):
 
-> Your settled positioning said for each place it shows up: finished value proposition statements told to each customer group, buyer or channel (homepage, online store, marketplace listing, shelf tag, email, ad, sales or wholesale pitch), complete and ready to paste. Use when the positioning is set and each audience or channel needs its own words. For the whole messaging framework, use messaging-framework; for the brand file writers start from, use product-truth-sheet; for versions built to test against each other, use messaging-ab-tester. Sharpest when connected to Jinn's Brand DNA over MCP.
+> Finished value statements a marketer can paste or hand to a rep today: one positioning told to each customer group, buyer or channel (homepage, online store, marketplace listing, shelf tag, email, ad, sales or wholesale pitch), complete and ready to paste. Use when the positioning is set and each audience or channel needs its own words. For the whole messaging framework, use messaging-framework; for the brand file writers start from, use product-truth-sheet; for versions built to test against each other, use messaging-ab-tester. Sharpest when connected to Jinn's Brand DNA over MCP.
 
 ### messaging-ab-tester
 
@@ -266,9 +266,9 @@ Old (563 chars):
 
 > Write a finished SEO content brief a writer can draft from today: which page to write or update for a search term, what the searcher wants, what the pages ranking now cover and miss, the angle that beats them, title and meta description with character counts, a heading-by-heading outline with word targets, internal links and the sources read. One keyword or a batch of up to 20, ranked. Uses web search only, never invented search volumes. Use when deciding what to write to rank and handing it to a writer. Sharpest when connected to Jinn's Brand DNA over MCP.
 
-New (677 chars):
+New (642 chars):
 
-> Write a finished SEO content brief a writer can draft from today, for each search term you want traffic from: which page to write or update, what the searcher wants, what the pages ranking now cover and miss, the angle that beats them, title and meta description with character counts, a heading-by-heading outline with word targets, internal links and the sources read. One keyword or a batch of up to 20, ranked. Uses web search only, never invented search volumes. Use when deciding what to write to rank and handing it to a writer. For rewriting a page that already exists so AI answers can quote it, use aeo-formatter. Sharpest when connected to Jinn's Brand DNA over MCP.
+> Write a finished SEO content brief per search term that a writer can draft from today: which page to write or update, what the searcher wants, what the pages ranking now cover and miss, the angle that beats them, title and meta description with character counts, a heading-by-heading outline with word targets, internal links and the sources read. One keyword or a batch of up to 20, ranked. Uses web search only, never invented search volumes. Use when deciding what to write to rank and handing it to a writer. For rewriting a page that already exists for AI answers, use aeo-formatter. Sharpest when connected to Jinn's Brand DNA over MCP.
 
 ### agent-access-checker
 
@@ -314,9 +314,9 @@ Old (344 chars):
 
 > Paste an existing page (or URL) for a rewrite built for answer-engine extraction: answer-first sections, definition blocks, sourced claims, schema recs. Retrofits a page for AI citation — not scoring (citability-checker), a manifest (llms-txt-generator), or new content (seo-content-brief). Sharpest when connected to Jinn's Brand DNA over MCP.
 
-New (436 chars):
+New (393 chars):
 
-> Your existing page (or URL) rewritten for answer-engine extraction, so AI assistants can lift and cite it: answer-first sections, definition blocks, sourced claims, schema recs. Retrofits a page for AI citation, not a manifest (llms-txt-generator). For a score of how quotable a page is, use citability-checker; for a brief for a page that does not exist yet, use seo-content-brief. Sharpest when connected to Jinn's Brand DNA over MCP.
+> Your existing page (or URL) rewritten for answer-engine extraction: answer-first sections, definition blocks, sourced claims, schema recs. Retrofits a page for AI citation, not a manifest (llms-txt-generator). For a score of how quotable a page is, use citability-checker; to plan a new page that does not exist yet, use seo-content-brief. Sharpest when connected to Jinn's Brand DNA over MCP.
 
 ### positioning-audit
 
@@ -474,21 +474,30 @@ Each wrong first pick was read against both skills' descriptions and bodies. Whe
 | p51 | `prompts.jsonl` | `hook-and-lede-writer` and `video-ad-plan` added to acceptable | The ad-copy-variants body never mentions hooks; on TikTok it writes the one ad text line. `hook-and-lede-writer` writes "a video's spoken first line", and `video-ad-plan` writes "the hook with variants to test". Both are fair answers for "TikTok ad hooks". |
 | b228 | `prompts-blind.jsonl` | `video-ad-plan` added to acceptable | A promo video is usually an ad. `video-ad-plan` hands an editor the script, shot list and sound for each ad, which is a fair answer to a scene-by-scene outline for an editor. `storyboard-from-dna` stays the expected skill. |
 | h04 | `prompts-hard.jsonl` | `pre-post-check` added to acceptable | The draft is a social post about to be published. Step 6 of `pre-post-check` applies the brand's formatting, voice and banned-word rules to exactly that case, so it is a fair second. `brand-guardrails-review` stays the expected skill because the ask is about voice. |
+| p30 | `prompts.jsonl` | `pre-post-check` added to acceptable | The same request as h04, a draft LinkedIn post checked against the voice before publishing, so it gets the same ruling. |
 | h388 | `prompts-hard.jsonl` | `pre-post-check` added to acceptable | A finished Reel caption and cover, with on-brand wording and allowed claims: `pre-post-check` checks every word on the image, the brand's banned words, and body-effect claims on a social post. |
 
 Wrong picks put down to the description and fixed there, with the test line left alone: p105 (`storyboard-from-dna` did not say video only), p181 and p220 (`product-truth-sheet` opened on "write a brand down once", which collides with "one source of words" and per-channel statements), h197 (`value-proposition` did not hand test versions to `messaging-ab-tester`), and h404 (`product-launch-playbook` did not hand dated content slots with an hours check to `calendar-planner`; that skill's own "try this" example is almost the same request).
 
-**h110 is not explained.** The description already said "a batch of up to 20, ranked", and the request ("eight search terms … rank them and write a brief for each") matches it. The opening now says "for each search term you want traffic from". Only a re-run would show whether a no-pick still happens; the benchmark was not run.
+**h110 is not explained.** The description already said "a batch of up to 20, ranked", and the request ("eight search terms … rank them and write a brief for each") matches it. The opening now says "a brief per search term" and the description names aeo-formatter as its neighbour. Only a re-run would show whether a no-pick still happens; the benchmark was not run.
 
 h288 (`comment-replies` picked as `peanut-gallery:linkedin-comments`, a skill outside this catalog) is outside the brief and was left alone.
 
 ## Merge candidates
 
-No pair is the same job across the board. Read side by side, every same-job pair produces a different deliverable for the same request: reach vs understanding, score vs rewrite, readback vs wiring, teardown per ad vs one brief, a rep's card vs a research profile, a standing doc vs a launch brief.
+No pair is the same job across the board. The Deliverable and "Not this skill" lines were compared for every pair, and the ask tables for agent-access-checker and agent-readiness-checker, brand-context-injector and know-your-brand-dna, launch-positioning and positioning-one-pager, the brand-voice-guide, brand-story and product-truth-sheet trio, and brand-guardrails-review and pre-post-check. On that reading every same-job pair produces a different deliverable for the same request: reach vs understanding, score vs rewrite, readback vs wiring, teardown per ad vs one brief, a rep's card vs a research profile, a standing doc vs a launch brief, how the brand sounds vs creating the brand vs writing down the brand that exists.
 
 One overlap only applies to one kind of piece: **`brand-guardrails-review` and `pre-post-check` on a finished social post.** For "check this caption before it posts", both return a verdict, the clean copy in full and a table of changes. Both apply the brand's banned words and voice rules, and both deal with claims. What differs is the lens: `pre-post-check` checks facts against the product record, while `brand-guardrails-review` checks against voice and strategy rules. On long copy and on pieces other than social posts they stay distinct. Worth a decision: either take the voice and banned-word step out of `pre-post-check` step 6 and hand it to `brand-guardrails-review`, or say plainly that `pre-post-check` is the one last-minute check for social posts. Both skills were left as they are.
 
 The next-closest pair, `launch-positioning` and `positioning-one-pager`, is not a merge candidate. Their ask tables produce different pages: launch directions, wedge and enemy in one, alternatives credited fairly with a revisit date in the other.
+
+## Sibling lines checked
+
+Every line with the same pair and shape was checked so that the file does not contradict itself. Lines with `brand-guardrails-review` and `pre-post-check` on a social post now allow both (h162 and p198 already did). h229 (a landing page) and h230 (an ad set judged against brand rules) keep `pre-post-check` rejected, because the overlap applies only to social posts. Rotation lines where the products really do share one feed (h325, h326) keep `calendar-planner` rejected, and calendar lines built from one positioning line (p77, h27) keep `content-rotation` rejected. Market-map lines with no rivals named (p108, p132, h333, h334) and positioning-map lines with named rivals (p133, h335, h336) already agree with the p29 ruling.
+
+## Not updated
+
+The "states it" columns and header counts in `close-pairs.md` are now out of date for these 38 skills and were left alone. The benchmark was not re-run.
 
 ## Note on where the neighbour clause sits
 

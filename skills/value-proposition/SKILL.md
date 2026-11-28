@@ -1,6 +1,6 @@
 ---
 name: value-proposition
-description: "Your settled positioning said for each place it shows up: finished value proposition statements told to each customer group, buyer or channel (homepage, online store, marketplace listing, shelf tag, email, ad, sales or wholesale pitch), complete and ready to paste. Use when the positioning is set and each audience or channel needs its own words. For the whole messaging framework, use messaging-framework; for the brand file writers start from, use product-truth-sheet; for versions built to test against each other, use messaging-ab-tester. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Finished value statements a marketer can paste or hand to a rep today: one positioning told to each customer group, buyer or channel (homepage, online store, marketplace listing, shelf tag, email, ad, sales or wholesale pitch), complete and ready to paste. Use when the positioning is set and each audience or channel needs its own words. For the whole messaging framework, use messaging-framework; for the brand file writers start from, use product-truth-sheet; for versions built to test against each other, use messaging-ab-tester. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Value Proposition
