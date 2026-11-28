@@ -11,9 +11,11 @@ Works in full with no Jinn connection: write from the positioning, product facts
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: building the positioning itself (`launch-positioning`, `positioning-one-pager`), the full message and pillars (`messaging-framework`), a whole landing page (`landing-page-copy`), a counted ad set (`ad-copy-variants`), auditing messaging that exists (`positioning-audit`).
+Not this skill: building the positioning itself (`launch-positioning`, `positioning-one-pager`), a whole landing page (`landing-page-copy`), a counted ad set (`ad-copy-variants`), auditing messaging that exists (`positioning-audit`).
 
-## 1. Pull the whole record first
+## Procedure
+
+### 1. Pull the whole record first
 
 Before writing a word, gather every fact that bears on the ask. Connected: read the tool list and call each of these when listed, in order: `get_token_context` (the slug), `get_brand_dna_public` with `{ "slug" }`, `brief_task` with `{ "slug", "task": "<the ask>", "format": "value proposition statements", "audience": "<the groups or channels>" }`, `get_brand_products({ slug })`, `get_brand_guidelines({ slug })`, and `search_assets` when a statement goes on a page or ad. Take:
 
@@ -24,19 +26,19 @@ Before writing a word, gather every fact that bears on the ask. Connected: read 
 
 Not connected: take the same four from what the customer pasted, and write; ask nothing first.
 
-## 2. Write it in full
+### 2. Write it in full
 
 Do the job exactly as fully as a good assistant with that record would, using everything in it that bears on the ask: the brand's positioning line, its real numbers, the benefits it supports, its voice. Each statement says who it is for, what they get in their words, and the fact that makes it true, in a voice a person would enjoy reading. The answer is never shorter, less specific or less finished than the record alone would give. Where the customer named audiences, a format, a length or a tone, follow it exactly: their limit wins over fullness, and you count words before handing over.
 
 Never invent: a fact not in the record or the customer's message is left out or put on the check list, never written into the work as a blank, a bracket or a guess. When the record gives one figure two ways, use the named product's own figure or the range the brand states, and list it to check.
 
-## 3. What an expert would not miss
+### 3. What an expert would not miss
 
 - **One positioning, a different way in for each reader.** Every statement carries the positioning's promise and keeps the customer's own key phrase; none promises more. No two are the same sentence with the audience swapped: lead with what that reader weighs (a shopper the moment of use, a parent what they can defend, a stocking buyer why it sells again and what it needs on shelf, a payer cost and time) in the channel's register (a shelf tag is read in a glance, a listing leads with what people search for, a buyer email makes the case, an ad leads with the hook).
 - **Say the benefit the record supports, in its approved words.** Dropping a supported benefit makes the copy flat; stating it more strongly than the record allows makes it unusable. Use the softened wording the product notes give, and put each required disclaimer once, word for word, at the foot. When the customer asks for soft claims, sell on taste, ingredients, figures and the moment of use.
 - **A value statement is the reason to choose it, not the catalogue.** Prices, subscription terms, discounts, pack counts and lists of flavours or variants stay out of the statement itself; a store or listing channel may carry them on a separate offer line under it. Name a variant only when it makes the point, never one the record says is out of stock.
 
-## 4. Hand it over
+### 4. Hand it over
 
 The work first, each piece headed by its audience or channel in plain words, with no internal labels (pillar, tribe, wedge). Then one line on any choice made where the ask was silent. Then **Check before you use this**, at most five lines, one fact each: a figure the record gives two ways, a claim that needs its approved wording, an audience you assumed. No method, no scores, no closing question. Every rule here still applies after a follow-up.
 

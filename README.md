@@ -104,6 +104,13 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `organic-social-plan` | An organic social plan with the posts written: platforms and their jobs, a weekly rhythm priced in hours, a daily reply routine, and two weeks of dated posts |
 | `pre-post-check` | A last-minute check of any finished piece against the product's facts: a plain call (send it, send with fixes, or hold) and the piece back, corrected |
 | `tiktok-shop-content-plan` | A dated run of TikTok Shop videos with the scripts written: product, format, first frame, spoken lines, on-screen text, caption and buy link, batched into filming sessions |
+| `brand-story` | A brand's identity and story as one finished foundation document: the brand in one line, the About page, a short bio, how it sounds and how it looks as rules a designer can follow |
+| `content-strategy` | What a brand should publish and in what order: three to five themes tied to what it sells, a ranked topic list with the reason for the order, and what to update or stop |
+| `ideal-customer-profile` | A finished ideal customer profile: a one-line definition to qualify against, how to recognise one, who buys and who uses, what starts their search and their pains ranked |
+| `landing-page-copy` | Finished copy for a page on your own site, every section written out: a landing page, product page, homepage, pricing page, about page, a hero alone, or a rewrite |
+| `positioning-audit` | A plain verdict on whether a brand's positioning works, the one cause behind the trouble with the line that shows it, and the rewrite when it does not |
+| `sales-collateral-set` | A matched sales set a team can send today: a one-pager, a slide-by-slide deck outline with speaker notes, and a leave-behind, with one story through all three |
+| `value-proposition` | Finished value proposition statements from one positioning, told to each customer group, buyer or channel, ready to paste |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 

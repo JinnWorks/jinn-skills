@@ -11,7 +11,7 @@ Works in full with no Jinn connection: the user describes the business (or paste
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: a full voice guide with tone by channel and audience (`brand-voice-guide`), what the brand says message by message (`messaging-framework`), a standing positioning reference against named alternatives (`positioning-one-pager`), positioning for one launch (`launch-positioning`), reading an existing record back (`know-your-brand-dna`), a customer's win turned into proof (`customer-story-builder`), a designed page or deck in the look (`on-brand-artifact-builder`).
+Not this skill: a full voice guide with tone by channel and audience (`brand-voice-guide`), a standing positioning reference against named alternatives (`positioning-one-pager`), positioning for one launch (`launch-positioning`), reading an existing record back (`know-your-brand-dna`), a customer's win turned into proof (`customer-story-builder`), a designed page or deck in the look (`on-brand-artifact-builder`).
 
 ## Procedure (standalone — no Jinn connection needed)
 
@@ -150,7 +150,6 @@ You can describe a business in a few lines and get back its whole brand in one d
 ## Compounds with
 
 - `brand-voice-guide` — take the compact voice here into a full guide with tone by channel and audience.
-- `messaging-framework` — turn the brand line and story into what to say, message by message.
 - `on-brand-artifact-builder` — put the look to work in a finished page, deck or one-pager.
 
 ---
