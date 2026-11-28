@@ -6,7 +6,7 @@ Two skills a customer could confuse, the one-line difference in the customer's w
 - **Hard lines** = lines in `prompts-hard.jsonl` whose expected skill is the left (or right) skill and that name the other in `rejected_skills` or `acceptable_secondary_skills`.
 - Built 2026-11-28 against the 85 skills under `skills/`.
 
-104 pairs. Neither description states the difference: 54. At least one description does not: 100.
+110 pairs. Neither description states the difference: 55. At least one description does not: 104.
 
 | # | Skill A | Skill B | The difference, in the customer's words | A states it | B states it | Hard lines A→B / B→A |
 |---|---------|---------|------------------------------------------|-------------|-------------|----------------------|
@@ -96,27 +96,33 @@ Two skills a customer could confuse, the one-line difference in the customer's w
 | 84 | `launch-readiness-scorecard` | `product-launch-playbook` | Grade the launch plan I have, or write the plan. | yes | no | 2 / 2 |
 | 85 | `agent-access-checker` | `agent-readiness-checker` | Can AI crawlers reach the site, or do they understand it once in. | no | yes | 2 / 2 |
 | 86 | `video-hook-analyzer` | `hook-and-lede-writer` | Grade a video's opening seconds, or write ranked openings for a piece. | no | no | 2 / 2 |
-| 87 | `content-atomizer` | `social-posts` | Cut one long piece into posts, or write new posts from an idea. | yes | yes | 2 / 2 |
+| 87 | `content-atomizer` | `social-posts` | Cut one long piece into posts, or write new posts from an idea. | yes | yes | 2 / 3 |
 | 88 | `brand-voice-checker` | `brand-guardrails-review` | Does it sound like AI, or does it break our brand rules. | yes | no | 2 / 2 |
 | 89 | `know-your-brand-dna` | `brand-context-injector` | Read back what Jinn knows about us, or wire it into a project for every session. | no | yes | 2 / 2 |
 | 90 | `sales-collateral-set` | `on-brand-artifact-builder` | The words for a sales set, or a built HTML deck. | no | no | 2 / 2 |
 | 91 | `ai-visibility-snapshot` | `brand-fact-checker` | Do AI assistants name us when buyers ask, or are the facts they state about us right. | no | no | 2 / 2 |
 | 92 | `community-value-planner` | `social-listening-brief` | Where to take part and help, or what is getting engagement this week. | no | no | 2 / 2 |
 | 93 | `launch-positioning` | `positioning-one-pager` | Positioning for a launch, or the standing reference doc. | no | yes | 2 / 2 |
-| 94 | `product-launch-playbook` | `launch-positioning` | The dated plan in order, or what the launch stands for. | no | no | 1 / 1 |
-| 95 | `launch-positioning` | `campaign-brief` | What it stands for and how it wins, or the one-page brief creative is built from. | no | no | 1 / 1 |
-| 96 | `brand-guardrails-review` | `brand-messaging-audit` | Red-line one draft before it ships, or score the copy already live. | no | no | 1 / 1 |
-| 97 | `social-posts` | `content-rotation` | Write the posts, or decide which product gets which day. | no | yes | 1 / 1 |
-| 98 | `competitor-positioning-map` | `battlecard-generator` | Where everyone sits in the market, or how to win a deal against one rival. | no | no | 1 / 1 |
-| 99 | `customer-story-builder` | `buyer-persona-generator` | Proof from a real customer, or invented buyer profiles. | no | no | 1 / 1 |
-| 100 | `email-sequence` | `outbound-message-writer` | Emails to people on our list, or cold messages to strangers. | no | no | 1 / 1 |
-| 101 | `messaging-ab-tester` | `ad-copy-variants` | Message bets with hypotheses and a test plan, or loadable ad copy for one platform. | no | no | 1 / 1 |
-| 102 | `citability-checker` | `claim-provenance-checker` | Would an AI answer quote it, or can we prove the claims. | yes | no | 1 / 1 |
-| 103 | `ai-visibility-snapshot` | `citation-source-mapper` | Do we get named, or which sites the answers come from. | no | yes | 1 / 1 |
-| 104 | `topical-authority-mapper` | `calendar-planner` | Which topic clusters to build, or one month's dated plan. | yes | no | 2 / 1 |
+| 94 | `ugc-script-writer` | `video-hook-analyzer` | Write a new creator script, or grade the opening of one that exists. | yes | no | 2 / 2 |
+| 95 | `creative-contrast-qa` | `brand-guardrails-review` | Can the words on the finished image be read, or do they break our brand rules. | yes | no | 2 / 2 |
+| 96 | `shoot-brief-builder` | `swipe-brief-builder` | A brief for a photo shoot, or one ad brief built from three reference ads. | no | no | 2 / 2 |
+| 97 | `market-map-lite` | `competitor-profiler` | Who is in the whole space, or everything about one rival. | yes | yes | 2 / 2 |
+| 98 | `static-ad-concepts` | `ad-teardown` | Make new image ads, or take apart ads that already exist. | yes | yes | 2 / 2 |
+| 99 | `tiktok-shop-content-plan` | `calendar-planner` | Shoppable TikTok videos with the scripts, or dated slots across every platform. | yes | no | 2 / 2 |
+| 100 | `product-launch-playbook` | `launch-positioning` | The dated plan in order, or what the launch stands for. | no | no | 1 / 1 |
+| 101 | `launch-positioning` | `campaign-brief` | What it stands for and how it wins, or the one-page brief creative is built from. | no | no | 1 / 1 |
+| 102 | `brand-guardrails-review` | `brand-messaging-audit` | Red-line one draft before it ships, or score the copy already live. | no | no | 1 / 1 |
+| 103 | `social-posts` | `content-rotation` | Write the posts, or decide which product gets which day. | no | yes | 1 / 1 |
+| 104 | `competitor-positioning-map` | `battlecard-generator` | Where everyone sits in the market, or how to win a deal against one rival. | no | no | 1 / 1 |
+| 105 | `customer-story-builder` | `buyer-persona-generator` | Proof from a real customer, or invented buyer profiles. | no | no | 1 / 1 |
+| 106 | `email-sequence` | `outbound-message-writer` | Emails to people on our list, or cold messages to strangers. | no | no | 1 / 1 |
+| 107 | `messaging-ab-tester` | `ad-copy-variants` | Message bets with hypotheses and a test plan, or loadable ad copy for one platform. | no | no | 1 / 1 |
+| 108 | `citability-checker` | `claim-provenance-checker` | Would an AI answer quote it, or can we prove the claims. | yes | no | 1 / 1 |
+| 109 | `ai-visibility-snapshot` | `citation-source-mapper` | Do we get named, or which sites the answers come from. | no | yes | 1 / 1 |
+| 110 | `topical-authority-mapper` | `calendar-planner` | Which topic clusters to build, or one month's dated plan. | yes | no | 2 / 1 |
 
 ## Pairs left out on purpose
 
-The hard tier already had one direction of these; the reverse was not added because no realistic request would send it the wrong way without being contrived: `competitor-positioning-map` → `launch-positioning`, `topic-gap-analyzer` → `competitor-positioning-map` and `citation-source-mapper`, `programmatic-seo-planner` → `competitor-positioning-map`, `hook-and-lede-writer` → `campaign-brief`, `messaging-ab-tester` → `launch-positioning`, `seo-content-brief` → `campaign-brief` and `social-posts`, `outbound-message-writer` → `social-posts`, `ai-visibility-snapshot` → `community-value-planner`, `citability-checker` → `seo-content-brief`.
+The hard tier already had one direction of these; the reverse was not added because no realistic request would send it the wrong way without being contrived: `competitor-positioning-map` → `launch-positioning`, `topic-gap-analyzer` → `competitor-positioning-map` and `citation-source-mapper`, `programmatic-seo-planner` → `competitor-positioning-map`, `hook-and-lede-writer` → `campaign-brief`, `messaging-ab-tester` → `launch-positioning`, `seo-content-brief` → `campaign-brief` and `social-posts`, `outbound-message-writer` → `social-posts`, `ai-visibility-snapshot` → `community-value-planner`, `citability-checker` → `seo-content-brief`, `topic-gap-analyzer` → `seo-content-brief`.
 
 Two honest-overlap requests carry the sibling as an acceptable second instead of a rejection, so those directions have one rejected line rather than two: a verdict on a launch one-liner (`launch-positioning`, with `positioning-audit` acceptable) and product questions asked in TikTok comments (`comment-replies`, with `product-answers` acceptable).
