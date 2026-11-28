@@ -75,7 +75,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Tone fits:** no joke under a complaint, a worry or a loss; no pitch under a problem; no cheer under a safety question.
 - **Light stays light:** praise, emoji and giveaway replies carry no facts and no product points.
 - **No two alike:** opener, closer and shape differ from reply to reply. If the batch reads like one reply pasted several times, rewrite the weakest.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("Great question!", "Thanks for sharing!", "We appreciate your feedback", "Thanks for letting us know", "We're so sorry for any inconvenience", "Stay tuned").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("Great question!", "Thanks for sharing!", "We appreciate your feedback", "Thanks for letting us know", "We're so sorry for any inconvenience", "Stay tuned"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 - **Written-by-a-person tells:** no restating the comment back, no "it's not X, it's Y", no emoji as bullets, no em dashes unless the brand's own writing uses them.
 - **Any brand could post it:** if a competitor's account could post the reply unchanged, put back the specific only this brand has.
 - **No internal labels:** no pillar, audience or angle names in the text to paste; the call labels sit outside it.

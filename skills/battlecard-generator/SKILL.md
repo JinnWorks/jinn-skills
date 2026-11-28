@@ -82,7 +82,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Any rival or any brand could be on it:** put another rival's name on the card, then another brand's name on our side. If a win line, early question or reply still reads true, rewrite it with a fact only this rival or only our product has.
 - **Replies have three parts:** each concedes a specific true thing, pivots to one concrete fact of ours and ends with one question back. A reply missing a part, or with no fact of ours, fails. No early question names the rival.
 - **No mockery,** no guesses about the rival's motives, no named people at the rival.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("best-in-class", "game-changing", "seamless", "robust", "industry-leading", "unlock").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("best-in-class", "game-changing", "seamless", "robust", "industry-leading", "unlock"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Source match:** every number, name, verb and superlative matches its source. "Can cut" is not "cuts". No "best", "only" or "#1" without a named source.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's own writing uses them. Every reply reads as something a person would say aloud.
 - **No internal labels:** no pillar, tribe, wedge or field name anywhere on the card.

@@ -81,7 +81,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Each fact on its own product:** every figure, price and ingredient sits with the product whose label or record holds it.
 - **Counts are counted:** any number of products, flavours or places you state matches the names you listed.
 - **Limits kept:** "may help" is not "helps"; "up to 30%" is not "30%"; a label's words are not upgraded.
-- **Banned words:** none of the brand's avoid-list in a Use now line or a line to paste.
+- **Banned words:** none of the brand's avoid-list in a Use now line or a line to paste. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the check list, outside its line limit.
 - **No caution inside the work:** no "(unconfirmed)" tags, no disclaimer repeated per row, no notes on method. Caution lives in the check list only.
 - **Stands alone:** no chat references, codes, field names or internal labels (pillar, tribe, record) in the sheet.
 - **Any brand could have it:** a row with no fact, product or source from this brand is rewritten or cut.

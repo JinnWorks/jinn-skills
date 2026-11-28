@@ -74,7 +74,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Every video slot names who shoots it.** An unnamed one is listed in the note.
 - **Hours counted:** each week's hours summed from the effort per slot, the verdict stated, and when over, the trimmed plan is the one delivered.
 - **No internal labels:** themes, series names and angles are plain words a writer would use; no record field, pillar or audience-group names.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("value content", "engagement post", "game-changing", "thought leadership").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("value content", "engagement post", "game-changing", "thought leadership"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Written-by-a-person tells:** angles, series names and the note carry no "it's not X, it's Y" reveals, no self-answered questions, no stock phrases and no em dashes unless the brand's own writing uses them.
 - **Any brand could run it:** if a competitor could run the themes unchanged, put back the specific only this brand has.
 - **Source match:** every date, name and number, in the calendar and the note, matches its source. A count (hours, slots, products, records) passes only when you counted each item one by one; otherwise name the items or give no number.

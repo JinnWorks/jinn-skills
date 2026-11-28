@@ -94,7 +94,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Rewrites keep what worked:** every change to a page you were handed has a reason; revert any you cannot give one for.
 - **No method on show:** no diagnosis, framework, awareness level, pillar, tribe or angle name on the page or in the reply.
 - **No invented links or contacts:** web addresses, phone numbers and emails come from the user or the record, or are step 5's placeholders.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("seamless", "unlock", "elevate", "game-changing", "revolutionary", "say goodbye to", "look no further"). No "best", "only" or "#1" without a named source. No exclamation marks unless the brand uses them.
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("seamless", "unlock", "elevate", "game-changing", "revolutionary", "say goodbye to", "look no further"). No "best", "only" or "#1" without a named source. No exclamation marks unless the brand uses them. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the check list, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no lists of what it does not need (name a real absence once, near the button), no colon or question reveals ("The result? …"), no stock openers ("Whether you're"), no em dashes in headlines or buttons.
 - **The brand's own formatting wins:** casing, emoji and style follow the brand's rules or samples over your defaults.
 

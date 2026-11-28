@@ -95,7 +95,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Any brand could get this plan:** if a step reads the same for another brand, put back their specifics.
 - **Real skills only:** every skill named is in the table in step 6.
 - **Order holds:** no writing that leans on an unsettled edge or unchecked proof; no grading before the draft.
-- **Banned words:** none of the user's or the record's avoid-list, and none of the usual filler ("holistic", "synergy", "leverage", "omnichannel", "unlock", "move the needle").
+- **Banned words:** none of the user's or the record's avoid-list, and none of the usual filler ("holistic", "synergy", "leverage", "omnichannel", "unlock", "move the needle"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the check list, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's own writing uses them.
 - **Source match, and the brand's formatting wins:** every number, price, offer and verb in a draft matches its source ("may help" is not "fixes"), and the brand's casing and formatting rule every line meant for customers.
 - **Ends decided:** the last line of the plan is the check list, not a question.

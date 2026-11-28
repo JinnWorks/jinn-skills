@@ -83,7 +83,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **No internal labels:** no "wildcard", source names, scores, idea numbers, tribe or pillar names in the answer.
 - **Ends decided:** the answer names the two to start and its last line is not a question or a menu of options.
 - **Short note:** count the lines after "Start with" and the cut line. More than three fails; cut lines that are not a warning.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "leverage", "synergy", "growth hacks").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "leverage", "synergy", "growth hacks"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 - **Source match:** every number, name, verb and superlative matches its source. "Could bring" is not "brings".
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no emoji as bullets, no em dashes unless the brand's own writing uses them.
 - **The brand's own formatting wins:** the lead lines follow the brand's casing and style.

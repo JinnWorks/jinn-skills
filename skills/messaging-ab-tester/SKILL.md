@@ -97,7 +97,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Next steps are actions:** what to do now and what to test next each name who gets what, where and when (send the winner to the people who had none, post each version on the same weekday and hour). A label for a method ("directional comparison", "stricter test") in place of the action fails.
 - **No winner off thin data:** no "won", "best" or "clear winner" unless the size and the bar were both met.
 - **No internal labels or working:** the bet's name sits above the text to paste, never inside it. No z, p-value, "the bar", "pooled", "significant" or formula in the answer unless the user used the word; a range reads "between X and Y points".
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "revolutionary", "don't miss out").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "revolutionary", "don't miss out"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 - **Source match:** every fact in a version matches its source. "May help" is not "fixes".
 - **Any brand could have sent it:** read each line in the pool with a competitor's name on it. If it still works, rewrite it around a product fact, a detail or a word only this brand has.
 - **Written-by-a-person tells:** no fake "Re:", no all caps, no stacked punctuation, no "it's not X, it's Y" reveals, no em dashes unless the brand's own writing uses them.

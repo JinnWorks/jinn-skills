@@ -84,7 +84,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Price findable:** price, or its marked slot, has its own line or slide.
 - **No internal labels:** no spine, pillar, tribe, persona or angle name in the copy.
 - **Disclaimers in their place:** a required disclaimer goes word for word as one line at the foot of the piece that makes the claim it covers, otherwise in the hand-over note.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("all-in-one", "seamless", "unlock", "best-in-class", "revolutionary", "game-changing").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("all-in-one", "seamless", "unlock", "best-in-class", "revolutionary", "game-changing"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no stacked three-word slogans, no em dashes unless the brand's own writing uses them.
 - **Any brand could send it:** if a competitor could send it with their name swapped in, put back the specific only this product has.
 - **Source match:** every number, name, verb and superlative matches its source. "Can reduce" is not "reduces".

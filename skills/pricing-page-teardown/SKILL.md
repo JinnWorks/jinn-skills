@@ -73,7 +73,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Not seen means said, only after trying:** a price, code or term is called not seen only after the step 1 pages and a second way were tried. Anything still unread is named, not guessed.
 - **Fixes are one change each, written out:** each finding ends in one concrete change, with the exact new words, name or number. "Rename it" or "consider testing" without the new version fails. Exact new words never fill a contact, link or term the page and user did not give; that slot stays a named blank.
 - **No method in the answer:** no lens names as headings, no feature-or-capacity table of every row, no list of lenses that found nothing.
-- **Banned words:** none of the user's avoid-list, and no filler ("optimize", "leverage", "best-in-class", "game-changing").
+- **Banned words:** none of the user's avoid-list, and no filler ("optimize", "leverage", "best-in-class", "game-changing"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's own writing uses them.
 - **Any page could get it:** if the teardown would read the same for a rival's page, put back the specific lines only this page has.
 - **The brand's own formatting wins:** any rewritten tier name, badge or button follows the brand's casing and voice.

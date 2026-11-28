@@ -84,7 +84,7 @@ Fix every failure in your report before handing over. A fail is a rewrite, not a
 - **One fix per finding, placeable and rechecked:** changes only that fault, every move has a pixel position, every colour a value, and any new colour passes the math. A fix missing these fails.
 - **Verdict follows the rule** in step 4, not a feeling.
 - **Source match:** on-image words are quoted as they appear, misspellings included, not as they should read.
-- **Banned words:** none of the usual filler in your report ("pops", "eye-catching", "elevate", "make it stand out", "consider"), and no process labels ("working figure", "not checked", "rung", "provenance") outside the note. On-image copy containing a word on the brand's avoid list is a finding.
+- **Banned words:** none of the usual filler in your report ("pops", "eye-catching", "elevate", "make it stand out", "consider"), and no process labels ("working figure", "not checked", "rung", "provenance") outside the note. On-image copy containing a word on the brand's avoid list is a finding. A required disclaimer or legal line from the record is exempt from this check and is never flagged for a banned word it holds; when it holds one, say so in one line of the hand-over note, outside its line limit.
 - **Any creative could get this report:** if it would read the same for another image, put back the specific words, colours and places.
 - **Written-by-a-person tells:** no "it's not X, it's Y", no stacked hedges, no em dashes unless the brand's own writing uses them.
 - **The brand's own formatting wins:** a fix keeps the brand's casing, fonts and palette; a recolour uses a brand colour that passes when one is known.

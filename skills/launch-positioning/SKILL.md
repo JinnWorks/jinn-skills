@@ -81,7 +81,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Opposite test:** the wedge's opposite is a position someone sensible holds.
 - **Table stakes never lead:** no wedge or one-liner rests on a claim every alternative also makes.
 - **Repeatable:** a buyer could say the one-liner to a friend after hearing it once. No jargon, no stacked adjectives, no slash or bracket a speaker cannot say.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "revolutionary", "seamless", "all-in-one", "unlock", "next-generation", "best-in-class").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "revolutionary", "seamless", "all-in-one", "unlock", "next-generation", "best-in-class"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Source match:** every number, name, verb and superlative matches its source. "Can cut costs" is not "cuts costs".
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's own writing uses them.
 - **The brand's own formatting wins:** the product name, casing and voice follow the brand's rules or samples over your defaults.

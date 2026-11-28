@@ -84,7 +84,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Fluff:** no gratitude posts, motivational quotes without a take, opinion-free "thought leadership" or engagement bait ("Agree?"). Would someone stop scrolling if another brand posted it?
 - **Any brand could make it:** an idea that passes the swap test with a rival's name fails.
 - **No internal labels:** no pillar, tribe, shape or framework names, scores or ticks in the cards.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "level up", "hot take", "let that sink in").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "level up", "hot take", "let that sink in"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 - **Source match:** every number, name, verb and superlative matches its source. "Can help" is not "fixes". The first line of the answer credits the user with nothing they did not write.
 - **Written-by-a-person tells:** no "it's not X, it's Y" first lines, no self-answered questions, no emoji as bullets, no em dashes unless the brand's own writing uses them.
 - **The brand's own formatting wins:** first lines follow the brand's casing, emoji and hashtag rules over your defaults.

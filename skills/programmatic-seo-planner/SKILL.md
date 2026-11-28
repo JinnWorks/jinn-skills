@@ -94,7 +94,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Any site could have this plan:** if it holds no row, product, fact or page from this brand, put them back.
 - **No invented address:** URLs use the user's own site and paths; otherwise the path only (`/where-to-buy/[city]/`).
 - **No internal labels or method words:** no record field, tribe or pillar name in titles or copy, and no wording from this skill's working in the answer (row fact, doorway, "the kinds of row we tested"). Search terms are said in plain words.
-- **Banned words and written-by-a-person tells:** none of the user's avoid-list, no filler ("unlock", "game-changing", "at scale" as a selling point), no em dashes unless the brand's writing uses them.
+- **Banned words and written-by-a-person tells:** none of the user's avoid-list, no filler ("unlock", "game-changing", "at scale" as a selling point), no em dashes unless the brand's writing uses them. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the check list, outside its line limit.
 - **The brand's own formatting wins:** casing and style in titles and copy follow the brand's rules.
 
 ### 7. Hand it over

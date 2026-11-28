@@ -73,7 +73,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **No repeats:** no topic already covered by content the user showed you, unless it is marked update; no two topics that are the same piece reworded.
 - **The order holds:** each top topic has its reason to come first, and the top three can start this week with what the team has.
 - **No internal labels:** titles and themes read as a buyer would say them, with no record field, pillar, audience-group or funnel-stage names.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("ultimate guide", "game-changing", "unlock", "thought leadership", "value content").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("ultimate guide", "game-changing", "unlock", "thought leadership", "value content"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's own writing uses them.
 - **Any brand could run it:** if a competitor could run the themes unchanged, put back the specific only this brand has.
 - **Source match:** every name, number and quote matches its source. A count passes only when you counted each item.

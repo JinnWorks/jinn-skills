@@ -80,7 +80,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **One ask per message,** and no two touches add the same thing.
 - **No internal labels:** no group, tribe, pillar or angle name in the text to send.
 - **No invented address:** no guessed email, web address or postal address.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("I hope this finds you well", "my name is", "I'm reaching out", "quick question", "just checking in", "circling back", "touch base", "synergy", "game-changing", "unlock").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("I hope this finds you well", "my name is", "I'm reaching out", "quick question", "just checking in", "circling back", "touch base", "synergy", "game-changing", "unlock"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no flattery, no em dashes unless the brand's own writing uses them.
 - **Any sender could send it:** if a competitor could send it unchanged, put back the specific only this sender has.
 - **Source match:** every number, name, verb and superlative matches its source. "Can cut" is not "cuts".

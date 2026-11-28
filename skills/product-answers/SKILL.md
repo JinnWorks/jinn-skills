@@ -77,7 +77,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Warm, short, plain:** every email or ticket reply has one warm line in the brand's voice; a worried or annoyed customer's names their actual problem. A shopper meets no word they would need to look up. No help-desk lines ("great question", "we appreciate you reaching out", "rest assured"), no "it's not X, it's Y", no paragraph past three sentences, no em dashes unless the brand's own writing uses them.
 - **Source match:** every figure, name, verb and superlative matches its source. "May help" is not "helps".
 - **Any brand could say it:** if a rival could send the answer unchanged, put back the specific only this product has.
-- **Banned words and formatting:** none of the user's avoid-list; casing, emoji and sign-off follow the brand's rules or samples.
+- **Banned words and formatting:** none of the user's avoid-list; casing, emoji and sign-off follow the brand's rules or samples. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the check list, outside its line limit.
 
 ### 5. Hand it over
 

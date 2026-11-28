@@ -86,7 +86,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Trends and people:** a post riding a trend says when it stops working; never post into a tragedy or a fresh row. A gifted product or a reposted customer photo carries its disclosure or needs the owner's yes.
 - **No internal labels:** no theme name, pillar, tribe or field name inside text to paste.
 - **The right measure:** the 30-day read uses replies, saves, profile visits, link clicks and sales or sign-ups. Follower count alone fails.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "thrilled to announce", "elevate", "let that sink in").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "thrilled to announce", "elevate", "let that sink in"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 - **Source match:** every number, name, verb and superlative matches its source. "Can help" is not "fixes".
 - **Any brand could post it:** if a competitor could post it unchanged, put back the specific only this brand has.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered "The result?", no "Agree?" bait, no emoji as bullets, no one sentence per line all the way down, no em dashes unless the brand's own writing uses them.

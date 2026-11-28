@@ -93,7 +93,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **No price in a first message** unless the user gave it; then it is there, exact. No two messages open the same way. Each ends on one ask that moves the deal on, with the brief sent alongside.
 - **No internal labels or marketer material** (tier, pillar, wave, slot, "cleared", "record", searches, notes to the marketer) in anything the creator reads.
 - **Fit over size:** each pick's reason names its audience match, not its follower count.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "obsessed", "collab opportunity", "love your content").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "obsessed", "collab opportunity", "love your content"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no stock openers, no form-letter build, no name in logo capitals, no em dashes unless the brand's own writing uses them. Read each message aloud; if it sounds like a template, rewrite it.
 - **Any brand could send it:** if a rival could send the message unchanged, put back what only this product has.
 - **The brand's own formatting wins** in the brand's own lines in the brief; the message takes the brand's tone, never its casing rules; the creator's voice is never rewritten.

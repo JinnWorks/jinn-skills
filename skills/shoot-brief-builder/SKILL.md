@@ -90,7 +90,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **One look:** no shot leaves the locked light, setting or colours.
 - **Props out exists** and names real objects, not a vibe.
 - **No internal labels:** no pillar, tribe, archetype or angle name anywhere a photographer reads.
-- **Banned words:** none of the user's avoid-list in any text that will appear on a picture, and none of the usual filler ("premium feel", "elevated", "aspirational", "pop") as direction.
+- **Banned words:** none of the user's avoid-list in any text that will appear on a picture, and none of the usual filler ("premium feel", "elevated", "aspirational", "pop") as direction. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Source match:** every size, colour and claim matches its source word for word.
 - **Any brand could have shot it:** if a competitor could use the brief unchanged, put back the specific only this product has.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no stacked adjectives as direction, no em dashes unless the brand's own writing uses them.

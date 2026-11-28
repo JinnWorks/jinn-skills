@@ -82,7 +82,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Any brand could own it:** put a rival's name on the brand line, each trait and the About page. If it still reads true, sharpen it with the specific.
 - **No internal labels** in the finished copy: no pillar, tribe, archetype or framework names in the About page, bio, one-liner or voice lines.
 - **Contrast stated only where worked out**, and every typeface named is a real one.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("passionate", "curated", "elevate", "journey", "crafted with love", "we're on a mission", "game-changing").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("passionate", "curated", "elevate", "journey", "crafted with love", "we're on a mission", "game-changing"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no one-sentence-per-line all the way down, no em dashes unless the brand's own writing uses them.
 - **The brand's own formatting wins:** casing, emoji and punctuation in every sample line follow the brand's rules or samples.
 - **Ready to use today:** the customer could paste the About page and hand the look section to a designer with nothing to add but their confirmations. Gaps are marked asks or decided defaults, never blanks.

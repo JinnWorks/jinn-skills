@@ -85,7 +85,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Source match:** every banned word, rule, product name and claim matches its source exactly.
 - **Pastes clean:** at most one table; no bracket, blank or fill-in gap, except a plain-word slot in a rewrite for a detail that differs per message, such as the reader's name or a reference number, never for a brand fact, policy or offer; no source label inside a rule, pair or never-say.
 - **No internal labels:** no archetype, pillar, tribe or field name in the finished guide; audiences are described in plain words.
-- **Banned words and filler:** none of the brand's avoid-list in the samples, and none of the usual filler in your own prose ("authentic", "elevate", "unlock", "seamless").
+- **Banned words and filler:** none of the brand's avoid-list in the samples, and none of the usual filler in your own prose ("authentic", "elevate", "unlock", "seamless"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's own writing uses them.
 - **The brand's own formatting wins:** the samples follow its casing, emoji and sign-off rules over your defaults.
 - **Ends decided:** when the ask named the job, the answer ends with the hand-over note, not a question or a menu.

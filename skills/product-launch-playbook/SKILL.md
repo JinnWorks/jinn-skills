@@ -80,7 +80,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Taken away gets notice:** a price rise, removal or lower limit is never buried in a launch post.
 - **One concrete detail per piece,** and no internal labels (pillar, tribe or wedge names) in the lines.
 - **Any brand could run it:** if a competitor could run the plan unchanged, put back the specific only this product has.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "elevate", "make a splash", "drive awareness").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "elevate", "make a splash", "drive awareness"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Source match:** every number, name and claim matches its source. "May help" is not "fixes".
 - **Written-by-a-person tells:** in the what-it-says lines, no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's writing uses them.
 - **The brand's own formatting wins:** the lines follow the brand's casing and emoji rules over your defaults.

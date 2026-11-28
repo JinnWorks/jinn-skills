@@ -73,7 +73,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Competitors:** none named unless the user asked, and then flagged for a legal look.
 - **Product name exact**, the same every time.
 - **Headline does not repeat the primary text** or the words on the image.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("revolutionary", "game-changing", "unlock", "elevate", "say goodbye to").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("revolutionary", "game-changing", "unlock", "elevate", "say goodbye to"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **One action per variant, with its own button** picked from the platform's own button list (on Meta, TikTok and LinkedIn: Shop now, Order now, Sign up, Get offer, Download, Learn more and others) to match what that ad asks. The same button on every variant fails unless the goal allows only one; then the note says so. Google Search has no button.
 - **The brand's own formatting wins:** casing and emoji follow the brand's rules or samples.
 

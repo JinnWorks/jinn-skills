@@ -78,7 +78,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Counted:** every scripted video's length comes from its word count; a planned row's length is marked "target"; no count stated for anything not counted.
 - **Source match:** every number, name, price, verb and superlative matches its source. "May help" is not "helps".
 - **No internal labels:** no record field, pillar or audience-group name in anything spoken, on screen, in a caption or in the plan's headings.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changer", "obsessed", "holy grail", "run don't walk", "TikTok made me buy it").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changer", "obsessed", "holy grail", "run don't walk", "TikTok made me buy it"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no stock openers, no em dashes unless the brand's own writing uses them.
 - **Any brand could run it:** if a competitor's shop could film it unchanged, put back the specific only this product has.
 - **The brand's own rules win:** its formatting, casing, emoji and any format it rules out beat your defaults.

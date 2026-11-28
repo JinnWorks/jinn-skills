@@ -74,7 +74,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Fits where it sits:** move each reply under the review above it. If it still fits, rewrite it from that reviewer's own words.
 - **No competitor named** in any reply or ask.
 - **Ready to send, with named fields:** every reply ends with a sign-off and every ask carries its link. Use what the user or record gave first (a sign-off can fall back to the team's name). Anything still missing (the review link, the customer's first name in a greeting, the sign-off, the contact route) goes in the text as one plain field, `[review link]`, `[first name]`, `[your name]`, `[email or phone]`. Fail: a line ending on a bare colon, a missing sign-off, a vague route. No other brackets.
-- **Banned words:** none of the user's avoid-list. **Any brand could post it:** put back the specific only this business has.
+- **Banned words:** none of the user's avoid-list. **Any brand could post it:** put back the specific only this business has. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 - **The brand's own formatting wins:** casing, emoji and sign-off follow the brand's rules or samples.
 
 ### 5. Hand it over

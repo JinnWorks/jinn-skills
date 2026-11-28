@@ -93,7 +93,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Any plan could get it:** if a gap or fix would read the same on another company's plan, rewrite it with this plan's channel, phase or asset. Connected, a scorecard whose fixes name no risk from the brand's record (a known complaint, a claim limit, two records that disagree) is a fail unless the note says the record held none.
 - **Fixes are finished:** missing wording is written out, not assigned; each fix says which role and by when. "Consider", "ensure", "think about" and "define" are fails.
 - **No method in the answer:** no grading key, no explanation of the six areas, no field names from the brand's record, no funnel terms ("awareness", "conversion", "KPI") unless the plan uses them, and row labels in plain words ("When to stop", "How to pull it back").
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("robust", "holistic", "best practices", "leverage", "synergy").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("robust", "holistic", "best practices", "leverage", "synergy"). A required disclaimer or legal line from the record is exempt from this check and is never flagged for a banned word it holds; when it holds one, say so in one line of the note, outside its line limit.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's own writing uses them.
 - **The plan's own names win:** channels, phases and products are called what the plan calls them.
 

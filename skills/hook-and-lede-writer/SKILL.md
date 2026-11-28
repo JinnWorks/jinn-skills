@@ -91,7 +91,7 @@ Rank the set privately. Fix every failure before handing over. A fail is a rewri
 - **Complete:** no blanks in the copy. Where a fact is missing, stand on a way in that needs none (the reader's belief, the enemy, a moment). Only when the thing the piece is about has no name in any source does one marked slot such as [product name] stand for it, listed in the check list.
 - **No push nobody asked for:** no orders to the reader, no false urgency, no caveat inside the copy.
 - **Counted:** a format with a limit shows the count beside the line and is inside it. Count only what you counted.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "you won't believe", "here's the thing", "let that sink in").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "you won't believe", "here's the thing", "let that sink in"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the check list, outside its line limit.
 - **Any brand could post it:** put a rival's name in. A line that still works, or a stock announcement ("Introducing...", "Say hello to..."), is rewritten around a specific of this reader or this product.
 - **The brand's own formatting wins:** casing, emoji and punctuation follow the brand's rules.
 

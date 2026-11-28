@@ -83,7 +83,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **No two slots alike:** no angle, opener idea or topic twice in the span or the recent log. If two angles could swap properties, rewrite one.
 - **Any brand could have made it:** if a competitor could run the plan or post unchanged, put back the specifics only these properties have.
 - **No internal labels:** no record term, pillar or audience-group name in an angle or post.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "elevate").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("game-changing", "unlock", "elevate"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 - **Source match:** every name, date, offer and result matches its source.
 - **Written-by-a-person tells:** plain lines, no "it's not X, it's Y", no em dashes unless the brand's own writing uses them.
 - **The brand's own formatting wins:** casing and naming follow the brand's rules or samples.

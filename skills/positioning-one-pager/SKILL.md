@@ -81,7 +81,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Clean body:** no flag, conflict, caveat or open question inside the page, except "typical" on a working figure; each sits once in the note.
 - **The gap and the position hold:** the gap passes the concede test; the position follows from the gap; the name swap makes it false; every "only" passes its per-alternative list.
 - **Proof backs the position:** every proof line supports the position, and every claim has evidence or sits in To make this true.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("best-in-class", "seamless", "all-in-one solution", "revolutionary", "game-changing", "unlock").
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("best-in-class", "seamless", "all-in-one solution", "revolutionary", "game-changing", "unlock"). A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **Source match:** every number, name, verb and superlative matches its source. "Can cut costs" is not "cuts costs".
 - **Any brand could have written it:** if a rival could keep the page with its own name on top, put back the specific only this brand has.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand's own writing uses them.

@@ -82,7 +82,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Not the outline every tool gives:** a heading that fits any topic with one word swapped is rewritten. At least one section draws on what only this brand has, or is named as waiting for it.
 - **Counted:** titles and meta description each carry a character count you counted. Word targets add up to the total you state.
 - **No invented web address:** every link and address was found or given; otherwise named and left empty.
-- **Banned words:** none of the user's avoid-list, and none of the usual filler ("ultimate guide", "everything you need to know", "unlock", "game-changing", "in today's fast-paced world") in titles, meta or headings.
+- **Banned words:** none of the user's avoid-list, and none of the usual filler ("ultimate guide", "everything you need to know", "unlock", "game-changing", "in today's fast-paced world") in titles, meta or headings. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the hand-over note, outside its line limit.
 - **No internal labels:** no pillar, tribe or field name in a title, heading or guidance line a writer would copy.
 - **Written-by-a-person tells:** titles and meta read like a person wrote them: no "it's not X, it's Y", no stacked colons, no em dashes unless the brand's own writing uses them.
 - **Any site could publish it:** if a competitor could take the brief unchanged, put back the specific only this brand has.

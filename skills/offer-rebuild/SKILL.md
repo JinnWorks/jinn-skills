@@ -93,7 +93,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **A lead with a turn:** a selling-point line with nothing in it a buyer can picture (it would fit any product), a list of facts with no contrast, a pillar reworded, or a line any rival in the category could say, fails. Rewrite it on the same facts.
 - **Honest pull:** every deadline traces to a real date or season; no "worth $X" without a real selling price; every guarantee states its conditions; no outcome promise in health, law or money; no lift percentage.
 - **Clean copy:** the buyer's text carries no Proposed, New, cost, margin or legal wording, and no internal labels (lever, pillar, tribe, score names). A required disclaimer goes once in the check list.
-- **Banned words:** none of the user's avoid-list, and none of "game-changing", "secret", "unlock", "limited time only", "100% guaranteed".
+- **Banned words:** none of the user's avoid-list, and none of "game-changing", "secret", "unlock", "limited time only", "100% guaranteed". A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the check list, outside its line limit.
 - **Source match:** every number, name and promise matches its source.
 - **Any brand could run it:** if a rival could run the offer unchanged, put back the specific only this brand has.
 - **Written-by-a-person tells:** no "it's not X, it's Y" reveals, no self-answered questions, no em dashes unless the brand uses them.

@@ -94,7 +94,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **Titles a person could say aloud:** no keyword piles, no word more than twice. Etsy: the title's main phrase is one tag and the other twelve add what the title lacks; no single generic word as a tag. Amazon: no search term repeats the title.
 - **Legal lines only beside their claim:** a required disclaimer goes in word for word as one small line at the foot of a listing that makes the claim it covers; the same line on several products goes once in the store-wide block.
 - **Clean copy:** no competitor names or trademarks; no pillar, tribe, persona or field name; no link that did not come from the user or the record.
-- **Banned words and tells:** none of the user's avoid-list, none of "elevate", "premium quality", "must-have", "game-changer", "look no further"; no "it's not just X, it's Y", no self-answered questions, no em dashes unless the brand uses them.
+- **Banned words and tells:** none of the user's avoid-list, none of "elevate", "premium quality", "must-have", "game-changer", "look no further"; no "it's not just X, it's Y", no self-answered questions, no em dashes unless the brand uses them. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the check list, outside its line limit.
 - **Source match:** every number, material, verb and superlative matches its source. "Helps keep" is not "keeps".
 
 ### 5. Hand it over
