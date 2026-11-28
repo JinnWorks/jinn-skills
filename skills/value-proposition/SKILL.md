@@ -22,7 +22,7 @@ Before writing a word, gather every fact that bears on the ask. Connected: read 
 - **The positioning:** the customer's own, word for word, when they give one; otherwise the record's `positioningWedge`, as the brand says it. Every statement tells this line.
 - **The audiences:** the brand's own groups from `tribes`, `demographicSpectrum` and `painPoints`, with the words they use for the problem. Call each group by a plain, human name.
 - **The proof:** every figure and benefit the brand states that an audience weighs, from each product's record (its name, `heroIngredients`, `certificationsClaims`, the notes' `review_themes_positive`) and from the brand's own `messagingPillars` and `mission`.
-- **The rules:** `tonalAttributes`, `safeWords`, `bannedWords`, `slangPolicy`, `formattingConstraints`, the guidelines' dos and don'ts, `brief_task`'s `do` and `dont` lines, and each product's `flagged_claims_to_soften` and `required_disclaimers`.
+- **The rules:** `tonalAttributes`, `safeWords`, `bannedWords`, `slangPolicy`, `formattingConstraints`, the guidelines' dos and don'ts, `brief_task`'s `do` and `dont` lines, and each product's `flagged_claims_to_soften` and `required_disclaimers`. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 
 Not connected: take the same four from what the customer pasted, and write; ask nothing first.
 
