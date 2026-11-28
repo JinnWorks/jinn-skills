@@ -11,7 +11,7 @@ Works in full with no Jinn connection: the user pastes or describes the products
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: the structured data code for a product page (`product-schema-writer`), a whole landing or sales page (`landing-page-copy`), answers to buyers' questions and FAQs (`product-answers`), the brand's one fact file per product (`product-truth-sheet`), TikTok Shop videos and scripts (`tiktok-shop-content-plan`), paid ads (`ad-copy-variants`), review requests and replies (`review-requests-and-replies`).
+Not this skill: a whole landing or sales page (`landing-page-copy`), answers to buyers' questions and FAQs (`product-answers`), the brand's one fact file per product (`product-truth-sheet`), TikTok Shop videos and scripts (`tiktok-shop-content-plan`), paid ads (`ad-copy-variants`), review requests and replies (`review-requests-and-replies`).
 
 ## Procedure (standalone — no Jinn connection needed)
 
@@ -159,7 +159,6 @@ You can name your shop and the places it sells and get back every listing writte
 ## Compounds with
 
 - `product-truth-sheet` — set down each product's facts once, then write every listing from them.
-- `product-schema-writer` — the structured data for the same product page, from the same facts.
 - `product-answers` — the answers to the questions buyers ask under the listing.
 - `tiktok-shop-content-plan` — the videos that send buyers to the TikTok Shop listing written here.
 - `brand-guardrails-review` — a last red-line on the finished listings before they go live.
