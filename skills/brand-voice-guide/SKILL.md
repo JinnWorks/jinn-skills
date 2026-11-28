@@ -11,7 +11,7 @@ Works in full with no Jinn connection: the user pastes writing, gives a link or 
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: checking a draft against the voice (`brand-guardrails-review`), asking whether copy reads like AI (`brand-voice-checker`), putting a draft into the voice (`brand-voice-rewrite`), what the brand says rather than how it sounds (`messaging-framework`), the brand's story (`brand-story`), reading the whole brand record back (`know-your-brand-dna`).
+Not this skill: checking a draft against the voice (`brand-guardrails-review`), asking whether copy reads like AI (`brand-voice-checker`), what the brand says rather than how it sounds (`messaging-framework`), the brand's story (`brand-story`), reading the whole brand record back (`know-your-brand-dna`).
 
 ## Procedure (standalone — no Jinn connection needed)
 
@@ -149,7 +149,6 @@ You can hand over a link or a few pieces of writing and get back the guide a new
 ## Compounds with
 
 - `know-your-brand-dna` — check the brand record is right before the guide leans on it.
-- `brand-voice-rewrite` — put an existing draft into the voice this guide sets.
 - `brand-guardrails-review` — red-line new drafts against the guide before they go out.
 
 ---

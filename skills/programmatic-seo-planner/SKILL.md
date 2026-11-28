@@ -11,7 +11,7 @@ Works in full with no Jinn connection: the user names the pattern and describes 
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: the brief for one page from one keyword (`seo-content-brief`), one finished us-against-them page (`comparison-page`), a topic map for a whole site (`topical-authority-mapper`), the editorial plan or calendar (`content-strategy`, `calendar-planner`), the markup for product pages (`product-schema-writer`).
+Not this skill: the brief for one page from one keyword (`seo-content-brief`), one finished us-against-them page (`comparison-page`), a topic map for a whole site (`topical-authority-mapper`), the editorial plan or calendar (`content-strategy`, `calendar-planner`).
 
 ## Procedure (standalone — no Jinn connection needed)
 

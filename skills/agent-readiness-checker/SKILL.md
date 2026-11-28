@@ -11,7 +11,7 @@ Works in full with no Jinn connection: you read the site, or what the user paste
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: whether crawlers are allowed in at all, from robots.txt rules per bot (`agent-access-checker`), writing an llms.txt from scratch (`llms-txt-generator`), rewriting one page for answer engines (`aeo-formatter`), writing product schema for a catalogue (`product-schema-writer`), whether assistants mention the brand in their answers (`ai-visibility-snapshot`).
+Not this skill: whether crawlers are allowed in at all, from robots.txt rules per bot (`agent-access-checker`), writing an llms.txt from scratch (`llms-txt-generator`), rewriting one page for answer engines (`aeo-formatter`), whether assistants mention the brand in their answers (`ai-visibility-snapshot`).
 
 ## Procedure (standalone — no Jinn connection needed)
 
