@@ -51,3 +51,20 @@ Then **Confirm before you use this:** at most five lines. Each value left out an
 ---
 
 *Grounding + three-state contract by Jinn. MIT.*
+
+## What just became possible
+
+You can name a page and get back the structured data code for it, finished: every field a working block needs, the product's real name, price, size and stock, options and reviews handled the way Google reads them, and nothing made up. What only you can confirm is marked in plain words, and you know where to paste it and how to test it. It runs the moment it's installed, no account needed.
+
+## Try this now
+
+1. **One product page** — `Give me the structured data code for our Hollow Pine cedar candle page: $28, 8 oz, in stock. We're on Shopify.` → a product block and breadcrumb with the price and size exactly as given, a note on Shopify's own block, and a short fill-in list.
+2. **A product with options** — `Our hot sauce page sells three heat levels at $9 each, and Extra Hot is sold out. Write the markup.` → a product group with three variants, each with its own stock state, and no flavour forced into a colour field.
+3. **The brand's home page** — `Write the home page markup for Tidewell Bookkeeping at tidewellbooks.com so Google shows our name and logo.` → an organization block and a site name block, with only the logo link to fill in.
+4. **Connected: product and brand pages from the record** *(requires a Connected brand on Jinn)* — `Write the structured data for our best-selling product page and our about page from our Jinn record.` → two blocks with names, links, sizes and prices from the product's own record, and a line on what the record did not know.
+
+## Compounds with
+
+- `product-truth-sheet` — settle each product's confirmed facts first; this skill turns them into code.
+- `product-listing-writer` — write the page copy the code's description should match.
+- `agent-readiness-checker` — check after publishing that the pages that matter carry structured data.
