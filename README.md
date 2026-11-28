@@ -90,6 +90,13 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `video-hook-analyzer` | A hook-strength read for a video opening: hook type named, retention risks flagged with fixes, STRONG/WORKABLE/WEAK verdict |
 | `ugc-script-writer` | A UGC-format video script: creator-voice, direct-response spine, shot/beat timing, claim slots the creator fills with their real experience |
 | `storyboard-from-dna` | A shot-by-shot storyboard with a locked continuity spine, ready for a director, editor, or AI-video render pipeline |
+| `comparison-page` | A finished, publishable comparison page in the brand's voice: against one rival, for people leaving one, or a list of alternatives, with every rival fact sourced and dated |
+| `marketing-ideas-shortlist` | A short, ranked list of marketing ideas the business can afford and staff, each with a first small test costed in cash and hours and the two to start this month |
+| `offer-rebuild` | A rebuilt offer ready to run (name, headline, copy, the deal, the terms) with what it costs per order, plus two alternates |
+| `one-pager-builder` | One finished, designed page about a brand's products (flyer, sell sheet, data sheet, leave-behind or infographic) as a self-contained HTML file |
+| `product-listing-writer` | Finished product listings ready to paste: titles, descriptions, bullets, specs, search terms and SEO fields for an online store and for marketplaces |
+| `product-truth-sheet` | One finished brand context file every writer and assistant starts from: products, buyers, their words, the difference from alternatives, the voice, what to say and never say |
+| `review-requests-and-replies` | A finished review ask kit (in person, text, email, card in the box, reminder) and a finished reply under every review, with a plain call on each |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
