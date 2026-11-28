@@ -1,11 +1,11 @@
 ---
 name: messaging-framework
-description: "Write a finished messaging framework for a brand or product: main message, three supporting points with proof, the line against the alternative, a block per main audience, the voice, how it flexes by channel, objections answered, and tagline, pitch and boilerplate. Or a message house. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Write a finished messaging framework for a brand or product: main message, three supporting points with proof, the line against the alternative, a block per main audience, the voice, how it flexes by channel, objections answered, and tagline, pitch and boilerplate. Use when a team needs one set of words every page, pitch and post draws from. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Messaging Framework
 
-Deliverable: **the complete messaging framework a team can use today.** The main message first, then three supporting points each with its proof, the line against the usual alternative, a block for each main audience, how the voice sounds with say-this-not-that, how the message flexes by channel, the objections buyers raise with the answers, and the short forms counted to length. Never a questionnaire, never a template with blanks, never a menu of directions. The ask sets the shape; the full set is the default for a bare ask, and narrower asks get narrower shapes.
+Deliverable: **the complete messaging framework a team can use today.** The main message first, then three supporting points each with its proof, the line against the usual alternative, a block for each main audience, how the voice sounds with say-this-not-that, how the message flexes by channel, the objections buyers raise with the answers, and the short forms counted to length. Never a questionnaire, never a template with blanks or proof brackets, never a menu of directions. The ask sets the shape; the full set is the default for a bare ask, and narrower asks get narrower shapes.
 
 Works in full with no Jinn connection: the user pastes or describes the brand and you write from that. Connected, the voice, the audiences, the pains, the old way the brand stands against and each product's facts come from the brand's own record, and you say plainly what the record did not know.
 
@@ -36,7 +36,7 @@ Before cutting anything for length, list the parts a customer expects under the 
 |---------|---------|
 | "A messaging framework" (bare, or "for <brand>") | The full set, in this order: main message; three supporting points, each with explanation and proof; the line against the alternative; the primary audiences (two to three, four when the record names four distinct ones), each with their pain, the message for them, the proof that matters to them and the doubt they raise with the answer; how the voice sounds, with say-this-not-that; how the message flexes by channel (a short table); objections and answers; the short forms (tagline, one-liner, short pitch, boilerplate). |
 | Names its parts ("the main message and supporting points", "a core message and three pillars") | Those parts, the line against the alternative and say-this-not-that. Other parts only when named. |
-| "A message house" | The same content as one table: the main message as the roof, the three points as columns, each with the pain it answers, the promise and the proof. |
+| "A message house" | The main message and the three points as one table: the main message as the roof, the three points as columns, each with the pain it answers, the promise and the proof. |
 | For sales | The full set, with each audience line one a rep can say aloud to that buyer, and a next step per audience. |
 | A length ("one page") | Everything fits it. Drop in this order: the channel table, the short forms beyond the tagline, the objections not already answered in an audience block. Never a point's proof or an audience. |
 | One product of several | The brand-level main message, then the framework for that product, with that product's facts only. |
@@ -67,7 +67,7 @@ The brand's facts and voice tell you what is true and how it sounds. They do not
 - **Each audience:** who they are in plain words and the moment they buy; their pain in their words; the message for them, a turn of the main message, never a new one; the one or two proof items from the points that matter most to them; the doubt they raise and the answer, built on a confirmed fact. Audiences come from the record or the user; with only one known, write that one and say in a line under the heading that no others are on record.
 - **The voice:** three to five traits as "sounds like / never like" pairs, taken from the brand's tone and samples, then three to five say-this-not-that pairs, each a line the brand says now or would drift into, beside the line from this framework.
 - **By channel:** a table of four to six channels with what leads there and one sample line. Use the channels the record or the user names; with none named, pick a standard set for the business type and say so in the note. The promise stays the same in every row; only the lead and the length change.
-- **Objections and answers:** four to six doubts a buyer raises (price, does it work, is it for me, switching effort, a product worry), each answered in one or two sentences from confirmed facts. One already answered in an audience block is not repeated. A doubt the facts cannot answer gets the honest answer in plain words, and the proof to collect goes in the note.
+- **Objections and answers:** four to six doubts a buyer raises (price, does it work, is it for me, switching effort, a product worry), each answered in one or two sentences from confirmed facts. One already answered in an audience block is not repeated. A doubt nothing on record answers gets one plain line saying so, never a made-up answer, and the proof to collect goes in the note.
 - **Short forms, all from the main message.** Working lengths, house conventions rather than research: tagline about five to eight words, one-liner 15 to 25 words, short pitch 50 to 75, boilerplate 75 to 100 with the brand's exact name and only confirmed facts. Count each.
 - **Fill from facts, never pad.** Every part is filled from the record or the user's words. Where the record has nothing for a part, one plain line under its heading says so; nothing is made up to fill it.
 - Headings use the customer's own words (main message, supporting points, audiences, or roof and pillars when they asked for a message house). A tribe or pillar name from a record never appears.
@@ -142,14 +142,14 @@ No token yet at all? Mint a free one first: `curl -X POST https://app.jinn.works
 
 ## What just became possible
 
-You can name a brand or a product and get back the whole set of words a team writes from: a main message that only this brand could say, three supporting points that each carry their proof, what to say to each main audience and the doubt each one raises, how the brand sounds, how the message shifts by channel, the objections answered, and the tagline, one-liner, pitch and boilerplate counted to length. Real numbers stay exact, nothing gets invented, and the proof still to collect is named in one line, not left as blanks. It runs the moment it's installed, no account needed.
+You can name a brand or a product and get back the whole set of words a team writes from: a main message that only this brand could say, three supporting points that each carry their proof, what to say to each main audience and the doubt each one raises, how the brand sounds, how the message shifts by channel, the objections answered, the tagline, one-liner, pitch and boilerplate counted to length, and what to stop saying. Real numbers stay exact, nothing gets invented, and the proof still to collect is named in one line, not left as blanks. It runs the moment it's installed, no account needed.
 
 ## Try this now
 
 1. **The main message and supporting points** — `Write the main message and supporting points for our scheduling app for physio clinics. Clinics book us when no-shows pile up. We send reminders by text and fill cancelled slots from a waitlist.` → one main message, three points with their proof, the line against the alternative, and one line on what proof to add.
 2. **A message house for a new hire** — `Put our messaging into a message house our new sales hire can learn from. We do bookkeeping for independent restaurants, flat fee, monthly reports by the 5th.` → one table with the main message on top and three columns, each with the pain, the promise and the proof.
 3. **A consumer brand with little proof** — `Write a messaging framework for our refillable dish soap. Refills come in paper pouches. No reviews yet.` → the full framework standing on the product's real details: points, audiences, voice, channels, objections and short forms, with the proof still to get named in the note and nothing made up.
-4. **Connected: the framework from the brand's record** *(requires a Connected brand on Jinn)* — `Build a messaging framework for our brand.` → the full framework: a main message built on the recorded wedge, the record's pillars tested and cut to three, a block per recorded audience, voice and channel guidance, objections from what buyers doubt, and a line on what the record did not know.
+4. **Connected: the framework from the brand's record** *(requires a Connected brand on Jinn)* — `Write the messaging framework for our brand from its Jinn record.` → the full framework: a main message built on the recorded wedge, the record's pillars tested and cut to three, a block per recorded audience, voice and channel guidance, objections from what buyers doubt, and a line on what the record did not know.
 
 ## Compounds with
 
