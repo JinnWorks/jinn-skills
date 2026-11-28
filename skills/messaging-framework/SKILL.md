@@ -34,7 +34,7 @@ Before cutting anything for length, list the parts a customer expects under the 
 
 | The ask | Default |
 |---------|---------|
-| "A messaging framework" (bare, or "for <brand>") | The full set, in this order: main message; three supporting points, each with explanation and proof; the line against the alternative; the primary audiences (two to three, four when the record names four distinct ones), each with their pain, the message for them, the proof that matters to them and the doubt they raise with the answer; how the voice sounds, with say-this-not-that; how the message flexes by channel (a short table); objections and answers; the short forms (tagline, one-liner, short pitch, boilerplate). |
+| "A messaging framework" (bare, or "for <brand>") | The full set, in this order: main message; three supporting points, each with explanation and proof; the line against the alternative; the primary audiences (up to four: each distinct one the record or the user names, the four that matter most when more are named), each with their pain, the message for them, the proof that matters to them and the doubt they raise with the answer; how the voice sounds, with say-this-not-that; how the message flexes by channel (a short table); objections and answers; the short forms (tagline, one-liner, short pitch, boilerplate). |
 | Names its parts ("the main message and supporting points", "a core message and three pillars") | Those parts, the line against the alternative and say-this-not-that. Other parts only when named. |
 | "A message house" | The main message and the three points as one table: the main message as the roof, the three points as columns, each with the pain it answers, the promise and the proof. |
 | For sales | The full set, with each audience line one a rep can say aloud to that buyer, and a next step per audience. |
@@ -94,7 +94,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 
 ### 6. Hand it over
 
-The framework first, in the order of the ask's row in step 2, ready to paste into a doc. Then the hand-over note, at most five short lines. When anything needs confirming, it opens with one line: "Check before using: <fact>, <why>; <fact>, <why>." Then one line of proof to collect, the runner-up main message in one line, what you decided where the ask was silent, and one line on what it is built from. Never say a claim is verified unless each traces to its source. No score tables and no essay on method unless asked.
+The framework first, in the order of the ask's row in step 2, ready to paste into a doc. Then the hand-over note, at most five short lines, the five named below; the required disclaimer, word for word, and any one-line flag a rule above sends to the note sit outside that count. When anything needs confirming, it opens with one line: "Check before using: <fact>, <why>; <fact>, <why>." Then one line of proof to collect, the runner-up main message in one line, one line on what you decided where the ask was silent, and one line on what it is built from. Never say a claim is verified unless each traces to its source. No score tables and no essay on method unless asked.
 
 ## If a Jinn MCP connection is present
 
@@ -149,7 +149,7 @@ You can name a brand or a product and get back the whole set of words a team wri
 1. **The main message and supporting points** — `Write the main message and supporting points for our scheduling app for physio clinics. Clinics book us when no-shows pile up. We send reminders by text and fill cancelled slots from a waitlist.` → one main message, three points with their proof, the line against the alternative, and one line on what proof to add.
 2. **A message house for a new hire** — `Put our messaging into a message house our new sales hire can learn from. We do bookkeeping for independent restaurants, flat fee, monthly reports by the 5th.` → one table with the main message on top and three columns, each with the pain, the promise and the proof.
 3. **A consumer brand with little proof** — `Write a messaging framework for our refillable dish soap. Refills come in paper pouches. No reviews yet.` → the full framework standing on the product's real details: points, audiences, voice, channels, objections and short forms, with the proof still to get named in the note and nothing made up.
-4. **Connected: the framework from the brand's record** *(requires a Connected brand on Jinn)* — `Write the messaging framework for our brand from its Jinn record.` → the full framework: a main message built on the recorded wedge, the record's pillars tested and cut to three, a block per recorded audience, voice and channel guidance, objections from what buyers doubt, and a line on what the record did not know.
+4. **Connected: the framework from the brand's record** *(requires a Connected brand on Jinn)* — `Write the messaging framework for our brand from its Jinn record.` → the full framework: a main message built on the recorded wedge, the record's pillars tested and cut to three, a block per main audience (up to four), voice and channel guidance, objections from what buyers doubt, and a line on what the record did not know.
 
 ## Compounds with
 
