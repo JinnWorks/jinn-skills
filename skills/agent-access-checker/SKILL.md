@@ -11,7 +11,7 @@ Works in full with no Jinn connection: give it a site address (or paste a robots
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: writing a full llms.txt (`llms-txt-generator`), whether the pages make sense to an agent once it is inside (`agent-readiness-checker`), whether assistants actually name the brand in their answers (`ai-visibility-snapshot`), structured data for products (`product-schema-writer`).
+Not this skill: writing a full llms.txt (`llms-txt-generator`), whether the pages make sense to an agent once it is inside (`agent-readiness-checker`), whether assistants actually name the brand in their answers (`ai-visibility-snapshot`).
 
 ## Procedure (standalone — no Jinn connection needed)
 
@@ -124,7 +124,7 @@ Each call adds to the procedure above; none replaces a step, and the report stil
 | `mission` / `positioningWedge` / `tribes[]` | The facts behind the starter's one summary sentence: what is sold and to whom, in plain words. Never the tagline pasted in. |
 | `bannedWords[]` / `formattingConstraints` | The hard filter and casing for every drafted line. |
 
-3. **`brief_task`** (Connected and up, when listed): `{ "slug", "task": "<the ask in plain words>", "format": "llms.txt starter and Organization JSON-LD" }`. Its `do` and `dont` lines become rules. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself.
+3. **`brief_task`** (Connected and up, when listed): `{ "slug", "task": "<the ask in plain words>", "format": "llms.txt starter and Organization JSON-LD" }`. Its `do` and `dont` lines become rules. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before naming a product in a fix file** — `get_brand_products({ slug })` (Brand plan and up, when listed). Product names come exactly from the record, and a product line links only to a page that resolved. Brand-level text is for the summary sentence, never proof of a product fact. Prices and claims stay out of llms.txt unless the product's own record backs them.
 5. **The logo** — `get_brand_kit({ slug })` (Brand plan and up, when listed) for the JSON-LD `logo` URL. `search_assets` links expire after an hour, so never put one in a fix file; without the kit, leave the logo as a labeled placeholder. Then `get_brand_guidelines({ slug })` (Brand plan and up, when listed) for the brand name's exact casing and any wording it requires.
 

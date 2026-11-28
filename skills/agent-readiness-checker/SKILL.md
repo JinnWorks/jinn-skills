@@ -11,7 +11,7 @@ Works in full with no Jinn connection: you read the site, or what the user paste
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: whether crawlers are allowed in at all, from robots.txt rules per bot (`agent-access-checker`), writing an llms.txt from scratch (`llms-txt-generator`), rewriting one page for answer engines (`aeo-formatter`), writing product schema for a catalogue (`product-schema-writer`), whether assistants mention the brand in their answers (`ai-visibility-snapshot`).
+Not this skill: whether crawlers are allowed in at all, from robots.txt rules per bot (`agent-access-checker`), writing an llms.txt from scratch (`llms-txt-generator`), rewriting one page for answer engines (`aeo-formatter`), whether assistants mention the brand in their answers (`ai-visibility-snapshot`).
 
 ## Procedure (standalone — no Jinn connection needed)
 
@@ -110,7 +110,7 @@ Each call adds to the procedure above; none replaces a step, and the read still 
 | `messagingPillars[]` | Whether the pages the llms.txt lists cover what the brand wants to be known for. |
 | `tonalAttributes[]` / `bannedWords[]` / `formattingConstraints` | The voice and hard filter for any rewritten line or description. |
 
-3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "agent readiness audit" }`. Its `do` and `dont` lines become rules for the fix wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself in a fix block.
+3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "agent readiness audit" }`. Its `do` and `dont` lines become rules for the fix wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself in a fix block. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before any product field in a fix** — `get_brand_products({ slug })` (Brand plan and up, when listed). Take each product's exact name from the record and the notes' `price_single_unit` for price; compare them with the site's `Product` markup. Product facts come from that product's own record, never from brand-level text and never from another product.
 
    **Which record backs which fact.** Brand-level text is for the summary's angle and voice, never proof of a product fact. When the site and the record disagree (a name, a price), report it as "the site and the record differ; confirm which is current", never as the site being wrong. When the record has no value, the fix leaves that field empty.
