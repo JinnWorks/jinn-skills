@@ -94,7 +94,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 
 ### 6. Hand it over
 
-The framework first, in the order of the ask's row in step 2, ready to paste into a doc. Then the hand-over note, at most five short lines, the five named below; the required disclaimer, word for word, and any one-line flag a rule above sends to the note sit outside that count. When anything needs confirming, it opens with one line: "Check before using: <fact>, <why>; <fact>, <why>." Then one line of proof to collect, the runner-up main message in one line, one line on what you decided where the ask was silent, and one line on what it is built from. Never say a claim is verified unless each traces to its source. No score tables and no essay on method unless asked.
+The framework first, in the order of the ask's row in step 2, ready to paste into a doc. Then the hand-over note, at most five short lines, the five named below; the required disclaimer, word for word, and any one-line flag a rule in this skill sends to the note sit outside that count. When anything needs confirming, it opens with one line: "Check before using: <fact>, <why>; <fact>, <why>." Then one line of proof to collect, the runner-up main message in one line, one line on what you decided where the ask was silent, and one line on what it is built from. Never say a claim is verified unless each traces to its source. No score tables and no essay on method unless asked.
 
 ## If a Jinn MCP connection is present
 

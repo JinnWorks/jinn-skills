@@ -97,7 +97,7 @@ Fix every failure before handing over. A fail is a rewrite, not a note.
 - **User's words kept:** the audience, rules and readers the user wrote appear as they wrote them; the record adds detail under them, never replaces them.
 - **Any brand could have it:** put a competitor's name on the sheet; every line still true is made specific or cut. How we differ names at least two alternatives.
 - **No internal labels:** no field names, archetype names, group code names or framework names (no "pillar", "tribe", "JTBD").
-- **Written by a person:** plain words, none of the brand's banned words in your lines, no filler ("innovative", "seamless", "solutions"), no em dashes unless the brand uses them; the brand's own casing and spelling copied exactly.
+- **Written by a person:** plain words, none of the brand's banned words in your lines, no filler ("innovative", "seamless", "solutions"), no em dashes unless the brand uses them; the brand's own casing and spelling copied exactly. A required disclaimer or legal line from the record goes in word for word wherever this skill places it and is exempt from this check; when it holds a banned word, say so in one line of the note, outside its line limit.
 
 ### 6. Hand it over
 
