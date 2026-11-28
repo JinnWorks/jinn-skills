@@ -1,6 +1,6 @@
 ---
 name: market-map-lite
-description: "Map a market or category in one sitting: segments split by a written rule, the real players in each with their own claim and where it came from, where the brand is exposed, and where the opening is, or a plain no clear opening. Use when you need to know who is in a space before a positioning or launch call, not a two-axis plot of rivals you already named, a deep profile of one company or a map of the buyers. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Map a market or category in one sitting: segments split by a written rule, the real players in each with their own claim and where it came from, where the brand is exposed, and where the opening is, or a plain no clear opening. Use when you need to know who is in a space before a positioning or launch call, not a deep profile of one company or a map of the buyers. For rivals you already named plotted on two axes, use competitor-positioning-map. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Market Map Lite

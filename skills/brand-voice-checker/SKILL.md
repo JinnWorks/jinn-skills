@@ -1,6 +1,6 @@
 ---
 name: brand-voice-checker
-description: Detect whether copy reads like default-LLM writing — a 0-100 reads-human score, every generic-AI tell quoted and rewritten (hedging, em-dash cadence, empty intensifiers). Use when asking "does this sound like AI?" Red-lining against brand rules is brand-guardrails-review's lane. Sharpest when connected to Jinn's Brand DNA over MCP.
+description: "Find out whether your copy sounds like a person or like default-LLM writing: a 0-100 reads-human score, every generic-AI tell quoted and rewritten (hedging, em-dash cadence, empty intensifiers). Use when asking 'does this sound like AI?' For a red-line against your brand's rules, use brand-guardrails-review; for product facts before sending, use pre-post-check; for the evidence behind claims, use claim-provenance-checker; for whether an answer engine would quote it, use citability-checker. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Brand Voice Checker

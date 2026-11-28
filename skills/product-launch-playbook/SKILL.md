@@ -1,6 +1,6 @@
 ---
 name: product-launch-playbook
-description: "Build a finished, dated launch plan for a new product, a feature, a new variant, a price change or a relaunch: the launch sized first, phases counted back from launch day, every piece with its channel, date, owner and the one thing it says, the launch-day running order, how you will know it worked, and the first three tasks. Use when you are launching something and need the plan in order, not a checklist and not the copy itself. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Build a finished, dated launch plan for a new product, a feature, a new variant, a price change or a relaunch: the launch sized first, phases counted back from launch day, every piece with its channel, date, owner and the one thing it says, the launch-day running order, how you will know it worked, and the first three tasks. Use when you are launching something and need the plan in order, not a checklist and not the copy itself. For dated content slots around a launch with an honest hours check, use calendar-planner. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Product Launch Playbook

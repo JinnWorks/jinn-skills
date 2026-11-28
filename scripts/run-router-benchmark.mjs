@@ -38,6 +38,7 @@
  *   --paraphrase N        also run N deterministic wording variants per prompt (robustness; default 0)
  *   --paraphrase-tier T   only paraphrase prompts of tier T (e.g. `hard`); default: all loaded prompts
  *   --budget N            stop dispatching once summed cost reaches $N (default: 20 for --standard, off otherwise)
+ *   --misses <path>      write one JSON line per wrong top-1 (expected, got, acceptable/rejected)
  *   --limit N             only run the first N core prompts (smoke-testing the runner itself)
  */
 import { readdirSync, readFileSync, writeFileSync, existsSync, statSync, mkdtempSync } from 'node:fs'
@@ -140,7 +141,8 @@ function buildPrompt(task) {
 function callClaude(model, promptText) {
   return new Promise((resolve) => {
     const child = spawn('claude',
-      ['-p', '--model', model, '--output-format', 'json', '--strict-mcp-config', '--mcp-config', emptyMcp],
+      // --disable-slash-commands: the machine's own installed skills must not be candidates.
+      ['-p', '--model', model, '--output-format', 'json', '--disable-slash-commands', '--strict-mcp-config', '--mcp-config', emptyMcp],
       { stdio: ['pipe', 'pipe', 'pipe'] })
     let out = '', err = ''
     child.stdout.on('data', (d) => (out += d))
@@ -250,6 +252,20 @@ for (const r of paraVariants) {
   tr.n++
   if (!r.res.ok) { tr.fmt++; continue }
   if (top1(r.res.ranking, r.p.expected_primary_skill)) tr.t1++
+}
+
+// --misses <path>: one JSON line per original-wording call whose top-1 was not the
+// expected skill, so description fixes can target the pairs that get mixed up.
+if (val('--misses')) {
+  const lines = original
+    .filter((r) => r.res.ok && !top1(r.res.ranking, r.p.expected_primary_skill))
+    .map((r) => JSON.stringify({
+      prompt_id: r.p.prompt_id, tier: r.p.tier, model: r.model,
+      expected: r.p.expected_primary_skill, got: r.res.ranking[0],
+      acceptable: (r.p.acceptable_secondary_skills || []).includes(r.res.ranking[0]),
+      rejected: (r.p.rejected_skills || []).includes(r.res.ranking[0]),
+    }))
+  writeFileSync(val('--misses'), lines.join('\n') + (lines.length ? '\n' : ''))
 }
 
 // --- Report ------------------------------------------------------------------

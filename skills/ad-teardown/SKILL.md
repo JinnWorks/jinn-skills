@@ -1,6 +1,6 @@
 ---
 name: ad-teardown
-description: "Take apart ads you already have (one ad, a handful from one advertiser, or a few rivals side by side): what each ad is betting on, its hook, angle, proof, offer, call to action and format, what to borrow and what to leave, and what to test next. Use when you want to understand someone's creative, not write new copy or map a whole market. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Take apart ads you already have (one ad, a handful from one advertiser, or a few rivals side by side): what each ad is betting on, its hook, angle, proof, offer, call to action and format, what to borrow and what to leave, and what to test next. Use when you want to understand someone's creative, not map a whole market. For one creative brief built from several reference ads, use swipe-brief-builder; for a new set of ad copy, use ad-copy-variants. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Ad Teardown

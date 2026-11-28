@@ -54,6 +54,17 @@ descriptions, never skill bodies) and one task, and expects strict JSON
 retried once, then recorded as a format failure. Headline top-1/top-3 are scored on
 **original wording only**; paraphrase variants feed a separate robustness section.
 
+### Merge rule for new and changed skills (2026-11-28)
+
+A skill is picked from its name and description alone, so a new skill, or a changed description, merges only with evidence that it gets picked and that its neighbours still do:
+
+1. Add at least 3 core requests for the skill to `router/prompts.jsonl` (one short and bare) and, for each close neighbour, 2 hard requests in each direction to `router/prompts-hard.jsonl`.
+2. Its description says what the customer gets and ends by naming the nearest skill for the neighbouring job ("For <neighbouring job>, use <skill>.").
+3. Run `node scripts/run-router-benchmark.mjs --standard --models haiku --misses <file>` and the blind set (`--no-hard --prompts benchmarks/router/prompts-blind.jsonl`). The new skill is picked first on its own requests, and no neighbour loses a request it won before.
+4. A skill that cannot be told from a neighbour is not merged as a separate skill.
+
+Baseline on 85 skills, 2026-11-28, haiku: 99.0% first pick on the 629 written requests, 99.6% on the 255 blind ones (sonnet 100 of 100 blind). `--misses` writes each wrong first pick. The 404 hard requests are new and do not compare with earlier runs.
+
 ### Files
 
 - `router/prompts.jsonl` — ~50 realistic tasks (2–3 per skill, weighted to hard

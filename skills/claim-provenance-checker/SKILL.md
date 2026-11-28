@@ -1,6 +1,6 @@
 ---
 name: claim-provenance-checker
-description: "Paste a strategy/marketing claim or a doc of them; per claim: type (measured / cited / inferred / asserted / unverifiable), what would verify it, an evidence-only rewrite. Use before a deck, pitch, or landing page ships. Audits YOUR claims, not what AI says about you (brand-fact-checker's lane). Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Know which of your strategy or marketing claims you can back: paste a claim or a doc of them and get, per claim, its type (measured / cited / inferred / asserted / unverifiable), what would verify it, and an evidence-only rewrite. Use before a deck, pitch, or landing page ships. Audits YOUR claims, not what AI says about you (brand-fact-checker's lane). For a red-line against your brand rules, use brand-guardrails-review; for product facts in a finished piece, use pre-post-check; for whether it reads like AI, use brand-voice-checker. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Claim Provenance Checker

@@ -1,6 +1,6 @@
 ---
 name: launch-positioning
-description: "Write a finished positioning brief for a product, feature or company launch: the one-liner, who it is for and not for, what buyers use instead, the wedge, the enemy, proof pillars with their proof, and a short list of what is not yet true. Also gives three to five positioning directions to choose from, or a verdict on a wedge or one-liner someone already has. Use before any launch copy is written. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Write a finished positioning brief for a product, feature or company launch: the one-liner, who it is for and not for, what buyers use instead, the wedge, the enemy, proof pillars with their proof, and a short list of what is not yet true. Also gives three to five positioning directions to choose from, or a verdict on a wedge or one-liner someone already has. Use before any launch copy is written. For the standing positioning doc the whole brand keeps, use positioning-one-pager. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Launch Positioning

@@ -1,6 +1,6 @@
 ---
 name: brand-messaging-audit
-description: Audit a brand's existing marketing copy — homepage, deck, one-pager, about page — against its own strategy and voice, scored for pillar coverage, voice violations, off-strategy drift, and gaps, with prioritized fixes. Use when you have real copy and want to know how well it holds the line. Sharpest when connected to Jinn's Brand DNA over MCP.
+description: "Find out how well your live marketing copy holds your own strategy and voice: an audit of a brand's existing homepage, deck, one-pager or about page, scored for pillar coverage, voice violations, off-strategy drift, and gaps, with prioritized fixes. Use when you have real copy and want to know how well it holds the line. For whether the position itself works, use positioning-audit. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Brand Messaging Audit

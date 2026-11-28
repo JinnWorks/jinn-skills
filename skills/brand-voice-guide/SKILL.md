@@ -1,6 +1,6 @@
 ---
 name: brand-voice-guide
-description: "Write a finished brand voice guide: how the brand sounds, how it shifts by audience and channel, the words and moves it never uses and what to say instead, with every rule shown as a write-this-not-that pair and backed by the brand's own words where its writing is on hand. Use when a team, a freelance writer, an agency or an AI assistant needs one page to write from. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Write a finished brand voice guide: how the brand sounds, how it shifts by audience and channel, the words and moves it never uses and what to say instead, with every rule shown as a write-this-not-that pair and backed by the brand's own words where its writing is on hand. Use when a team, a freelance writer, an agency or an AI assistant needs one page to write from. For the whole brand (story, voice and look), use brand-story; for a brand file of products, buyers and proof, use product-truth-sheet. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Brand Voice Guide

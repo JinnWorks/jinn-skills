@@ -1,6 +1,6 @@
 ---
 name: competitor-profiler
-description: "Build a finished, sourced profile of one named competitor: what it claims, who it sells to, what it sells and charges, its proof, how it finds buyers, what its customers praise and complain about, where it genuinely wins and the one tension in its story. Every finding carries its source, its date and how sure it is. Also answers a single question about one rival (what they charge, what reviewers say) and refreshes an earlier profile. Use for depth on one rival, not a map of several. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Build a finished, sourced profile of one named competitor: what it claims, who it sells to, what it sells and charges, its proof, how it finds buyers, what its customers praise and complain about, where it genuinely wins and the one tension in its story. Every finding carries its source, its date and how sure it is. Also answers a single question about one rival (what they charge, what reviewers say) and refreshes an earlier profile. Use for depth on one rival, not a map of several. For a card a rep uses in a live deal, use battlecard-generator. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Competitor Profiler

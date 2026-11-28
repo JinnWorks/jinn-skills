@@ -1,6 +1,6 @@
 ---
 name: know-your-brand-dna
-description: Read a brand's Jinn Brand DNA back to you — identity, voice, positioning angle, and strategy layer — and confirm your MCP connection works. Use this first, right after connecting to Jinn, to verify the token and see what the other skills will ground on. Sharpest when connected to Jinn's Brand DNA over MCP.
+description: "See what Jinn knows about your brand and confirm your connection works: a plain readback of the brand's Jinn Brand DNA (identity, voice, positioning angle, and strategy layer) plus your token's plan and reachable brands. Use this first, right after connecting to Jinn, to verify the token and see what the other skills will ground on. For wiring the brand into a project so every session starts with it, use brand-context-injector. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Know Your Brand DNA

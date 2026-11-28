@@ -1,6 +1,6 @@
 ---
 name: swipe-brief-builder
-description: Turn 3 reference ads into ONE structured creative brief — concept, visual direction, copy angle, format, and CTA — one coherent direction, not three teardowns. Use when you have swipe-file inspiration and need a brief before writing copy. Free front door to Jinn's ad-intelligence Library. Sharpest when connected to Jinn's Brand DNA over MCP.
+description: "Turn 3 reference ads into ONE structured creative brief: concept, visual direction, copy angle, format, and CTA in one coherent direction, not three teardowns. Use when you have swipe-file inspiration and need a brief before writing copy. Free front door to Jinn's ad-intelligence Library. For taking each ad apart on its own, use ad-teardown. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Swipe Brief Builder

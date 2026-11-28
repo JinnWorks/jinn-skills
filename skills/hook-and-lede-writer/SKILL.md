@@ -1,6 +1,6 @@
 ---
 name: hook-and-lede-writer
-description: "Write ranked hook-and-opening pairs for one piece (the count the ask gives, ten when it gives none), best first, each with a one-line reason it works: every hook answers the question the piece is about, in the brand's own register, promising only what the piece can pay off. Works for a blog post, newsletter, a video's spoken first line or short script, an email subject, preview and first lines, a landing-page headline and subhead, or a post's first line, and can say which openings your material backs or score a hook you wrote. Use when choosing how to open before the piece is written. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Write ranked hook-and-opening pairs for one piece (the count the ask gives, ten when it gives none), best first, each with a one-line reason it works: every hook answers the question the piece is about, in the brand's own register, promising only what the piece can pay off. Works for a blog post, newsletter, a video's spoken first line or short script, an email subject, preview and first lines, a landing-page headline and subhead, or a post's first line, and can say which openings your material backs or score a hook you wrote. Use when choosing how to open before the piece is written. For paid-ad copy fitted to a platform's limits, use ad-copy-variants. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Hook & Lede Writer

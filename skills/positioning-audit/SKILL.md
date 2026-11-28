@@ -1,6 +1,6 @@
 ---
 name: positioning-audit
-description: "Judge whether a brand's positioning works and rewrite it when it does not: who it is for, what a buyer would use instead, what is truly different, the proof behind it, and whether the words a buyer meets first say so. Returns a plain verdict, the one cause behind the trouble with the line that shows it, and when needed a rewrite in the form the ask names (a one-line pitch by default, a hero or a positioning statement when asked) in different directions with one recommended. Use when you want to know if the position itself holds, not whether copy matches a strategy you already trust. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Judge whether a brand's positioning works and rewrite it when it does not: who it is for, what a buyer would use instead, what is truly different, the proof behind it, and whether the words a buyer meets first say so. Returns a plain verdict, the one cause behind the trouble with the line that shows it, and when needed a rewrite in the form the ask names (a one-line pitch by default, a hero or a positioning statement when asked) in different directions with one recommended. Use when you want to know if the position itself holds. For whether live copy carries a strategy you already trust, use brand-messaging-audit. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Positioning Audit
