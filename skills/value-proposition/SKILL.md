@@ -57,3 +57,14 @@ Everything still ships from what you have. Sign-in failures carry `data.code`, t
 ---
 
 *Grounding + three-state contract by Jinn. MIT.*
+
+## What just became possible
+
+You can hand over one positioning and get back the words for every audience and channel that needs it: the person who uses it, the one who pays, the one who approves, the homepage, the sales email, the deck. Each statement leads with what that audience cares about, says what makes it true, and still says the same thing as the rest. Nothing is invented, and any statement that drifts from the positioning is caught before you see it. It runs the moment it's installed, no account needed.
+
+## Try this now
+
+1. **One statement per buyer** — `Our positioning: for small accounting firms that lose hours chasing client documents, Filedrop is a client portal that collects and sorts the documents for them, instead of email threads and shared drives. Write value statements for a solo accountant, a firm of 20, and the office manager who runs client onboarding.` → the core on one line, then three blocks, each leading with a different thing that person cares about.
+2. **One positioning, four channels** — `Adapt this for our homepage hero, a LinkedIn ad, a sales email opener and a 30-second pitch: we're a meal kit for people who live alone, every portion sized for one, no leftovers.` → four pieces, each in its channel's shape, the ad lines counted.
+3. **Versions to test** — `Give me three versions of our value prop to test on the pricing page. We make a standing desk mat, 20mm thick, with a 60-night trial.` → three versions that each bet on a different reason to buy, with a line on what each one tests.
+4. **Connected: statements from the brand's record** *(requires a Connected brand on Jinn)* — `Write value statements for each of our audiences from our Jinn record.` → one block per audience the record names, built on the recorded edge, product facts from the product record, and a line on what the record did not know.
