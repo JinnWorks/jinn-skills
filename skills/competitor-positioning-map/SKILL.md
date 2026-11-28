@@ -1,6 +1,6 @@
 ---
 name: competitor-positioning-map
-description: "Build a finished positioning map of a brand against the rivals the user names: two axes chosen because they split the field, every player placed with its reason and its source, the crowded corner, the open space tested for real buyers, and the one move to make. Also covers a side-by-side comparison table, help choosing axes, and one map per audience. Competitors come from the user, never invented. Use to see where a brand sits and which position is worth claiming. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "See where your brand sits against the rivals you name and which position is worth claiming: a finished positioning map with two axes chosen because they split the field, every player placed with its reason and its source, the crowded corner, the open space tested for real buyers, and the one move to make. Also covers a side-by-side comparison table, help choosing axes, and one map per audience. Competitors come from the user, never invented. For a whole market or category mapped before you know the rivals, use market-map-lite. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Competitor Positioning Map

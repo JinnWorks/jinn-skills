@@ -1,6 +1,6 @@
 ---
 name: agent-readiness-checker
-description: "Check whether AI assistants can make sense of a site once they reach it: is the llms.txt accurate and specific, does structured data cover the pages that matter, does the brand name itself the same way everywhere, does the site advertise an agent endpoint, and is the content shaped so an assistant can lift answers from it. Returns a verdict, a short scorecard and paste-ready fixes ranked by impact. Use when a site is reachable but nobody knows if assistants read it right. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Check whether AI assistants can make sense of a site once they reach it: is the llms.txt accurate and specific, does structured data cover the pages that matter, does the brand name itself the same way everywhere, does the site advertise an agent endpoint, and is the content shaped so an assistant can lift answers from it. Returns a verdict, a short scorecard and paste-ready fixes ranked by impact. Use when a site is reachable but nobody knows if assistants read it right. For whether AI crawlers are allowed in at all, use agent-access-checker. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Agent Readiness Checker

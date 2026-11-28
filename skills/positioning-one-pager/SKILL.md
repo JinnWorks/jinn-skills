@@ -1,6 +1,6 @@
 ---
 name: positioning-one-pager
-description: "Write a finished, standing positioning one-pager: what the product is and who it is for, the real alternatives a buyer weighs (doing nothing included), what each one genuinely does well and where it falls short for this buyer, the gap they leave, where the brand stands in it, the proof behind that, and when to revisit. Use when a team needs the reference doc it keeps, not a launch brief, a copy audit or a 2x2 map. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Write a finished, standing positioning one-pager: what the product is and who it is for, the real alternatives a buyer weighs (doing nothing included), what each one genuinely does well and where it falls short for this buyer, the gap they leave, where the brand stands in it, the proof behind that, and when to revisit. Use when a team needs the reference doc it keeps, not a copy audit or a 2x2 map. For positioning one launch, use launch-positioning. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Positioning One-Pager

@@ -1,6 +1,6 @@
 ---
 name: calendar-planner
-description: "Plan a content calendar a team can actually keep: a week, two weeks, a month or a launch window of dated slots, each with its platform, format, theme, a specific angle and who makes it, plus how to batch the work and an honest count of the hours against the team's time. Use when you need the plan for what goes out when, not the posts themselves or a week-to-week rotation of existing properties. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Plan a content calendar a team can actually keep: a week, two weeks, a month or a launch window of dated slots across your platforms, each with its format, theme, a specific angle and who makes it, plus how to batch the work and an honest count of the hours against the team's time. Use when you need the plan for what goes out when, not the posts themselves. For deciding which of several products posts next, use content-rotation; for the plan with the posts written, use organic-social-plan; for the whole launch plan with phases and owners, use product-launch-playbook. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Calendar Planner

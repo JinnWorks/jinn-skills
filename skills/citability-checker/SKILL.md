@@ -1,6 +1,6 @@
 ---
 name: citability-checker
-description: Paste a post or article for a 0-100 citability score plus a per-dimension breakdown (extractable answers, sourced claims, structure, entity clarity). Use when asking will an answer engine cite this. Scores citability, not AI-tells (brand-voice-checker) or sourcing (claim-provenance-checker). Sharpest when connected to Jinn's Brand DNA over MCP.
+description: "Find out whether an answer engine would quote your post or article: a 0-100 citability score plus a per-dimension breakdown (extractable answers, sourced claims, structure, entity clarity), with every passage that costs it a citation quoted and fixed. Use when asking will an answer engine cite this. For a rewrite that makes the page quotable, use aeo-formatter; for whether it reads like AI, use brand-voice-checker. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Citability Checker

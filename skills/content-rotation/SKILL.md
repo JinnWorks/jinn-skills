@@ -1,6 +1,6 @@
 ---
 name: content-rotation
-description: "Decide what to post and on which day when several products or properties share one feed: a dated plan for a week, two weeks or a month, the single next post written ready to paste, or an audit of what has gone quiet. It remembers what already ran, so nothing gets pushed every day or forgotten for a month, and hands each plan slot to social-posts to write. Use when you need a rotation across things you sell, not one-off posts. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Know which product to post about on which day when several products, offers, services or locations share one feed: a dated plan for a week, two weeks or a month with the right mix of promo and other posts, the single next post written ready to paste, or an audit of what has gone quiet. It remembers what already ran, so nothing gets pushed every day or forgotten for a month, and hands each plan slot to social-posts to write. Use when you need a rotation across things you sell, not one-off posts. For a dated calendar of one brand's content with nothing to rotate, use calendar-planner; for a social plan with the posts written, use organic-social-plan. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Content Rotation

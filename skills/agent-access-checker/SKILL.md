@@ -1,6 +1,6 @@
 ---
 name: agent-access-checker
-description: "Check whether AI assistants and their crawlers can reach and read a site: a verdict for each named crawler from robots.txt and a live request as that crawler, whether llms.txt exists and is well formed, whether the raw page carries real content without JavaScript, and the exact fixes, ranked and ready to paste. Use when someone asks 'can ChatGPT see our site', wants to block AI training but stay in AI answers, or wants an access check before any AI-visibility work. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Check whether AI assistants and their crawlers can reach and read a site: a verdict for each named crawler from robots.txt and a live request as that crawler, whether llms.txt exists and is well formed, whether the raw page carries real content without JavaScript, and the exact fixes, ranked and ready to paste. Use when someone asks 'can ChatGPT see our site', wants to block AI training but stay in AI answers, or wants an access check before any AI-visibility work. For whether assistants understand the site once they are in, use agent-readiness-checker. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Agent Access Checker

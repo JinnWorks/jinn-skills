@@ -1,6 +1,6 @@
 ---
 name: messaging-ab-tester
-description: "Design a message test that can teach something (an email subject line, a headline, a value line or a post opener), with versions that each make a different bet about why people act, a hypothesis for each, and a plan sized to the audience you have. Then read pasted results and give an honest verdict, including when there is no winner yet. Use when you want message versions to test against each other, how many people a test needs, or a call on which version won. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "A message test that can teach something (an email subject line, a headline, a value line or a post opener): versions that each make a different bet about why people act, a hypothesis for each, and a plan sized to the audience you have. Then read pasted results and give an honest verdict, including when there is no winner yet. Use when you want message versions to test against each other, how many people a test needs, or a call on which version won. For finished value lines to use rather than test, use value-proposition. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Messaging A/B Tester

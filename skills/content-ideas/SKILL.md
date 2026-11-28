@@ -1,6 +1,6 @@
 ---
 name: content-ideas
-description: "Give a brand a batch of content ideas it can make: posts, videos, newsletter issues and blog topics, each with a working title, its format, platform and size, the first line written in the brand's voice, and the point the reader keeps and why they would stop. Most are ready to make now. Ideas come in a spread of shapes, never one formula repeated, with the ones to make first. Use when someone wants ideas to pick from for a week, a month, a platform or a moment, not a ranked strategy, a dated calendar or the finished posts. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Give a brand a batch of content ideas it can make: posts, videos, newsletter issues and blog topics, each with a working title, its format, platform and size, the first line written in the brand's voice, and the point the reader keeps and why they would stop. Most are ready to make now. Ideas come in a spread of shapes, never one formula repeated, with the ones to make first. Use when someone wants ideas to pick from for a week, a month, a platform or a moment, not a ranked strategy, a dated calendar or the finished posts. For marketing moves of any kind costed for your budget, use marketing-ideas-shortlist. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Content Ideas

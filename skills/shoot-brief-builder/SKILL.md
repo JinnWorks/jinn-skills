@@ -1,6 +1,6 @@
 ---
 name: shoot-brief-builder
-description: "Turn a product and an idea into a finished photo shoot brief a photographer, stylist or AI image tool can work from without a call: the look locked once, a shot list where every shot has a home, props in and out, the day's order and the delivery specs. Covers a full shoot day, a marketplace listing set (Amazon, Etsy, Shopify), a lifestyle shoot with people, a phone shoot by the founder and an AI image shoot. Use before any stills shoot. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Turn a product and an idea into a finished photo shoot brief a photographer, stylist or AI image tool can work from without a call: the look locked once so every shot matches, a shot list where every shot has a home, props in and out, the day's order and the delivery specs. Covers a full shoot day, a marketplace listing set (Amazon, Etsy, Shopify), a lifestyle shoot with people, a phone shoot by the founder and an AI image shoot. Use before any stills shoot, by camera or AI render. For a shot-by-shot board for a video, use storyboard-from-dna. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Shoot Brief Builder

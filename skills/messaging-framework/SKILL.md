@@ -1,6 +1,6 @@
 ---
 name: messaging-framework
-description: "Write a finished messaging framework for a brand or product: main message, three supporting points with proof, the line against the alternative, a block per main audience, the voice, how it flexes by channel, objections answered, and tagline, pitch and boilerplate. Use when a team needs one set of words every page, pitch and post draws from. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "One set of words every page, pitch and post draws from: a finished messaging framework for a brand or product with the main message, three supporting points with proof, the line against the alternative, a block per main audience, the voice, how it flexes by channel, objections answered, and tagline, pitch and boilerplate. Use when a team needs one source of words, or the site, deck and posts all describe you differently. For a brand file of products, buyers and proof that writers start from, use product-truth-sheet; for value statements per channel once positioning is set, use value-proposition. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Messaging Framework

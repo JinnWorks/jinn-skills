@@ -1,6 +1,6 @@
 ---
 name: video-ad-plan
-description: "Plan short video ads that only say what the brand can back up: for each ad the hook with variants to test, the script line by line with the on-screen text, the shot list, the sound, and the source of every claim spoken or shown. Use when you need paid video ads (TikTok, Reels, Shorts, YouTube, LinkedIn) planned so a team or an editor can make them, not a creator's UGC script or a frame-by-frame board. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Plan short video ads that only say what the brand can back up: for each ad the hook with variants to test, the script line by line with the on-screen text, the shot list, the sound, and the source of every claim spoken or shown. Use when you need paid video ads (TikTok, Reels, Shorts, YouTube, LinkedIn) planned so a team or an editor can make them, not a creator's UGC script. For a frame-by-frame board with the look locked, use storyboard-from-dna. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Video Ad Plan

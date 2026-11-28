@@ -1,6 +1,6 @@
 ---
 name: ad-copy-variants
-description: "Write a testable set of paid-ad copy for a named platform (Meta, Google Search, TikTok or LinkedIn): variants that each bet on a different angle, counted against the platform's limits, in the brand's voice, with claims a platform or a lawyer would not reject. Use when you need ad copy to load and test, not a critique of someone else's ad. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Write a testable set of paid-ad copy for a named platform (Meta, Google Search, TikTok or LinkedIn): variants that each bet on a different angle, counted against the platform's limits, in the brand's voice, with claims a platform or a lawyer would not reject. Use when you need ad copy to load and test. For ranked openings for a post, video, email or page, use hook-and-lede-writer; to take apart someone else's ad, use ad-teardown. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Ad Copy Variants

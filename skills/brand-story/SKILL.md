@@ -1,6 +1,6 @@
 ---
 name: brand-story
-description: "Build a brand's identity and story as one finished foundation document: the brand in one line, its story written out as an About page, a short bio and a one-liner, how it sounds with say-this-not-that pairs, and how it looks (colour, type, photography, a logo brief, packaging) as rules a designer can follow. Use when a new business needs its brand from scratch, or an existing one needs its scattered pieces made into one coherent brand. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Build a brand's identity and story as one finished foundation document: the brand in one line, its story written out as an About page, a short bio and a one-liner, how it sounds with say-this-not-that pairs, and how it looks (colour, type, photography, a logo brief, packaging) as rules a designer can follow. Use when a new business needs its brand from scratch, or an existing one needs its scattered pieces made into one coherent brand. For a voice guide alone, use brand-voice-guide; to write down the brand you already have for writers and assistants, use product-truth-sheet. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Brand Story

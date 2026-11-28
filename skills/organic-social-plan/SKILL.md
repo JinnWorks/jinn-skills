@@ -1,6 +1,6 @@
 ---
 name: organic-social-plan
-description: "Plan a brand's organic social and write the posts that go with it: which platforms and what each one is for, a weekly rhythm priced against the hours the team really has, a short daily reply routine, how to tell at 30 days whether it is working, and two weeks of dated posts ready to paste, each with a picture line or a shot script. Use when someone wants the plan and the posts together, not posts alone or a calendar of empty slots. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Plan a brand's organic social and write the posts that go with it: which platforms and what each one is for, a weekly rhythm priced against the hours the team really has, a short daily reply routine, how to tell at 30 days whether it is working, and two weeks of dated posts ready to paste, each with a picture line or a shot script. Use when someone wants the plan and the posts together, not posts alone. For dated slots without the writing, use calendar-planner; for sharing one feed between several products, use content-rotation. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Organic Social Plan

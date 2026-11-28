@@ -1,6 +1,6 @@
 ---
 name: storyboard-from-dna
-description: Turn a video concept into a shot-by-shot storyboard carrying brand identity, with a continuity spine held across shots. Use before a shoot or AI-video render. Not `shoot-brief-builder` (shoot-day brief); not `on-brand-artifact-builder` (HTML artifact); not `ugc-script-writer` (spoken script). Sharpest when connected to Jinn's Brand DNA over MCP.
+description: "Turn a video concept into a shot-by-shot storyboard carrying brand identity: every shot numbered so a director, editor or AI-video tool can follow it without a call, with a continuity spine held across shots. Use before a video shoot or AI-video render. Not ugc-script-writer (spoken script) or on-brand-artifact-builder (HTML artifact). For a stills photo shoot or AI image shoot, use shoot-brief-builder; for paid video ads planned with hooks, script and claim sources, use video-ad-plan. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Storyboard From DNA

@@ -1,6 +1,6 @@
 ---
 name: marketing-ideas-shortlist
-description: "Give a business a short, ranked list of marketing ideas it can actually afford and staff: each named by what happens, resting on a fact about this business, with the first small test costed in cash and hours, what counts as working and when to check, plus the two to start this month and what was cut and why. Use when someone wants a few ideas that fit their size and budget, not a library of tactics, a campaign brief or a dated plan. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Give a business a short, ranked list of marketing ideas it can actually afford and staff: each named by what happens, resting on a fact about this business, with the first small test costed in cash and hours, what counts as working and when to check, plus the two to start this month and what was cut and why. Use when someone wants a few ideas that fit their size and budget, not a library of tactics, a campaign brief or a dated plan. For topics to post, film or publish, use content-ideas. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Marketing Ideas Shortlist

@@ -1,6 +1,6 @@
 ---
 name: battlecard-generator
-description: "Build a one-page sales battlecard against one named competitor, or against doing nothing: a 30-second version, what to say first, where we win, where they win and where it is close, early questions, objection replies that concede what is true, a side-by-side table with a verdict per row, and when to walk away. Every fact about the rival carries its source and date. Use when a rep, a founder or a team is about to meet that rival in a deal, a stockist meeting or a customer question. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Build a one-page sales battlecard against one named competitor, or against doing nothing: a 30-second version, what to say first, where we win, where they win and where it is close, early questions, objection replies that concede what is true, a side-by-side table with a verdict per row, and when to walk away. Every fact about the rival carries its source and date. Use when a rep, a founder or a team is about to meet that rival in a deal, a stockist meeting or a customer question. For a full sourced research profile of one rival, use competitor-profiler. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Battlecard Generator

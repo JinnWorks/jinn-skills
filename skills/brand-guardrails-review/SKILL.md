@@ -1,6 +1,6 @@
 ---
 name: brand-guardrails-review
-description: "Red-line a draft before it ships (a post, ad, email, landing page, a set of variants, or the words on an image) against a brand's banned words, voice, strategy and claims rules: a plain verdict, every problem quoted with the rule it breaks and a rewrite, each claim kept, rewritten or cut, required legal text left word for word, and the clean copy ready to paste. Use when the copy is already written and needs checking, not writing. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Red-line a draft before it ships (a post, ad, email, landing page, a set of variants, or the words on an image) against your brand's banned words, voice, strategy and claims rules: a plain verdict, every problem quoted with the rule it breaks and a rewrite, each claim kept, rewritten or cut, required legal text left word for word, and the clean copy ready to paste. Use when the copy is already written and needs checking, not writing. For checking product facts in a finished piece, use pre-post-check; for whether it reads like AI, use brand-voice-checker; for the evidence behind strategy claims in a deck, use claim-provenance-checker. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Brand Guardrails Review

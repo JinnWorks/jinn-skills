@@ -1,6 +1,6 @@
 ---
 name: brand-context-injector
-description: "Wire a brand's context into a project once: register the Jinn connection in the user's agent (Claude Code or any MCP client), or fall back to the brand's own site, llms.txt, brand.json or the user's own notes, then write one dated stanza into the project's CLAUDE.md or AGENTS.md that gives every later session the brand's voice, words, look, products and gaps, and where the live record is. Use when starting a project on a brand or refreshing an old stanza. Wires the connection; it is not a DNA readback, a site audit or an llms.txt writer. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Wire a brand's context into a project once: register the Jinn connection in the user's agent (Claude Code or any MCP client), or fall back to the brand's own site, llms.txt, brand.json or the user's own notes, then write one dated stanza into the project's CLAUDE.md or AGENTS.md that gives every later session the brand's voice, words, look, products and gaps, and where the live record is. Use when starting a project on a brand or refreshing an old stanza. Wires the connection; it is not a site audit or an llms.txt writer. For a readback of what Jinn knows about the brand, use know-your-brand-dna. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Brand Context Injector

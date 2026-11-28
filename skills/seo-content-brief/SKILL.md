@@ -1,6 +1,6 @@
 ---
 name: seo-content-brief
-description: "Write a finished SEO content brief a writer can draft from today: which page to write or update for a search term, what the searcher wants, what the pages ranking now cover and miss, the angle that beats them, title and meta description with character counts, a heading-by-heading outline with word targets, internal links and the sources read. One keyword or a batch of up to 20, ranked. Uses web search only, never invented search volumes. Use when deciding what to write to rank and handing it to a writer. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Write a finished SEO content brief a writer can draft from today, for each search term you want traffic from: which page to write or update, what the searcher wants, what the pages ranking now cover and miss, the angle that beats them, title and meta description with character counts, a heading-by-heading outline with word targets, internal links and the sources read. One keyword or a batch of up to 20, ranked. Uses web search only, never invented search volumes. Use when deciding what to write to rank and handing it to a writer. For rewriting a page that already exists so AI answers can quote it, use aeo-formatter. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # SEO Content Brief

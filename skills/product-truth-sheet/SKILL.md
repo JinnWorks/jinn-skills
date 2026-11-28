@@ -1,6 +1,6 @@
 ---
 name: product-truth-sheet
-description: "Write a brand down once: one finished brand context file that every writer, freelancer, agency and assistant starts from. It covers what the brand sells product by product, who buys and what stops them, their own words, how the brand differs from named alternatives, the voice with example lines, what to say and never say, required wording, proof and the look. Drafts from the brand's site, reviews and your notes, sizes itself to the length you ask for, and updates one section at a time. Use when you are tired of re-explaining your brand. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Stop re-explaining your brand: one finished brand context file that every writer, freelancer, agency and assistant starts from. It writes the brand down once: what it sells product by product, who buys and what stops them, their own words, how the brand differs from named alternatives, the voice with example lines, what to say and never say, required wording, proof and the look. Drafts from the brand's site, reviews and your notes, sizes itself to the length you ask for, and updates one section at a time. For the main message every page draws from, use messaging-framework; for value lines per channel, use value-proposition; for a voice guide alone, use brand-voice-guide; to create or rebuild the brand itself, use brand-story. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Product Truth Sheet
