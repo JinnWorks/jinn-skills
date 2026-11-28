@@ -104,6 +104,9 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `organic-social-plan` | An organic social plan with the posts written: platforms and their jobs, a weekly rhythm priced in hours, a daily reply routine, and two weeks of dated posts |
 | `pre-post-check` | A last-minute check of any finished piece against the product's facts: a plain call (send it, send with fixes, or hold) and the piece back, corrected |
 | `tiktok-shop-content-plan` | A dated run of TikTok Shop videos with the scripts written: product, format, first frame, spoken lines, on-screen text, caption and buy link, batched into filming sessions |
+| `content-brief` | A finished one-page brief for one piece of content that a writer, freelancer or agency can draft from without a meeting |
+| `content-ideas` | A batch of content ideas a brand can make: each with a working title, format, platform and size, the first line written in the brand's voice, and the point the reader keeps |
+| `product-answers` | Correct answers to customers' product questions in the brand's voice: one reply, a batch, a finished FAQ page, or a set of saved support replies |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
