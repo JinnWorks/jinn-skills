@@ -141,7 +141,8 @@ function buildPrompt(task) {
 function callClaude(model, promptText) {
   return new Promise((resolve) => {
     const child = spawn('claude',
-      ['-p', '--model', model, '--output-format', 'json', '--strict-mcp-config', '--mcp-config', emptyMcp],
+      // --disable-slash-commands: the machine's own installed skills must not be candidates.
+      ['-p', '--model', model, '--output-format', 'json', '--disable-slash-commands', '--strict-mcp-config', '--mcp-config', emptyMcp],
       { stdio: ['pipe', 'pipe', 'pipe'] })
     let out = '', err = ''
     child.stdout.on('data', (d) => (out += d))
