@@ -104,6 +104,9 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `organic-social-plan` | An organic social plan with the posts written: platforms and their jobs, a weekly rhythm priced in hours, a daily reply routine, and two weeks of dated posts |
 | `pre-post-check` | A last-minute check of any finished piece against the product's facts: a plain call (send it, send with fixes, or hold) and the piece back, corrected |
 | `tiktok-shop-content-plan` | A dated run of TikTok Shop videos with the scripts written: product, format, first frame, spoken lines, on-screen text, caption and buy link, batched into filming sessions |
+| `content-brief` | A finished one-page brief for one piece of content that a writer, freelancer or agency can draft from without a meeting |
+| `content-ideas` | A batch of content ideas a brand can make: each with a working title, format, platform and size, the first line written in the brand's voice, and the point the reader keeps |
+| `product-answers` | Correct answers to customers' product questions in the brand's voice: one reply, a batch, a finished FAQ page, or a set of saved support replies |
 | `brand-story` | A brand's identity and story as one finished foundation document: the brand in one line, the About page, a short bio, how it sounds and how it looks as rules a designer can follow |
 | `content-strategy` | What a brand should publish and in what order: three to five themes tied to what it sells, a ranked topic list with the reason for the order, and what to update or stop |
 | `ideal-customer-profile` | A finished ideal customer profile: a one-line definition to qualify against, how to recognise one, who buys and who uses, what starts their search and their pains ranked |
