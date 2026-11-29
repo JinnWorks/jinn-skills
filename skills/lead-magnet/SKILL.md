@@ -145,6 +145,7 @@ You can ask "what should we give away to get emails?" and get back the answer an
 - `email-sequence` — the lead-nurture emails that follow the delivery email.
 - `landing-page-copy` — a full page around the magnet when a few lines are not enough.
 - `content-ideas` — open posts that point people to the magnet.
+- `popup-and-signup-copy` — the popup that offers the magnet to site visitors.
 - `brand-guardrails-review` — a last red-line on the magnet before it goes out.
 
 ---
