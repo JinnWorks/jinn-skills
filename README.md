@@ -1,6 +1,6 @@
 # Jinn Skills
 
-91 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
+95 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
 
 - **Standalone:** a complete, client-ready deliverable from the skill's own procedure.
 - **Connected (Jinn MCP):** the same deliverable, anchored to a brand's actual positioning wedge, banned words, audience tribes, and messaging pillars.
@@ -29,7 +29,7 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 **Result: the correct skill ranked first in 97.3% of successfully-parsed calls — every model, all 59 skills.** 452 of 1575 calls (28.7%) returned a malformed tool call and are excluded from the accuracy denominator; they are reported in full in the results file. The benchmark measures routing (the right skill fires), not output quality. Harness, prompts, and full results are in this repo — run it yourself: [`benchmarks/`](./benchmarks/), latest report [`benchmarks/router/results/2026-08-15-deep-59.md`](./benchmarks/router/results/2026-08-15-deep-59.md).
 <!-- measured-activation:end -->
 
-> **About this figure.** It was measured on 2026-08-15, on the 59 skills then in the catalog. The catalog now has 91 skills and many descriptions have been rewritten since, so the figure describes that earlier catalog. A re-run on the full catalog is pending; this block will be regenerated from it.
+> **About this figure.** It was measured on 2026-08-15, on the 59 skills then in the catalog. The catalog now has 95 skills and many descriptions have been rewritten since, so the figure describes that earlier catalog. A re-run on the full catalog is pending; this block will be regenerated from it.
 
 ## Skills
 
@@ -126,6 +126,10 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `creator-vetting` | A go, go-with-conditions or no-go call on a creator or a shortlist: audience match, whether their numbers hold up, red flags, and the gifting, affiliate or paid terms to offer with the math |
 | `customer-survey-kit` | A customer survey ready to load: eight questions or fewer checked for leading wording, the invite and reminder, who to send it to, and a sheet for sorting the answers |
 | `referral-program` | A refer-a-friend program ready to switch on: rewards sized from your prices, the refer and landing pages, share messages, the two emails and the terms |
+| `lead-magnet` | The free thing to give away for emails, picked and made: the choice and why, the whole checklist, guide, template, quiz or email course written out, the signup page lines and the delivery email |
+| `sms-program` | A text message program set up and written: the sign-up and consent wording, the STOP and HELP replies, the automated texts and campaign texts with their timing, and every text with its length counted |
+| `newsletter-edition` | This week's newsletter ready to send: subject line with two alternates, preview text, a lead piece, shorter sections, a clear button for each announcement and a sign-off, in the brand's voice |
+| `brand-collab-plan` | A brand partnership plan: three to six partner brands that sell to your buyers, ranked on audience overlap with one collab idea each, then the top pick in full with the pitch email and who does what, by when |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
