@@ -132,8 +132,8 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `brand-collab-plan` | A brand partnership plan: three to six partner brands that sell to your buyers, ranked on audience overlap with one collab idea each, then the top pick in full with the pitch email and who does what, by when |
 | `site-seo-audit` | Why your site isn't showing up on Google, from a read of the live site: the fix to make first, the rest in order with the line each one quotes, a pass or fail check by area, and new titles and meta descriptions ready to paste |
 | `homepage-audit` | Why visitors land on your homepage and don't buy: the five-second test quoted, a score for each part of the page, three new headlines, and the fixes sorted into this week and this month |
-| `interview-prep` | A prep pack for one booked podcast, radio slot, panel or interview: three stories cut to be told aloud, the hard questions with short spoken answers, what never to say on air, a host intro and a closing plug |
-| `brand-community-plan` | A call on whether to start (or revive) the brand's own customer group, and the kit to open it: platform, welcome message, house rules, the first month of posts to paste, and the ask to a customer host |
+| `interview-prep` | A prep pack for one booked podcast, radio slot, panel or interview: a 30-second opening answer, three stories cut to be told aloud, the hard questions with short spoken answers, lines made to be clipped, what never to say on air, the host intro, the plug and a day-by-day plan to the date |
+| `brand-community-plan` | A call on whether to start (or revive) the brand's own customer group, sized to the brand, and the kit to open it: platform, welcome message, house rules, the first month of posts to fit the host's time, how customers find it, and the ask to a customer host |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
