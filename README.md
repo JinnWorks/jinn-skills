@@ -1,6 +1,6 @@
 # Jinn Skills
 
-100 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
+103 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
 
 - **Standalone:** a complete, client-ready deliverable from the skill's own procedure.
 - **Connected (Jinn MCP):** the same deliverable, anchored to a brand's actual positioning wedge, banned words, audience tribes, and messaging pillars.
@@ -29,7 +29,7 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 **Result: the correct skill ranked first in 97.3% of successfully-parsed calls — every model, all 59 skills.** 452 of 1575 calls (28.7%) returned a malformed tool call and are excluded from the accuracy denominator; they are reported in full in the results file. The benchmark measures routing (the right skill fires), not output quality. Harness, prompts, and full results are in this repo — run it yourself: [`benchmarks/`](./benchmarks/), latest report [`benchmarks/router/results/2026-08-15-deep-59.md`](./benchmarks/router/results/2026-08-15-deep-59.md).
 <!-- measured-activation:end -->
 
-> **About this figure.** It was measured on 2026-08-15, on the 59 skills then in the catalog. The catalog now has 100 skills and many descriptions have been rewritten since, so the figure describes that earlier catalog. A re-run on the full catalog is pending; this block will be regenerated from it.
+> **About this figure.** It was measured on 2026-08-15, on the 59 skills then in the catalog. The catalog now has 103 skills and many descriptions have been rewritten since, so the figure describes that earlier catalog. A re-run on the full catalog is pending; this block will be regenerated from it.
 
 ## Skills
 
@@ -135,6 +135,9 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `new-product-test-plan` | Whether people will pay for a new product before you make a batch: the assumption most likely to sink it, the test that fits your shop with every page, email, post and ad written out, pass and kill lines worked from your prices and costs, and a sheet that makes the go, change or stop call |
 | `tracking-plan` | Which posts, emails, ads, creators and partners actually bring sales: a tagged link for every channel with one naming rule, the store events to count, set-up steps for Shopify or WooCommerce with Google and Meta, and a test purchase that shows the numbers are real |
 | `site-test-plan` | What to test on your store's site, in what order, and whether you have the visitors to test at all: ranked test ideas from what customers say, a sheet for the top tests with the win line and the weeks it takes, a plain answer when traffic is too small, and a read-out sheet that makes the call |
+| `wholesale-program-kit` | Wholesale set up so shops can stock you: a wholesale price for every product worked from your shelf price and real cost with both margins shown, minimums, case packs and terms, the line sheet, the order form, the shop application and the replies to buyers who ask |
+| `crowdfunding-campaign-kit` | A reward crowdfunding campaign for a new physical product: the goal worked from your real batch cost, shipping and fees, reward tiers that each pay their way, the campaign page, video script, pre-launch emails, launch-day messages, updates, backer survey and delay update |
+| `returns-and-exchanges-kit` | Your returns and exchanges sorted: the policy decided for what you sell, what a return costs you from your own prices, the returns page, the line for product pages and checkout, the start-a-return steps, every return and exchange email, and replies for returns outside the rules |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
