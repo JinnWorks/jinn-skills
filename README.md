@@ -132,8 +132,8 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `brand-collab-plan` | A brand partnership plan: three to six partner brands that sell to your buyers, ranked on audience overlap with one collab idea each, then the top pick in full with the pitch email and who does what, by when |
 | `site-seo-audit` | Why your site isn't showing up on Google, from a read of the live site: the fix to make first, the rest in order with the line each one quotes, a pass or fail check by area, and new titles and meta descriptions ready to paste |
 | `homepage-audit` | Why visitors land on your homepage and don't buy: the five-second test quoted, a score for each part of the page, three new headlines, and the fixes sorted into this week and this month |
-| `blog-post-writer` | A finished blog post ready to paste: title with alternates, search title, description and web address, sections that each make one point, link slots, one call to action and a check list |
-| `product-naming` | Names for a new flavor, shade, scent or line that fit the range: a top pick, a shortlist of five checked aloud and against your range, and 10 to 12 more names grouped by idea |
+| `blog-post-writer` | A finished blog article ready to paste: the title, an opening that answers at once, sections that each make a point and a call to action, then the search title, description and web address, links to add, an email and social cut, and a check of every product or health line |
+| `product-naming` | A name for a new flavor, shade, scent or line, picked and shown on the pack and in a launch line, with a ranked shortlist of five checked against your range, six to eight more names by idea, and the checks to run before you commit |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
