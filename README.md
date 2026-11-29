@@ -122,6 +122,12 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `video-ad-plan` | Finished short video ad plans an editor can make: hooks with variants to test, the script line by line with on-screen text, the shot list, the sound, and the source of every claim |
 | `retargeting-sequence` | A retargeting sequence for site visitors who leave without buying: audiences and windows, the message and proof at each stage, how often each person sees an ad and when they drop out, and every ad written out |
 | `ad-policy-check` | A pre-submit check of a finished ad against each platform's ad rules: a verdict per platform, each risky line quoted with the policy words behind it, the disclosures it needs, and the corrected ad ready to paste |
+| `cancel-and-payment-recovery` | A subscription's cancel flow and failed-payment emails written out in full: the reason picker, a save offer per reason, the confirmation screen and email, and the card-failed emails and notice with their timing |
+| `sms-program` | A text message program set up and written: the sign-up and consent wording, the STOP and HELP replies, the automated texts and campaign texts with their timing, and every text with its length counted |
+| `newsletter-edition` | This week's newsletter ready to send: subject line with two alternates, preview text, a lead piece, shorter sections, one clear ask and a sign-off, in the brand's voice |
+| `popup-and-signup-copy` | A signup popup ready to paste: the offer, headline, body, button and no-thanks line, form and consent, when and to whom it shows, the mobile version, the thank-you screen, and two versions to test |
+| `lead-magnet` | The free thing to give away for emails, picked and made: the choice and why, the whole checklist, guide, template, quiz or email course written out, the signup page lines and the delivery email |
+| `creator-vetting` | A go, go-with-conditions or no-go call on a creator or a shortlist: audience match, whether their numbers hold up, red flags, and the gifting, affiliate or paid terms to offer with the math |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
