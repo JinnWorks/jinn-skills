@@ -132,7 +132,7 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `brand-collab-plan` | A brand partnership plan: three to six partner brands that sell to your buyers, ranked on audience overlap with one collab idea each, then the top pick in full with the pitch email and who does what, by when |
 | `site-seo-audit` | Why your site isn't showing up on Google, from a read of the live site: the fix to make first, the rest in order with the line each one quotes, a pass or fail check by area, and new titles and meta descriptions ready to paste |
 | `homepage-audit` | Why visitors land on your homepage and don't buy: the five-second test quoted, a score for each part of the page, three new headlines, and the fixes sorted into this week and this month |
-| `press-pitch-and-release` | A press kit a reporter would run: the story picked from what the brand really has, a short pitch email to each kind of outlet with one follow-up each, and a one-page press release ready to post |
+| `press-pitch-and-release` | A press kit for one story: the pitch email with five subject lines and its follow-up, a one-page press release ready to post, the publications to send it to with the angle for each, when each piece goes out, and the press kit to have ready |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
