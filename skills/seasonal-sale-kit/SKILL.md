@@ -31,7 +31,8 @@ The source check covers the whole answer. Every count, every "every" or "all", e
 | **Bare** ("plan our Black Friday sale") | The whole kit on the defaults in step 3, every message in full. |
 | **Offer and dates already set** | The run and every message on their offer, exactly; the offer section becomes the floor sum and the in-and-out list. |
 | **A gifting moment** (Christmas, Mother's Day, Father's Day, Valentine's) | Full price by default: a gift guide built from real products, bundles only from products the sources name, a gift card after the last shipping date, and the last-day-to-order message. Money off only when the user asks for it. |
-| **Little time left** (under 7 days to the start) | A shorter run: drop the teaser, keep early access only if a list exists, and say in one line what was dropped. A sale date already past: say so, then the after-sale steps or the next date. |
+| **Little time left** (under 7 days to the start) | A shorter run: drop the teaser, keep early access only if a list exists, and say in one line what was dropped. |
+| **The sale date has already passed** (a Black Friday kit asked for in December) | Say so in one line, then lead with what can still be done now, written out in full: a late or extended offer on the same floor (only if the owner wants one), a thank-you or follow-up to buyers, a way to clear leftover stock, and what worked written down while it is fresh. Only then next year's sale as the dated run. |
 | **Sold mostly through other shops or marketplaces** | The sale on the brand's own site and channels; one line each on running the marketplace's own deal tool and telling stockists, nothing written for them unless asked. |
 | **A depth inside the sale ask** ("plan our sale at 30% off, can we take it?") | The floor sum on every product named, one plain verdict, then the kit at the depth that holds. An offer question with no sale to plan goes to `offer-rebuild`. |
 
