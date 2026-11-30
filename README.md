@@ -1,6 +1,6 @@
 # Jinn Skills
 
-109 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
+114 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
 
 - **Standalone:** a complete, client-ready deliverable from the skill's own procedure.
 - **Connected (Jinn MCP):** the same deliverable, anchored to a brand's actual positioning wedge, banned words, audience tribes, and messaging pillars.
@@ -29,7 +29,7 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 **Result: the correct skill ranked first in 97.3% of successfully-parsed calls — every model, all 59 skills.** 452 of 1575 calls (28.7%) returned a malformed tool call and are excluded from the accuracy denominator; they are reported in full in the results file. The benchmark measures routing (the right skill fires), not output quality. Harness, prompts, and full results are in this repo — run it yourself: [`benchmarks/`](./benchmarks/), latest report [`benchmarks/router/results/2026-08-15-deep-59.md`](./benchmarks/router/results/2026-08-15-deep-59.md).
 <!-- measured-activation:end -->
 
-> **About this figure.** It was measured on 2026-08-15, on the 59 skills then in the catalog. The catalog now has 109 skills and many descriptions have been rewritten since, so the figure describes that earlier catalog. A re-run on the full catalog is pending; this block will be regenerated from it.
+> **About this figure.** It was measured on 2026-08-15, on the 59 skills then in the catalog. The catalog now has 114 skills and many descriptions have been rewritten since, so the figure describes that earlier catalog. A re-run on the full catalog is pending; this block will be regenerated from it.
 
 ## Skills
 
@@ -132,9 +132,12 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `brand-collab-plan` | A brand partnership plan: three to six partner brands that sell to your buyers, ranked on audience overlap with one collab idea each, then the top pick in full with the pitch email and who does what, by when |
 | `site-seo-audit` | Why your site isn't showing up on Google, from a read of the live site: the fix to make first, the rest in order with the line each one quotes, a pass or fail check by area, and new titles and meta descriptions ready to paste |
 | `homepage-audit` | Why visitors land on your homepage and don't buy: the five-second test quoted, a score for each part of the page, three new headlines, and the fixes sorted into this week and this month |
+| `product-page-audit` | Why a product page isn't selling, from a buyer's read of the live page on a phone: the one fix that matters most, then the rest in order, each quoting what the page shows, why it costs sales and the new words to put there |
+| `press-pitch-and-release` | A press kit for one story: the pitch email with five subject lines and its follow-up, a one-page press release ready to post, the publications to send it to with the angle for each, when each piece goes out, and the press kit to have ready |
 | `giveaway-kit` | A giveaway ready to run: the way people enter chosen for your goal, the official rules in plain words, every post and email written out, a day-by-day run, a fair draw with a record of the pick, and the lines a lawyer or the platform must confirm |
 | `affiliate-program` | An affiliate program blogs, review sites and creators can apply to: commission worked from your prices and costs, the terms, the recruiting message with two follow-ups, the application page, the welcome pack and a monthly check |
 | `loyalty-program` | A loyalty program ready to switch on: how customers earn and spend points, what a point is worth, the cost of every reward from your prices, every message written out and the terms in plain words, or a stamp card for a counter business |
+| `seasonal-sale-kit` | A seasonal sale ready to load and schedule: the dated run counted back from the sale and the last day to order, every email, text, social post and banner line written out, the offer and its floor worked from your prices, the site checklist and a day-before ready check |
 | `new-product-test-plan` | Whether people will pay for a new product before you make a batch: the assumption most likely to sink it, the test that fits your shop with every page, email, post and ad written out, pass and kill lines worked from your prices and costs, and a sheet that makes the go, change or stop call |
 | `tracking-plan` | Which posts, emails, ads, creators and partners actually bring sales: a tagged link for every channel with one naming rule, the store events to count, set-up steps for Shopify or WooCommerce with Google and Meta, and a test purchase that shows the numbers are real |
 | `site-test-plan` | What to test on your store's site, in what order, and whether you have the visitors to test at all: ranked test ideas from what customers say, a sheet for the top tests with the win line and the weeks it takes, a plain answer when traffic is too small, and a read-out sheet that makes the call |
@@ -143,7 +146,9 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 | `preorder-kit` | Orders taken before the stock is in: the pre-order terms, how many to sell worked from your batch size, the product-page block and cart line, the confirmation, progress, delay and shipping emails, and replies for "where is my order" |
 | `order-notification-emails` | The emails your store sends on its own after an order, rewritten to sound like you and cut 'where is my order?' messages: confirmation, shipping, out for delivery, delivered, delay, changed, cancelled, refund, pickup and gift note, paste-ready in your platform's own fields with a plain-text version |
 | `email-send-calendar` | This month's sale and promo emails planned and written: a dated send calendar with the day and time, who gets each send and who is left out, the offer, subject lines and the full email, with useful sends between sales, rest days and a quiet week after a big sale |
+| `cancel-and-payment-recovery` | Your subscription's cancel flow and failed-payment emails written out in full: a why-are-you-leaving picker, a save offer matched to each reason, the confirmation screen and email, and the timed emails and account notice that bring back customers whose card failed |
 | `blog-post-writer` | A finished long-form article for your website's blog, ready to paste: the title, an opening that answers at once, sections that each make a point and a call to action, then the search title, description and web address, links to add, an email and social cut, and a check of every product or health line |
+| `product-naming` | A name for a new flavor, shade, scent or line, picked and shown on the pack and in a launch line, with a ranked shortlist of five checked against your range, six to eight more names by idea, and the checks to run before you commit |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
