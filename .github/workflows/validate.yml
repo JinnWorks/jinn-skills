@@ -27,3 +27,5 @@ jobs:
       # Every skill sits in exactly one category (categories.json).
       - name: Skill categories
         run: node scripts/categories.mjs
+      - name: Skill catalog
+        run: node scripts/catalog.mjs --check

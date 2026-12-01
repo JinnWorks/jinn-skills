@@ -1,0 +1,581 @@
+{
+  "version": 1,
+  "count": 115,
+  "skills": [
+    {
+      "name": "ad-copy-variants",
+      "description": "Write a testable set of paid-ad copy for a named platform (Meta, Google Search, TikTok or LinkedIn): variants that each bet on a different angle, counted against the platform's limits, in the brand's voice, with claims a platform or a lawyer would not reject. Use when you need ad copy to load and test. For ranked openings for a post, video, email or page, use hook-and-lede-writer; to take apart someone else's ad, use ad-teardown. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "ad-policy-check",
+      "description": "Find out whether a finished ad will get rejected before you submit it (Meta, Google, TikTok, LinkedIn, Pinterest and others): a verdict per platform, each line likely to be rejected quoted with why and the platform's own policy words it rests on, the disclosures the ad needs, and the corrected ad ready to paste. Says plainly when it could not read a platform's current policy. Use when the ad is done and you want it through review. For a red-line against your brand's own rules, use brand-guardrails-review. For checking product facts in a finished piece, use pre-post-check. For the evidence behind claims in a deck, use claim-provenance-checker. For taking apart someone else's ad, use ad-teardown. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "ad-teardown",
+      "description": "Take apart ads you already have (one ad, a handful from one advertiser, or a few rivals side by side): what each ad is betting on, its hook, angle, proof, offer, call to action and format, what to borrow and what to leave, and what to test next. Use when you want to understand someone's creative, not map a whole market. For one creative brief built from several reference ads, use swipe-brief-builder; for a new set of ad copy, use ad-copy-variants. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "aeo-formatter",
+      "description": "Your existing page (or URL) rewritten for answer-engine extraction: answer-first sections, definition blocks, sourced claims, schema recs. Retrofits a page for AI citation, not a manifest (llms-txt-generator). For a score of how quotable a page is, use citability-checker; to plan a new page that does not exist yet, use seo-content-brief. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "affiliate-program",
+      "description": "Set up an affiliate program any blog, review site or creator can apply to and sell for you on commission. You get the terms first: the commission worked from your own prices and costs, the tracking window, what counts as a sale, refunds, the payout hold and minimum, rules on brand-name ads, coupon sites and disclosure, and how a partner leaves. Then the message that recruits partners with two follow-ups, who to recruit, the application page with approval rules, the welcome pack, and a monthly check of who earns and who leaks codes. For refer-a-friend for customers, use referral-program. For paying or gifting creators to post, use creator-brief-pack. For teaming up with another brand, use brand-collab-plan. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "agent-access-checker",
+      "description": "Check whether AI assistants and their crawlers can reach and read a site: a verdict for each named crawler from robots.txt and a live request as that crawler, whether llms.txt exists and is well formed, whether the raw page carries real content without JavaScript, and the exact fixes, ranked and ready to paste. Use when someone asks 'can ChatGPT see our site', wants to block AI training but stay in AI answers, or wants an access check before any AI-visibility work. For whether assistants understand the site once they are in, use agent-readiness-checker. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "agent-readiness-checker",
+      "description": "Check whether AI assistants can make sense of a site once they reach it: is the llms.txt accurate and specific, does structured data cover the pages that matter, does the brand name itself the same way everywhere, does the site advertise an agent endpoint, and is the content shaped so an assistant can lift answers from it. Returns a verdict, a short scorecard and paste-ready fixes ranked by impact. Use when a site is reachable but nobody knows if assistants read it right. For whether AI crawlers are allowed in at all, use agent-access-checker. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "ai-visibility-snapshot",
+      "description": "Answer how visible a brand is in AI assistants (ChatGPT, Gemini, Perplexity, Copilot, Claude, Google's AI answers) when buyers ask what to buy, and who is likely named instead. Opens with a plain read of where the brand likely stands for each kind of buyer question, built only from the brand's own facts and labelled once as an estimate, then the three fixes most likely to move it and a check under an hour that measures it. Also builds a month's plan, writes the question set, scores answers you already collected, and writes the how-far-to-trust-it part for a boss. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "battlecard-generator",
+      "description": "Build a one-page sales battlecard against one named competitor, or against doing nothing: a 30-second version, what to say first, where we win, where they win and where it is close, early questions, objection replies that concede what is true, a side-by-side table with a verdict per row, and when to walk away. Every fact about the rival carries its source and date. Use when a rep, a founder or a team is about to meet that rival in a deal, a stockist meeting or a customer question. For a full sourced research profile of one rival, use competitor-profiler. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "blog-post-writer",
+      "description": "Get a finished long-form article for your website's blog, ready to paste: the post in full with a title, an opening that answers at once, sections that each make a point, and a call to action with its button words, then the search title, description and web address, links to add, a short email and social cut, and a check of every product or health line. Given no topic, it picks the question buyers search for that your own products answer best. The shape fits the reader (a how-to, buying guide, comparison, explainer or point of view), in your voice, with no invented numbers or studies. For LinkedIn, X or other social media posts, use social-posts. For a page comparing you with a rival, use comparison-page. For a brief a writer works from, use content-brief. For openings to choose from, use hook-and-lede-writer. For a list of post ideas, use content-ideas. For an existing page reshaped for AI answers, use aeo-formatter. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "brand-collab-plan",
+      "description": "Find a brand to team up with and pitch them: three to six real partner brands that sell to your buyers without selling what you sell, ranked by how much your audiences overlap, with one collab idea each (a co-made product, a gift box, a joint giveaway, a sample swap, a newsletter swap, a pop-up). Then the top pick in full: the idea, the pitch email, and who does what, by when, and how it ends. Never invents a partner's size, followers, contacts or past results. Use when the partner brand is not yet chosen, including whether a brand team-up beats paying a creator. For just the email to a partner you already picked, use outbound-message-writer. For creators, social accounts or newsletters to post about you, paid or gifted, use creator-brief-pack. For a deep profile of one rival, use competitor-profiler. For the brief makers build a campaign from, use campaign-brief. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "brand-context-injector",
+      "description": "Wire a brand's context into a project once: register the Jinn connection in the user's agent (Claude Code or any MCP client), or fall back to the brand's own site, llms.txt, brand.json or the user's own notes, then write one dated stanza into the project's CLAUDE.md or AGENTS.md that gives every later session the brand's voice, words, look, products and gaps, and where the live record is. Use when starting a project on a brand or refreshing an old stanza. Wires the connection; it is not a site audit or an llms.txt writer. For a readback of what Jinn knows about the brand, use know-your-brand-dna. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "brand-fact-checker",
+      "description": "Elicit what AI assistants claim about a brand's founding, leadership, pricing, and availability, classify each claim true, stale, wrong, or fabricated, trace its likely source, and return a prioritized correction plan. Use when you need to know what AI believes about a brand versus reality. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "brand-guardrails-review",
+      "description": "Red-line a draft before it ships (a post, ad, email, landing page, a set of variants, or the words on an image) against your brand's banned words, voice, strategy and claims rules: a plain verdict, every problem quoted with the rule it breaks and a rewrite, each claim kept, rewritten or cut, required legal text left word for word, and the clean copy ready to paste. Use when the copy is already written and needs checking, not writing. For checking product facts in a finished piece, use pre-post-check; for whether it reads like AI, use brand-voice-checker; for the evidence behind strategy claims in a deck, use claim-provenance-checker. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "review-and-checks"
+    },
+    {
+      "name": "brand-messaging-audit",
+      "description": "Find out how well your live marketing copy holds your own strategy and voice: an audit of a brand's existing homepage, deck, one-pager or about page, scored for pillar coverage, voice violations, off-strategy drift, and gaps, with prioritized fixes. Use when you have real copy and want to know how well it holds the line. For whether the position itself works, use positioning-audit. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "review-and-checks"
+    },
+    {
+      "name": "brand-story",
+      "description": "Build a brand's identity and story as one finished foundation document: the brand in one line, its story written out as an About page, a short bio and a one-liner, how it sounds with say-this-not-that pairs, and how it looks (colour, type, photography, a logo brief, packaging) as rules a designer can follow. Use when a new business needs its brand from scratch, or an existing one needs its scattered pieces made into one coherent brand. For a voice guide alone, use brand-voice-guide; to write down the brand you already have for writers and assistants, use product-truth-sheet. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "brand-voice-checker",
+      "description": "Find out whether your copy sounds like a person or like default-LLM writing: a 0-100 reads-human score, every generic-AI tell quoted and rewritten (hedging, em-dash cadence, empty intensifiers). Use when asking 'does this sound like AI?' For a red-line against your brand's rules, use brand-guardrails-review; for product facts before sending, use pre-post-check; for the evidence behind claims, use claim-provenance-checker; for whether an answer engine would quote it, use citability-checker. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "review-and-checks"
+    },
+    {
+      "name": "brand-voice-guide",
+      "description": "Write a finished brand voice guide: how the brand sounds, how it shifts by audience and channel, the words and moves it never uses and what to say instead, with every rule shown as a write-this-not-that pair and backed by the brand's own words where its writing is on hand. Use when a team, a freelance writer, an agency or an AI assistant needs one page to write from. For the whole brand (story, voice and look), use brand-story; for a brand file of products, buyers and proof, use product-truth-sheet. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "buyer-persona-generator",
+      "description": "Build a finished set of distinct buyer personas for a product: who each buyer is, what they use today instead, the event that starts their search, what they weigh first, what makes them say no, and the gap between the words they use for the problem and the words the brand uses for the fix. Every line says how sure it is. Covers a B2B buying committee, consumer shoppers, or one persona in depth. Use when a team needs the people to aim messaging at, not sourced research on a category or a positioning page. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "buyer-snapshot",
+      "description": "Assemble who actually buys in a category from sourced evidence — review language, community threads, job titles in case studies, pricing-page tells — into segments with purchase triggers and ranked decision criteria, every claim tagged Sourced, Inference, or Unconfirmed. Never invents a persona. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "calendar-planner",
+      "description": "Plan a content calendar a team can actually keep: a week, two weeks, a month or a launch window of dated slots across your platforms, each with its format, theme, a specific angle and who makes it, plus how to batch the work and an honest count of the hours against the team's time. Use when you need the plan for what goes out when, not the posts themselves. For deciding which of several products posts next, use content-rotation; for the plan with the posts written, use organic-social-plan; for the whole launch plan with phases and owners, use product-launch-playbook. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "campaign-brief",
+      "description": "Write a finished campaign brief a writer, designer and media buyer can build from without a meeting: one measurable objective, what it is not for, the audience and the belief to shift, one single-minded message, the proof, the channels with one main bet, hooks in the brand's voice, the pieces to make, the must-haves and how success is measured. Covers launches, promotions, seasonal moments, events, win-backs, content sprints and a brief for an agency. Use before any creative is made. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "cancel-and-payment-recovery",
+      "description": "Get your subscription's cancel flow, its failed-payment emails, or both, written out in full: the cancel screen with a short why-are-you-leaving picker, a save offer matched to each reason (a pause, a smaller plan, a skipped delivery, help from a person, or a clean goodbye), the confirmation screen and email, and the emails and account notice that bring back customers whose card failed, each with its timing. Use when people keep cancelling, when the cancel button needs a better screen behind it, or when failed payments are quietly losing customers. For a store's standing automated emails, use lifecycle-email-program. For one email sequence for another moment, use email-sequence. For rebuilding the offer or the price itself, use offer-rebuild. For a sales or sign-up page, use landing-page-copy. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "citability-checker",
+      "description": "Find out whether an answer engine would quote your post or article: a 0-100 citability score plus a per-dimension breakdown (extractable answers, sourced claims, structure, entity clarity), with every passage that costs it a citation quoted and fixed. Use when asking will an answer engine cite this. For a rewrite that makes the page quotable, use aeo-formatter; for whether it reads like AI, use brand-voice-checker. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "citation-source-mapper",
+      "description": "Map which websites AI assistants lean on when buyers ask about a category, and turn it into a short plan: the sources ranked, each marked claim now or earn over time, whether the brand is on each, the brand's own facts to fix before any listing goes out, and the questions to rerun. Also answers one question's sources, shows where a rival gets cited and the brand does not, and refreshes an earlier map. Use to learn where the answers come from, not whether the brand gets named. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "claim-provenance-checker",
+      "description": "Know which of your strategy or marketing claims you can back: paste a claim or a doc of them and get, per claim, its type (measured / cited / inferred / asserted / unverifiable), what would verify it, and an evidence-only rewrite. Use before a deck, pitch, or landing page ships. Audits YOUR claims, not what AI says about you (brand-fact-checker's lane). For a red-line against your brand rules, use brand-guardrails-review; for product facts in a finished piece, use pre-post-check; for whether it reads like AI, use brand-voice-checker. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "review-and-checks"
+    },
+    {
+      "name": "claims-registry",
+      "description": "Build a brand's claims sheet: first the claims it can use today, each in the exact words to say and the proof behind it, then the claims that need proof first with what would unlock them, then the lines to avoid and why, all in one table a team can keep. Also answers 'can I say this?' for one line, audits a claims list and updates the sheet when a product, price or proof changes. Use when a team needs one page that says what it may claim and why. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "comment-replies",
+      "description": "Write finished replies to the comments on a brand's own social posts, in the brand's voice: one reply under each comment, in order, with a plain call on each (reply, reply and move to a private message, hand to a person, or leave alone). Covers questions, praise, complaints, buying leads, giveaway threads and trolls on Instagram, TikTok, Facebook, LinkedIn, X and YouTube. Use when comments are waiting on a post. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "community-value-planner",
+      "description": "Map where a brand can genuinely help on Reddit, forums, and Discord — prioritized communities and thread formats that earn citations. Refuses astroturfing, sockpuppeting, and undisclosed affiliation; disclosure is required, not optional. Use when picking where to engage, not owned-channel posts. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "comparison-page",
+      "description": "Write a finished, publishable comparison page in a brand's voice: us against a named rival, a page for people leaving one rival, a list of alternatives that includes the brand, two rivals with the brand as the third option, or the brand against a whole category. Every rival fact is sourced and dated or marked to fill, the page says plainly where the brand loses, and it helps the reader choose. Use when you need a vs or alternatives page for a website, not an internal sales card. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "competitor-positioning-map",
+      "description": "See where your brand sits against the rivals you name and which position is worth claiming: a finished positioning map with two axes chosen because they split the field, every player placed with its reason and its source, the crowded corner, the open space tested for real buyers, and the one move to make. Also covers a side-by-side comparison table, help choosing axes, and one map per audience. Competitors come from the user, never invented. For a whole market or category mapped before you know the rivals, use market-map-lite. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "competitor-profiler",
+      "description": "Build a finished, sourced profile of one named competitor: what it claims, who it sells to, what it sells and charges, its proof, how it finds buyers, what its customers praise and complain about, where it genuinely wins and the one tension in its story. Every finding carries its source, its date and how sure it is. Also answers a single question about one rival (what they charge, what reviewers say) and refreshes an earlier profile. Use for depth on one rival, not a map of several. For a card a rep uses in a live deal, use battlecard-generator. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "content-atomizer",
+      "description": "Turn one long-form source — an article, blog post, or video link (YouTube included) — into platform derivatives (LinkedIn post, X thread/single, newsletter blurb, Instagram carousel copy, short-form video script, blog recap). Transforms one real asset; doesn't write new posts from nothing. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "content-brief",
+      "description": "Write a finished one-page brief for one piece of content that a writer, freelancer or agency can draft from without a meeting: titles, format and length, one reader and what they want, the one argument the piece makes, what the usual piece on the topic says and what this one adds, an outline with every heading written as a claim and the proof behind it, the reader's own questions, look and feel for visual formats, voice and house style, a short list of claims to check, one call to action and the sources. Covers articles, guides, case studies, comparison pieces, newsletters, videos, podcasts and short-video or post series. Use before anyone drafts. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "content-cadence-grader",
+      "description": "Grade how steadily a brand actually posts on a platform: a plain verdict (a letter when a grade is asked for), posts a week, the longest silence and the one still open, empty weeks, format mix and how well it kept its own planned rhythm, read from its real dated posts, with the same read on up to three named rivals and the one change to make first, in dates. When no full run of posts can be read, what can be seen today, the fastest way to get the dates and the verdict ready to fill. Use when asking whether a brand posts consistently, has gone quiet, keeps to its plan or keeps up with rivals. Grades what already went out, not what to post next. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "content-ideas",
+      "description": "Give a brand a batch of content ideas it can make: posts, videos, newsletter issues and blog topics, each with a working title, its format, platform and size, the first line written in the brand's voice, and the point the reader keeps and why they would stop. Most are ready to make now. Ideas come in a spread of shapes, never one formula repeated, with the ones to make first. Use when someone wants ideas to pick from for a week, a month, a platform or a moment, not a ranked strategy, a dated calendar or the finished posts. For marketing moves of any kind costed for your budget, use marketing-ideas-shortlist. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "content-rotation",
+      "description": "Decide what to post and on which day when several products, offers, services or locations share one feed: a dated plan for a week, two weeks or a month with the right mix of promo and other posts, the single next post written ready to paste, or an audit of what has gone quiet. It remembers what already ran, so nothing gets pushed every day or forgotten for a month, and hands each plan slot to social-posts to write. Use when you need a rotation across things you sell, not one-off posts. For a dated calendar of one brand's content with nothing to rotate, use calendar-planner; for a social plan with the posts written, use organic-social-plan. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "content-strategy",
+      "description": "Decide what a brand should publish and in what order: three to five content themes tied to what it sells, a ranked list of topics with the reason each one beats the next, what each piece adds that is not already out there, the format, who it is for and the product it leads to, plus what to update or stop and how to tell it is working. Covers blogs, social, newsletters and video, from scratch or from content that already exists. Use when the question is what to cover and what comes first, not when to post it or how to write one piece. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "creative-contrast-qa",
+      "description": "Check whether the words on one finished ad, pin, story, Reel or carousel can actually be read: text over a face or the product, contrast worked out from real colours, copy hidden under the platform's own buttons and bars, type shrunk too small or cut, and on-image words that are misspelt or were never approved. Returns a pass, flag or fail verdict with one exact fix per problem. Use before a creative runs, not to judge its idea or its voice. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "creator-brief-pack",
+      "description": "Build a finished creator pack for a product or a range: a shortlist of creators who fit the buyer (or, with no way to read the web, exact profiles and searches to find them), a one-page brief per creator and a first message to send, each with the deal shape, a rough price, the disclosure and the tracking. Covers paid posts, gifting and seeding, UGC for ads, B2B voices on LinkedIn, newsletters and podcasts, and a small ambassador group. Use when you need creators found, briefed and approached, not a video script or a cold email sequence. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "creator-vetting",
+      "description": "Find out whether a creator is right for your brand before you send a gift or a fee: a go, go-with-conditions or no-go call with the reasons, how closely their audience matches your buyer, whether their views, comments and sponsored posts hold up, any red flags (rival deals, risky past posts, minors, claims your product cannot back), and the gifting, affiliate or paid terms to offer with the math. Works for one creator or a shortlist someone handed you, kept or dropped in a ranked table. Every number names its page; a page that could not be read gets a provisional call and what would change it. For finding creators and writing their briefs and first messages, use creator-brief-pack. For defining who your buyer is, use ideal-customer-profile. For checking a creator's draft post, use brand-guardrails-review. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "crowdfunding-campaign-kit",
+      "description": "Plan and write a reward crowdfunding campaign for a new physical product on Kickstarter, Indiegogo or a similar platform: the goal worked from your real batch cost, one-off costs, shipping and fees, reward tiers priced so each one pays its way, how many backers that takes, and every piece written out: the campaign page, the video script, the pre-launch page and emails to your list, the launch-day messages, the updates through the campaign, a stretch goal only if the numbers carry it, the backer survey and the delay update. For food, drink, home, beauty and apparel makers funding a first batch or a new line. For selling ahead on your own store, use the pre-order kit. For finding out whether people want it before you commit, use new-product-test-plan. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "customer-story-builder",
+      "description": "Turn what a real customer said and achieved (a call transcript, notes, quotes, a survey, support threads, result numbers) into finished proof: a case study, a one-pager, a testimonial, a proposal line, social posts about the win, a deck slide, or the questions and approval note that get you there. Every quote stays word for word, every number keeps its source, and nothing goes out marked ready without the customer's yes. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "customer-survey-kit",
+      "description": "Find out why your customers buy and what they would change, with a survey ready to load into your survey tool. You get one short survey of eight questions or fewer, each checked for wording that pushes people toward an answer, the invite email and one reminder, who to send it to and when, how many answers to wait for, and a sheet for sorting what comes back: starting groups for the open answers and what each result tells you to do. Works for shops, subscriptions and service businesses. To decide which customers to chase from what you already know, use ideal-customer-profile. To ask customers for public reviews, use review-requests-and-replies. For a series of marketing emails, use email-sequence. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "email-send-calendar",
+      "description": "Get this month's sale and promo emails planned and written: a dated send calendar where every send has its day and time, who gets it and who is left out, the offer, a subject line with two alternates, the preview and the full email, with useful sends between the sales, rest days, and a quiet week after a big sale. For a month, a quarter or a sale week such as Black Friday to Cyber Monday, with dates worked out for the year asked. Offers, codes and cut-offs come only from you or your record. For one series of emails for a launch, a welcome or a win-back, use email-sequence. For a store's automated emails, use lifecycle-email-program. For a social content calendar, use calendar-planner. For a brief before any creative, use campaign-brief. For one newsletter, use newsletter-edition. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "email-sequence",
+      "description": "Write a finished email sequence in a brand's voice: welcome, launch, post-purchase, abandoned checkout, win-back, trial-to-paid or lead nurture. Each email comes with a subject line, preview text, the full body, one action, and when it sends and when it is skipped. Use when you need a flow a team can load into their email tool today. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "giveaway-kit",
+      "description": "Get a giveaway ready to run: the way people enter, chosen for your goal (followers, email sign-ups, or both), the official rules in plain words, and every post and email written out. You get the launch post and story frames, the reminder and last-call posts, the entry email, the winner announcement, a day-by-day run from opening to follow-up, a fair draw with a record of the pick, the prize valued from your real prices, a rule that keeps prize hunters off your list, and a short list of the lines a lawyer or the platform's current rules must confirm. Works for prize draws on social or your own site, photo contests, and joint draws with a partner already agreed. For finding a brand to partner with, use brand-collab-plan. For a single post or caption, use social-posts. For a free download in exchange for emails, use lead-magnet. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "homepage-audit",
+      "description": "Find out why people land on your homepage and don't buy, and what to change first. It reads the live page the way a stranger would and hands back what that stranger understands in five seconds, quoted; a score for each part (the first screen, what you sell, proof, clarity, the way to buy, trust) weighted for your kind of business; three new headlines in your voice; and every fix sorted by impact and effort, with up to three to do this week and the rest for this month. Each finding quotes the page, and anything it could not see is said plainly. One product page is a different job. For whether the copy holds your own strategy and voice, use brand-messaging-audit. For the whole page rewritten, use landing-page-copy. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "hook-and-lede-writer",
+      "description": "Write ranked hook-and-opening pairs for one piece (the count the ask gives, ten when it gives none), best first, each with a one-line reason it works: every hook answers the question the piece is about, in the brand's own register, promising only what the piece can pay off. Works for a blog post, newsletter, a video's spoken first line or short script, an email subject, preview and first lines, a landing-page headline and subhead, or a post's first line, and can say which openings your material backs or score a hook you wrote. Use when choosing how to open before the piece is written. For paid-ad copy fitted to a platform's limits, use ad-copy-variants. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "ideal-customer-profile",
+      "description": "Define a brand's ideal customer and write it down as a finished profile: the one-line definition a salesperson or ad buyer can qualify against, why this group is the best one to chase, how to recognise one from the outside, who buys and who uses, the event that starts their search and their pains ranked, then the customers not to chase, each with the sign that gives them away and the reason, and the first-call questions that tell the two apart. Covers businesses that sell to businesses, consumer brands, stockists and wholesale, a thin profile to sharpen, a profile built from pasted customer data, one profile per product, a do-not-target list on its own, and a pick between a few candidate groups. Use when you need the decision on who to chase, not research on a category or a cast of personas. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "interview-prep",
+      "description": "Get a founder or spokesperson ready for one podcast, radio slot, live segment, panel or interview. Where it can search the web, it first reads the brand's recent public coverage (news, lawsuits, a sale of the company, recalls, reviews) and names each page, so the hard questions in the news are covered. You get a 30-second opening answer, three stories cut to be told aloud, the hard questions with a short spoken answer each (legal ones marked for approval), lines made to be clipped, ways back to your message, what to say and never say on air, the host's intro, the plug, and a day-by-day plan to the date. Use when an appearance is booked. Never invents a story detail, a number or a fact about the host or show. For getting booked, use outbound-message-writer. For the brand's written bio and About story, use brand-story. For standing messages, use messaging-framework. For the full claims sheet, use claims-registry. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "know-your-brand-dna",
+      "description": "See what Jinn knows about your brand and confirm your connection works: a plain readback of the brand's Jinn Brand DNA (identity, voice, positioning angle, and strategy layer) plus your token's plan and reachable brands. Use this first, right after connecting to Jinn, to verify the token and see what the other skills will ground on. For wiring the brand into a project so every session starts with it, use brand-context-injector. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "landing-page-copy",
+      "description": "Write finished copy for a page on your own site, ready to paste into a site builder or hand to a designer: a landing page for one offer, a product or feature page, a homepage, a pricing page, an about page, a hero alone, or a rewrite of a page you already have. Every section written out in the brand's voice and built to sell, with the page title and meta description, a picked headline plus two from other angles, a trust strip, every way to buy with its real price, an FAQ, one action and the small print at the foot. Use when you need the words for a whole page, not a store listing, an ad or a designed file. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "launch-positioning",
+      "description": "Write a finished positioning brief for a product, feature or company launch: the one-liner, who it is for and not for, what buyers use instead, the wedge, the enemy, proof pillars with their proof, and a short list of what is not yet true. Also gives three to five positioning directions to choose from, or a verdict on a wedge or one-liner someone already has. Use before any launch copy is written. For the standing positioning doc the whole brand keeps, use positioning-one-pager. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "launch-readiness-scorecard",
+      "description": "Grade a written launch plan for readiness: channels, assets per stage, measurement, one consistent message, stage gates with kill criteria, and rollback, each graded with the plan's own evidence, the gap and the fix, plus one go or no-go verdict. Also runs a go-live check on ads and pages days before launch. Use once a plan exists, not to write one. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "lead-magnet",
+      "description": "Get the free thing to give away for emails, decided and made: the pick and why it beats the others for your buyer, how it leads to what you sell, the whole thing written out (the checklist, the guide, the template, the quiz with its results, or the short email course), the signup page lines and the email that delivers it. Two runners-up come in one line each. Covers stores, software, services, local businesses and courses, a freebie that is not getting signups, and building one you have already chosen. Use when you want the free download or quiz itself, not a list of ideas. For ideas to post or publish, use content-ideas. For the whole page around it, use landing-page-copy. For the emails after the download, use email-sequence. For marketing moves to try at all, use marketing-ideas-shortlist. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "lifecycle-email-program",
+      "description": "Write a store's lifecycle email program: the flows it needs (welcome, abandoned checkout, browse, post-purchase, replenishment, win-back and others that fit), who enters and leaves each and when, how the flows stay out of each other's way, and every email written out in the brand's voice with its send time, subject line, preview, body and button. Use when a store needs its automated emails built, filled in or fixed. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "llms-txt-generator",
+      "description": "Turn one URL into a spec-compliant llms.txt — the llmstxt.org file that tells AI agents who a brand is, what it offers, and what makes it different, built only from what the site states publicly, nothing invented. Use when publishing or refreshing a brand's AI-discovery file. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "loyalty-program",
+      "description": "Get a loyalty program for your shop, ready to switch on: how customers earn points, what a point is worth in money, what they spend points on, when points run out, and whether a VIP level is worth having. You get the rules on one screen, the cost of every reward worked from your own prices, every message written out (the join page, the points balance line, the checkout note, and the welcome, nearly-there, points-expiring, level-up and launch emails), the terms in plain words, and a rule for when to change or stop it. Works for online shops and subscriptions, and as a stamp card for cafes, salons and studios. For rewarding customers who bring a friend, use referral-program. For the store's whole set of automated emails, use lifecycle-email-program. For pricing one discount or bundle against your margin, use offer-rebuild. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "market-map-lite",
+      "description": "Map a market or category in one sitting: segments split by a written rule, the real players in each with their own claim and where it came from, where the brand is exposed, and where the opening is, or a plain no clear opening. Use when you need to know who is in a space before a positioning or launch call, not a deep profile of one company or a map of the buyers. For rivals you already named plotted on two axes, use competitor-positioning-map. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "marketing-decision",
+      "description": "Make a marketing call and write it down: go or no-go on one move, A or B, which of a few options first, keep or kill a channel, now or later. Lands one plain call (do it, do it smaller, wait for a named trigger, or leave it) with the deciding reason, the strongest case against, a first move written out, and how you will know it worked, logged where it can be. Use when a call is getting more meetings than it needs. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "marketing-ideas-shortlist",
+      "description": "Give a business a short, ranked list of marketing ideas it can actually afford and staff: each named by what happens, resting on a fact about this business, with the first small test costed in cash and hours, what counts as working and when to check, plus the two to start this month and what was cut and why. Use when someone wants a few ideas that fit their size and budget, not a library of tactics, a campaign brief or a dated plan. For topics to post, film or publish, use content-ideas. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "messaging-ab-tester",
+      "description": "A message test that can teach something (an email subject line, a headline, a value line or a post opener): versions that each make a different bet about why people act, a hypothesis for each, and a plan sized to the audience you have. Then read pasted results and give an honest verdict, including when there is no winner yet. Use when you want message versions to test against each other, how many people a test needs, or a call on which version won. For finished value lines to use rather than test, use value-proposition. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "messaging-framework",
+      "description": "The complete messaging framework a team can use today, for a brand or product: main message, three supporting points with proof, the line against the alternative, a block per main audience, the voice, how it flexes by channel, objections answered, and tagline, pitch and boilerplate. Use when a team needs one set of words every page, pitch and post draws from. For a brand file of products, buyers and proof that writers start from, use product-truth-sheet; for value statements per channel once positioning is set, use value-proposition. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "new-product-test-plan",
+      "description": "Find out whether people will pay for a new product before you make a batch: a new flavour, size, scent, bundle or line. You get the one assumption most likely to sink it, the test that fits your shop (a pre-order to your list, a coming-soon page with the price, a small ad test, a first small batch, or 20 buyer conversations) with every page, email, post and ad written out, pass and kill lines worked from your own prices and costs and fixed before it starts, what the test needs in people and money, and a sheet that makes the go, change or stop call. For a launch plan once you have decided, use product-launch-playbook. For a survey of what customers think, use customer-survey-kit. For one call from what you already know, use marketing-decision. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "newsletter-edition",
+      "description": "Get this week's newsletter written and ready to send: a subject line with two alternates, the preview text, a lead piece built from what happened this week, shorter sections that each say why they matter to the reader, a clear button for each announcement, and a sign-off, all in your brand's voice. Tell it what happened (a launch, a story, a lesson, links worth sharing, or a few rough notes) and it picks the shape that fits; with no notes, it builds an edition around a fresh idea for using or enjoying the brand's real products, with any current offer as the closing ask. Use when an edition is due. For a series of automated or launch emails, use email-sequence. For a store's standing automated emails, use lifecycle-email-program. For a brief a writer works from, use content-brief. For openings or subject lines to choose from, use hook-and-lede-writer. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "offer-angle-generator",
+      "description": "Generate 10 distinct offer framings for a product and audience — each paired with the psychological principle behind it (scarcity, anchoring, reciprocity, loss aversion, and more) and a ready-to-use example line. Use when you need the angle space for ads or a promo push, not finished copy. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "offer-rebuild",
+      "description": "Rebuild an offer so it sells better without wrecking the margin: what is really holding it back, read from the real prices; one offer picked and written out ready to run (name, headline, copy, the deal, the terms) with what it costs per order; and two alternates in one line each. Also fixes one part (a free-shipping line, a bundle, a subscribe-and-save), prices a discount, scores selling points or the user's own ideas, and builds a counter to a rival's deal. Use when the offer itself needs fixing, not the copy around it. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "on-brand-artifact-builder",
+      "description": "Build one self-contained HTML artifact — a slide deck, a landing-page section, or a 1080×1080 social carousel — with inline CSS/JS, no build step, and no external requests. One viewport per deck slide, fixed-crop carousels, responsive sections, and an anti-generic craft bar. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "one-pager-builder",
+      "description": "Build one finished, designed page about a brand's products: a flyer, a sell sheet or one-pager, a data sheet for buyers, a leave-behind, or an infographic for a feed or site. Delivered as one self-contained HTML file with the real logo, product pictures, real figures, a reason to act and the brand's look, fitted to where it will be used and safe to print, email as a PDF or post. Use when you need a single page to hand over today, not a full sales kit or a slide deck. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "order-notification-emails",
+      "description": "Rewrite the emails your store sends on its own after someone orders, so they sound like you and head off 'where is my order?' messages: order confirmation, shipping confirmation, out for delivery, delivered, shipping delay, order changed, order cancelled, refund issued, ready for pickup, and the gift note. Each comes paste-ready in your platform's own order fields, as a styled email and a plain-text version, with its subject line and preview, what happens next, what to do if it is late, and how to get help, plus a short text where you send texts and a test list when you want one. For marketing emails after the order (welcome, review asks, reorder, win-back), use lifecycle-email-program. For your return rules, use the returns kit. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "organic-social-plan",
+      "description": "Plan a brand's organic social and write the posts that go with it: which platforms and what each one is for, a weekly rhythm priced against the hours the team really has, a short daily reply routine, how to tell at 30 days whether it is working, and two weeks of dated posts ready to paste, each with a picture line or a shot script. Use when someone wants the plan and the posts together, not posts alone. For dated slots without the writing, use calendar-planner; for sharing one feed between several products, use content-rotation. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "outbound-message-writer",
+      "description": "Write finished one-to-one outreach in a brand's voice to people who do not know you yet: a first cold email and its follow-ups, a LinkedIn connection note or message, a pitch to a stockist, partner, creator or agency prospect, or the answer to a prospect's reply. Each message opens on the person, carries one proof and one ask, and fits its channel. Use when you have the prospect facts and need words to send; it never sends and never looks people up. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "pin-brief-generator",
+      "description": "Turn a product or URL into a batch of Pinterest-shaped pin briefs — 2:3 format, layout role, overlay text, Pinterest-native copy per pin. Not `swipe-brief-builder` (format-agnostic brief); not `ad-copy-variants` (platform ad copy); not `content-atomizer` (long-form repurposing). Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "popup-and-signup-copy",
+      "description": "Get your email or text signup popup finished and ready to paste into your popup tool: the offer, the headline, the body line, the button and the no-thanks line, the form fields and consent line, when it shows, to whom and how often it comes back, the mobile version, and the thank-you screen with what the first email must carry. Then a second version to test, changing one thing. Covers timed and exit popups, slide-ins, bars, a text signup step, and fixing a popup you already run. Use when you need the popup or signup form itself. For a whole page on your site, use landing-page-copy. For changing the offer itself, use offer-rebuild. For sizing a test or calling a winner, use messaging-ab-tester. For the welcome emails after signup, use lifecycle-email-program. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "positioning-audit",
+      "description": "Judge whether a brand's positioning works and rewrite it when it does not: who it is for, what a buyer would use instead, what is truly different, the proof behind it, and whether the words a buyer meets first say so. Returns a plain verdict, the one cause behind the trouble with the line that shows it, and when needed a rewrite in the form the ask names (a one-line pitch by default, a hero or a positioning statement when asked) in different directions with one recommended. Use when you want to know if the position itself holds. For whether live copy carries a strategy you already trust, use brand-messaging-audit. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "positioning-one-pager",
+      "description": "Write a finished, standing positioning one-pager: what the product is and who it is for, the real alternatives a buyer weighs (doing nothing included), what each one genuinely does well and where it falls short for this buyer, the gap they leave, where the brand stands in it, the proof behind that, and when to revisit. Use when a team needs the reference doc it keeps, not a copy audit or a 2x2 map. For positioning one launch, use launch-positioning. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "pre-post-check",
+      "description": "Check any finished piece in the last minute before it goes out (an email, a product listing, a page, ads, a reply to a customer, a sell sheet, social posts): every fact is looked up against the product it belongs to, and you get a plain call (send it, send with fixes, or hold) with the count of facts that were wrong or unsupported, the piece ready to paste with every line that passed left word for word, and a table of what changed. On a social post it also applies the brand's formatting, voice and banned words, cuts implied body effects and keeps the post selling, and checks the call to action, first screen, #ad label, rights and length. Use when the piece is done. For a red-line against voice and rules, use brand-guardrails-review; for AI tells, brand-voice-checker; for claims by evidence, claim-provenance-checker. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "review-and-checks"
+    },
+    {
+      "name": "preorder-kit",
+      "description": "Take orders before the stock is in, for a product you have already decided to make or a sold-out favourite coming back: the pre-order terms (when the card is charged, the ship window, what happens if it slips, how to cancel), how many to sell before you stop, worked from your batch size, and every piece written out: the product-page block, the button and cart line, the confirmation email, the progress updates, the delay notice that asks the buyer to wait or take a refund, the shipping email, the sold-out line, and replies for 'where is my order'. For finding out whether to make a product at all, use new-product-test-plan. For a campaign on a crowdfunding platform, use the crowdfunding kit. For the text sent when stock is back, use sms-program. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "press-pitch-and-release",
+      "description": "Get us press: a press kit for one story. The pitch email with five subject lines to choose from and its follow-up, a one-page press release laid out and ready to post, the publications to send it to with the angle for each, when each piece goes out, and the press kit to have ready (pictures, fact sheet, samples). The story is picked from what the brand really has, and any news detail only the brand knows (a name, a date, a price) is left as a plain blank to fill. Use when a brand wants reporters to write about it, with news to announce or none, and for the reply to a reporter asking for a brand to comment. Never invents a reporter, an outlet contact, a quote or a figure. For booking a podcast spot or pitching a stockist or partner, use outbound-message-writer. For the brand's own About page, bio and one-liner, use brand-story. For the dated launch plan press sits inside, use product-launch-playbook. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "pricing-page-teardown",
+      "description": "Tear down a pricing page, your own or a competitor's, from a URL or pasted tiers: the one change that would most help, then the evidence, with every tier, price and badge quoted as the page shows it. Covers software plans, subscribe-and-save, bundles and per-unit pricing, and catches a value gated twice, decoy tiers, fake anchors and a vague top tier. Use when a pricing page already exists and you want to know what it is doing, not new offer ideas or a company profile. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "product-answers",
+      "description": "Answer customers' product questions correctly, in the brand's voice: one reply to send from chat, email, a support ticket or a store's Q&A, a batch of answers, a finished FAQ page, or a set of saved support replies. Each answer gives the call in its first sentence, covers every product the question touches, never reassures from silence on allergens, health or safety, and moves the customer forward even when a policy is missing. Use when a buyer has asked something and the answer has to be right. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "product-launch-playbook",
+      "description": "Build a finished, dated launch plan for a new product, a feature, a new variant, a price change or a relaunch: the launch sized first, phases counted back from launch day, every piece with its channel, date, owner and the one thing it says, the launch-day running order, how you will know it worked, and the first three tasks. Use when you are launching something and need the plan in order, not a checklist and not the copy itself. For dated content slots around a launch with an honest hours check, use calendar-planner. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "product-listing-writer",
+      "description": "Write finished product listings that sell, ready to paste: titles, descriptions, bullets, spec lines, tags, search terms, SEO titles and meta descriptions for an online store and for marketplaces (Amazon, Etsy, eBay, Walmart, Target, TikTok Shop, Shopee, Lazada), for one product, a pack or the whole shop, new or rewritten. Every product and pack gets a full listing and its own reason to buy, every channel its own fields and opening, and every fact stays with its own product. Use when you need the words for product pages and marketplace listings, not the page's code or a whole landing page. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "product-naming",
+      "description": "Get a name for a new flavor, shade, scent or product line, picked and ready to use: the top pick with its case, shown on the pack and in a launch line, a caption and a sentence a shopper would say, plus the call on playful against plain for the shelf. Then a ranked shortlist of five, each with its case, how it sits on the pack and its watch-out, checked against your range's naming pattern, the products you already sell, your banned words and claims the product cannot back, and six to eight more names by idea. It ends with the checks to run before you commit (trademark search, web address and handles, a say-it test with five customers, other languages). To name the brand or company itself, use brand-story. For a tagline and the main message, use messaging-framework. For what you offer each audience, use value-proposition. For headlines and opening lines, use hook-and-lede-writer. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "product-page-audit",
+      "description": "Find out why a product page isn't selling and what to fix first: a buyer's read of the live page on a phone. The first screen, the photos, reviews and proof, whether price, delivery and returns are clear before checkout, claims a buyer would doubt, and the questions the page leaves unanswered. You get the one fix that matters most, then the rest in order, each quoting what the page shows, why it costs sales and the new words to put there. When it cannot read the page, it says so and works from your paste, never describing a page it did not read. For a rewrite, use product-listing-writer or landing-page-copy. For a pricing page, use pricing-page-teardown. For a red-line of a draft, use brand-guardrails-review. For a fact check of every line, use pre-post-check. For one file of the brand's facts, use product-truth-sheet. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "product-truth-sheet",
+      "description": "Stop re-explaining your brand: one finished brand context file that every writer, freelancer, agency and assistant starts from. It writes the brand down once: what it sells product by product, who buys and what stops them, their own words, how the brand differs from named alternatives, the voice with example lines, what to say and never say, required wording, proof and the look. Drafts from the brand's site, reviews and your notes, sizes itself to the length you ask for, and updates one section at a time. For the main message every page draws from, use messaging-framework; for value lines per channel, use value-proposition; for a voice guide alone, use brand-voice-guide; to create or rebuild the brand itself, use brand-story. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "programmatic-seo-planner",
+      "description": "Plan a set of search pages built from one template and one data source ('[service] in [city]', '[product] for [use]', '[us] vs [rival]', '[rival] alternatives', '[occasion] gifts', integration, glossary or template pages): a go, narrow or stop verdict tested on real rows, the ranked pages to build first with their titles and the fact each stands on, the first page written out, the template, links and a pilot with stop rules set in advance. Also checks a set already live. Use for a SET of pages, not one page. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "query-fanout-explorer",
+      "description": "Turn one buyer question into a finished plan for AI search: the 10 to 15 related questions an AI assistant is likely to look up before it answers, worded the way buyers ask them and grouped by buying stage, with what each answer must show, then the pages to write, ranked, each marked ready now or with the one fact it waits on. Use before writing briefs or planning a batch of articles around one question. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "referral-program",
+      "description": "Get a refer-a-friend program for your shop, ready to switch on: who you ask and when, what the friend sees, what each side gets and when it lands, and every word written out. You get the rewards sized from your own prices, your refer-a-friend page and the page the friend lands on, share messages for text, email and social, the two emails (the ask and the reward-landed note), and the terms in plain words, which block self-referral and leaked codes. Works for shops, subscriptions and service businesses. To check whether your margin can carry a reward, use offer-rebuild. For the store's automated emails, use lifecycle-email-program. For a series of emails announcing the program, use email-sequence. For a full sales page, use landing-page-copy. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "retargeting-sequence",
+      "description": "Get the paid ads people see after they visit your site and leave without buying: who sees what and for how long (cart, pricing, product and all-visitor windows), the message and proof at each stage, how often each person sees an ad and when they drop out, and every ad written out stage by stage. Use when you want a retargeting sequence for site visitors on Meta, Google, TikTok or LinkedIn. For one set of ad copy to test, use ad-copy-variants. For still ads specified for a designer, use static-ad-concepts. For a store's automated emails, use lifecycle-email-program. For one email sequence, use email-sequence. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "review-requests-and-replies",
+      "description": "Get more reviews and answer the ones a business already has, in the brand's voice: a finished ask kit (what to say in person, the text, the email, the card in the box, one reminder, who gets it and when) and a finished reply under every review, worst and newest first, with a plain call on each. Covers Google, review sites, marketplaces and store pages, for shops, service businesses and software. Use when reviews have slowed, replies are behind, or one bad review needs an answer. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "review-to-adcopy",
+      "description": "Mine a competitor's reviews for customers' own pain language, cluster it, and score each theme into a hook-angle brief — quote-sourced, never invented. Use for ad angles from reviews, not finished copy. Not `ad-copy-variants` (finished copy) or `hook-and-lede-writer` (organic hooks). Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "sales-collateral-set",
+      "description": "Write a matched sales collateral set a team can send buyers today: a one-pager, a slide-by-slide deck outline with speaker notes, and a leave-behind the buyer's champion can forward to whoever signs. One story runs through all three, each piece does its own job, and every claim is one a rep can defend. Use for business buyers, and for consumer brands pitching stockists and retail buyers. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
+      "name": "seasonal-sale-kit",
+      "description": "Plan a whole seasonal sale and get it ready to run: Black Friday, Christmas, Mother's Day, a summer or birthday sale. First the dated run, counted back from the sale and the last day to order for delivery, with every message written out (teaser, early access, launch, mid-sale, last chance, thank-you) for email, text, social and the site banner. Then the offer and its floor worked from your real prices, what is in and out, the site checklist, a day-before ready check and how the sale ends. For one brief a team builds a campaign from, use campaign-brief. For whether one discount pays, or a better offer, use offer-rebuild. For a month of content slots, use calendar-planner. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
+      "name": "seo-content-brief",
+      "description": "Write a finished SEO content brief per search term that a writer can draft from today: which page to write or update, what the searcher wants, what the pages ranking now cover and miss, the angle that beats them, title and meta description with character counts, a heading-by-heading outline with word targets, internal links and the sources read. One keyword or a batch of up to 20, ranked. Uses web search only, never invented search volumes. Use when deciding what to write to rank and handing it to a writer. For rewriting a page that already exists for AI answers, use aeo-formatter. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "shoot-brief-builder",
+      "description": "Turn a product and an idea into a finished photo shoot brief a photographer, stylist or AI image tool can work from without a call: the look locked once so every shot matches, a shot list where every shot has a home, props in and out, the day's order and the delivery specs. Covers a full shoot day, a marketplace listing set (Amazon, Etsy, Shopify), a lifestyle shoot with people, a phone shoot by the founder and an AI image shoot. Use before any stills shoot, by camera or AI render. For a shot-by-shot board for a video, use storyboard-from-dna. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "site-seo-audit",
+      "description": "Find out why your site isn't showing up on Google and what to fix first. It reads your live site the way Google does (robots.txt, the sitemap, the home page and the pages that sell) and hands back a ranked fix list, each fix quoting what it saw, a pass or fail check by area (pages blocked or hidden from Google, wrong canonicals, broken links, duplicate or thin pages, titles, meta descriptions, headings, alt text, speed), and new titles and meta descriptions ready to paste. Run it again after the fixes to see what changed. For whether AI crawlers can get in, use agent-access-checker. For how AI assistants read the site once inside, use agent-readiness-checker. For what to write next to rank, use seo-content-brief. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "site-test-plan",
+      "description": "Decide what to test on your store's site, in what order, and whether you have the visitors to test it at all. You get 5 to 8 test ideas built from what your customers say and where people drop off, each written as a hypothesis and ranked; a sheet for the top tests with the one change, what counts as a win, what must not get worse, how many visitors it needs and how many weeks that takes on your traffic; a plain answer when your traffic is too small, with what to do instead; the launch checklist; and a read-out sheet that makes the call, including when nothing won. For headline or subject line versions to test, use messaging-ab-tester. For why the homepage isn't selling, use homepage-audit. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "sms-program",
+      "description": "Get your text message marketing set up and written: the sign-up wording with its consent line, the confirmation text, the STOP and HELP replies, the texts that send on their own (welcome, abandoned cart, back in stock, reorder, win-back) and when each goes, the campaign texts for a sale or launch, quiet hours and how often anyone hears from you, and every text written out with its length counted. It says which country's rules it built for and never states a law it cannot point to. Use when you want to start texting customers, add texts beside your emails, or fix the texts you send. For a store's automated emails, use lifecycle-email-program. For one email sequence, use email-sequence. For paid ad copy, use ad-copy-variants. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
+      "name": "social-listening-brief",
+      "description": "Sweep X, Reddit, YouTube, and TikTok by hand for a niche or keyword — what's earning engagement this week, read from comment threads rather than post counts — and roll it into ranked content angles as a campaign-ready brief with recency and sample-size limits stated. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "competitors-and-market"
+    },
+    {
+      "name": "social-posts",
+      "description": "Write finished, ready-to-paste social posts in a brand's voice: LinkedIn posts, X posts and threads, or an on-voice set of a few posts plus a short blog intro. The shape follows the ask. Use when you need net-new organic posts from an idea, not scored hooks or a repurposed article. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "social-and-content"
+    },
+    {
+      "name": "static-ad-concepts",
+      "description": "Plan a set of static image ads a designer can make tomorrow: each concept with its angle, the on-image words and post copy written in full, the visual and layout described, the format and pixel size, and the claim it rests on, finished as a production brief. Use when you need still ads thought up and specified for a designer or an image tool, not ad copy alone and not a critique of an existing ad. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "storyboard-from-dna",
+      "description": "Turn a video concept into a shot-by-shot storyboard carrying brand identity: every shot numbered so a director, editor or AI-video tool can follow it without a call, with a continuity spine held across shots. Use before a video shoot or AI-video render. Not ugc-script-writer (spoken script) or on-brand-artifact-builder (HTML artifact). For a stills photo shoot or AI image shoot, use shoot-brief-builder; for paid video ads planned with hooks, script and claim sources, use video-ad-plan. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "suite-orchestrator",
+      "description": "Turn a broad marketing worry (traffic is flat, the brand feels inconsistent, a launch in six weeks with nothing ready, losing to rivals) into a decided plan a small team can start today: one first move, what the facts already show, three or four steps in order with how to do each, who, how long and what done looks like, the first drafts already written, and what to do when step 1 comes back. Ends with the skills in this catalog that speed each step. Use for broad asks; a specific ask goes straight to the one skill that owns it. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "review-and-checks"
+    },
+    {
+      "name": "swipe-brief-builder",
+      "description": "Turn 3 reference ads into ONE structured creative brief: concept, visual direction, copy angle, format, and CTA in one coherent direction, not three teardowns. Use when you have swipe-file inspiration and need a brief before writing copy. Free front door to Jinn's ad-intelligence Library. For taking each ad apart on its own, use ad-teardown. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "tiktok-shop-content-plan",
+      "description": "Plan a run of TikTok Shop videos with the scripts written: dated videos, each with its product, format, first frame, every spoken line, on-screen text, caption and where the buy link points, spread across the products, batched into filming sessions the team can keep, with one hook test. Also covers 'views but no sales' (a read first, then reworked videos), a launch window and a LIVE run-of-show. Use when you need the shoppable video plan and its scripts, not one standalone script or a calendar for every platform. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "topic-gap-analyzer",
+      "description": "Your site + 2-3 competitor sites in → the topics they cluster content around that you don't, ranked by strategic weight, ready to hand off as a gap list. Use when a team wants to see what competitors cover and they're missing — not how competitors are positioned, not one question's sub-queries. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "topical-authority-mapper",
+      "description": "Turn one domain into a topic-cluster map — coverage, depth per cluster (pillar plus supporting pages), the gap against what the category demands, and a deepen-before-widen build order. Use when sequencing which topics to build next, not one brief or one month's calendar. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "search-and-ai-visibility"
+    },
+    {
+      "name": "tracking-plan",
+      "description": "Know which posts, emails, ads, creators and partners actually bring sales, and check your store is counting them. You get a link sheet with every link for your channels already tagged and one naming rule everyone follows (newsletters, creators, podcasts, affiliates and printed QR codes included), the store events to count from product view to purchase and refund, step-by-step set-up for Shopify or WooCommerce with Google and Meta, and a test purchase with what you should see in each tool, so you know the numbers are real before you trust them. For one creator's deal and its code, use creator-brief-pack. For reading the site for Google search, use site-seo-audit. For testing two message versions, use messaging-ab-tester. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
+      "name": "ugc-script-writer",
+      "description": "Turn a product and angle into a UGC-format video script: creator-voice, direct-response spine (hook, lived problem, product demo, objection flip, soft CTA), spoken-word register, platform length targets. Not `video-hook-analyzer` (grades a hook); not `social-posts` (written posts). Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "value-proposition",
+      "description": "Finished value statements a marketer can paste or hand to a rep today: one positioning told to each customer group, buyer or channel (homepage, online store, marketplace listing, shelf tag, email, ad, sales or wholesale pitch), complete and ready to paste. Use when the positioning is set and each audience or channel needs its own words. For the whole messaging framework, use messaging-framework; for the brand file writers start from, use product-truth-sheet; for versions built to test against each other, use messaging-ab-tester. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "brand-foundation"
+    },
+    {
+      "name": "video-ad-plan",
+      "description": "Plan short video ads that only say what the brand can back up: for each ad the hook with variants to test, the script line by line with the on-screen text, the shot list, the sound, and the source of every claim spoken or shown. Use when you need paid video ads (TikTok, Reels, Shorts, YouTube, LinkedIn) planned so a team or an editor can make them, not a creator's UGC script. For a frame-by-frame board with the look locked, use storyboard-from-dna. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "video-hook-analyzer",
+      "description": "Grade the opening seconds of a video (a script, a description of the first seconds, or a finished file) and hand back a STRONG, WORKABLE or WEAK verdict, the exact moments viewers leave, the user's own opening fixed, and one fresh alternative. Also ranks two to five openings and picks one. Use before you shoot, edit or publish a short video, a paid video ad or the start of a long one. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "wholesale-program-kit",
+      "description": "Set up wholesale so shops can stock you: the wholesale price for every product worked from your shelf price and your real cost, with the shop's margin and yours shown, volume tiers, case packs, opening and reorder minimums, payment, shipping and damage terms, and who you say yes to. You get the terms on one screen, the line sheet ready to send, the order form, the shop application, the pitch to a buyer who asked, the welcome note for a new stockist, the reorder reminder and the reply to 'do you do wholesale?'. For cafes, delis, grocers, boutiques, salons and gift shops buying from a small brand. For cold emails to buyers who have not asked, use outbound-message-writer. For a designed sell sheet or a buyer deck, use one-pager-builder or sales-collateral-set. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    }
+  ]
+}
