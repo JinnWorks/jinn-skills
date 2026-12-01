@@ -24,3 +24,6 @@ jobs:
       # CI. See benchmarks/README.md.)
       - name: Skill-health lint
         run: node scripts/skill-health.mjs
+      # Every skill sits in exactly one category (categories.json).
+      - name: Skill categories
+        run: node scripts/categories.mjs

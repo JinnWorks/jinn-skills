@@ -153,7 +153,28 @@ A skill only helps if your agent picks the right one when you ask. We benchmark 
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
+<!-- categories:start -->
+## Skill categories
+
+All 115 skills install together; these categories only group them by job.
+
+| Category | For | Skills |
+|----------|-----|--------|
+| **Brand foundation** | Who you are, who you sell to and what you say | `know-your-brand-dna`, `brand-context-injector`, `product-truth-sheet`, `brand-story`, `brand-voice-guide`, `launch-positioning`, `positioning-audit`, `positioning-one-pager`, `messaging-framework`, `value-proposition`, `ideal-customer-profile`, `buyer-persona-generator`, `buyer-snapshot`, `claims-registry` |
+| **Social and content** | Posts, blogs, calendars and content ideas | `social-posts`, `content-ideas`, `content-strategy`, `calendar-planner`, `content-rotation`, `organic-social-plan`, `content-atomizer`, `content-brief`, `hook-and-lede-writer`, `comment-replies`, `content-cadence-grader`, `blog-post-writer`, `community-value-planner` |
+| **Email and SMS** | Flows, sends, newsletters, popups and texts | `email-sequence`, `lifecycle-email-program`, `email-send-calendar`, `order-notification-emails`, `popup-and-signup-copy`, `lead-magnet`, `sms-program`, `cancel-and-payment-recovery`, `newsletter-edition`, `messaging-ab-tester` |
+| **Ads and creative** | Paid ads, video, shoots and creative checks | `ad-copy-variants`, `ad-policy-check`, `static-ad-concepts`, `video-ad-plan`, `retargeting-sequence`, `creative-contrast-qa`, `swipe-brief-builder`, `ugc-script-writer`, `video-hook-analyzer`, `storyboard-from-dna`, `shoot-brief-builder`, `pin-brief-generator`, `offer-angle-generator`, `on-brand-artifact-builder` |
+| **Store and product pages** | Listings, product pages, site copy and store measurement | `product-listing-writer`, `product-page-audit`, `homepage-audit`, `landing-page-copy`, `product-answers`, `review-requests-and-replies`, `site-test-plan`, `tracking-plan`, `offer-rebuild`, `product-naming`, `one-pager-builder`, `customer-survey-kit`, `tiktok-shop-content-plan` |
+| **Launches and promotions** | Launches, sales, preorders, giveaways and press | `product-launch-playbook`, `launch-readiness-scorecard`, `seasonal-sale-kit`, `preorder-kit`, `new-product-test-plan`, `crowdfunding-campaign-kit`, `giveaway-kit`, `campaign-brief`, `press-pitch-and-release`, `interview-prep` |
+| **Search and AI visibility** | Google, AI assistants and how they read your site | `site-seo-audit`, `seo-content-brief`, `programmatic-seo-planner`, `topical-authority-mapper`, `topic-gap-analyzer`, `aeo-formatter`, `citability-checker`, `query-fanout-explorer`, `citation-source-mapper`, `ai-visibility-snapshot`, `brand-fact-checker`, `llms-txt-generator`, `agent-access-checker`, `agent-readiness-checker` |
+| **Competitors and market** | Rivals, the market and which move to make | `competitor-positioning-map`, `competitor-profiler`, `battlecard-generator`, `market-map-lite`, `pricing-page-teardown`, `comparison-page`, `ad-teardown`, `review-to-adcopy`, `social-listening-brief`, `marketing-ideas-shortlist`, `marketing-decision` |
+| **Partners and programs** | Affiliates, referrals, loyalty, wholesale, creators and outreach | `affiliate-program`, `referral-program`, `loyalty-program`, `wholesale-program-kit`, `brand-collab-plan`, `creator-brief-pack`, `creator-vetting`, `outbound-message-writer`, `sales-collateral-set`, `customer-story-builder` |
+| **Review and checks** | Check work before it ships | `suite-orchestrator`, `brand-guardrails-review`, `brand-voice-checker`, `brand-messaging-audit`, `pre-post-check`, `claim-provenance-checker` |
+<!-- categories:end -->
+
 ## Install
+
+To install every skill:
 
 ```bash
 npx skills add JinnWorks/jinn-skills
