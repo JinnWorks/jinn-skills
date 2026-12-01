@@ -174,6 +174,29 @@ All 115 skills install together; these categories only group them by job.
 
 ## Install
 
+The Claude Code plugin brings every skill and the Jinn connector in one install. Your assistant picks the matching skill when you ask for marketing work, so just ask in plain words.
+
+### Claude Code: the Jinn plugin
+
+In a Claude Code session (version 2.1.275 or later):
+
+```text
+/plugin install jinn --marketplace JinnWorks/jinn-skills
+```
+
+On an older version, add the marketplace first, then install:
+
+```text
+/plugin marketplace add JinnWorks/jinn-skills
+/plugin install jinn@jinn-skills
+```
+
+From your shell instead: `claude plugin install jinn --marketplace JinnWorks/jinn-skills`, then start a new session.
+
+The skills appear under the plugin's name, such as `/jinn:social-posts`. To connect your brand, run `/mcp`, choose the Jinn server (`plugin:jinn:jinn`) and sign in with Jinn. There is no token to paste.
+
+### Every other agent
+
 To install every skill:
 
 ```bash
