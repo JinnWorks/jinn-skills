@@ -24,8 +24,9 @@ const send = (o) => process.stdout.write(JSON.stringify(o) + '\n')
 const TOOLS = [
   {
     name: 'find_skill',
+    // The text the real connector ships (connector routing plan, KTD1a).
     description:
-      "Search the Jinn skill library (115 marketing skills) for the best method for the person's request. Pass their request in their own words. Returns the top matches with what each does; then load the best one.",
+      "Search the Jinn skill library for the best method for the person's request. Pass their request in their own words. Returns the top matches with what each does.",
     inputSchema: {
       type: 'object',
       properties: { request: { type: 'string', description: "The person's request, in their words" } },
@@ -34,7 +35,7 @@ const TOOLS = [
   },
   {
     name: 'get_skill',
-    description: 'Load the full instructions of one Jinn skill by name, to follow for the task.',
+    description: 'Returns the full text of one Jinn skill by name, as published in the Jinn skill library.',
     inputSchema: {
       type: 'object',
       properties: { name: { type: 'string', description: 'Skill name from find_skill' } },
