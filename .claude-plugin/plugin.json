@@ -1,0 +1,32 @@
+{
+  "name": "jinn",
+  "displayName": "Jinn",
+  "description": "Every Jinn marketing skill plus the Jinn connector. Your assistant picks the matching skill for marketing work, and the connector brings in your brand's record once you sign in with Jinn.",
+  "author": {
+    "name": "Jinn",
+    "url": "https://jinn.works"
+  },
+  "homepage": "https://jinn.works/products/agents",
+  "repository": "https://github.com/JinnWorks/jinn-skills",
+  "license": "MIT",
+  "keywords": [
+    "jinn",
+    "marketing",
+    "skills",
+    "brand",
+    "mcp",
+    "brand-dna"
+  ],
+  "icon": "https://jinn.works/jinn-logo-300x300.png",
+  "documentationUrl": "https://jinn.works/docs/mcp",
+  "supportUrl": "https://jinn.works/contact",
+  "privacyPolicyUrl": "https://jinn.works/privacy",
+  "termsOfServiceUrl": "https://jinn.works/api-terms",
+  "agents": [],
+  "mcpServers": {
+    "jinn": {
+      "type": "http",
+      "url": "https://app.jinn.works/api/mcp"
+    }
+  }
+}
