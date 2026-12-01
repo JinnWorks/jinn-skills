@@ -15,7 +15,7 @@
 {"id":"r015","best":"hook-and-lede-writer","ok":["messaging-ab-tester","email-send-calendar"],"agreed":true}
 {"id":"r016","best":"sms-program","ok":["marketing-decision"],"agreed":true}
 {"id":"r017","best":"ad-copy-variants","ok":[],"agreed":true}
-{"id":"r018","best":"none","ok":["suite-orchestrator"],"agreed":true}
+{"id":"r018","best":"suite-orchestrator","ok":[],"agreed":true,"why":"ruled a marketing ask, 2026-12-01"}
 {"id":"r019","best":"ugc-script-writer","ok":["video-ad-plan"],"agreed":true}
 {"id":"r020","best":"none","ok":[],"agreed":true}
 {"id":"r021","best":"static-ad-concepts","ok":[],"agreed":true}
@@ -29,7 +29,7 @@
 {"id":"r029","best":"hook-and-lede-writer","ok":["landing-page-copy","homepage-audit"],"agreed":true}
 {"id":"r030","best":"landing-page-copy","ok":["product-listing-writer","seo-content-brief"],"agreed":true}
 {"id":"r031","best":"shoot-brief-builder","ok":[],"agreed":true}
-{"id":"r032","best":"none","ok":["marketing-decision"],"agreed":true}
+{"id":"r032","best":"marketing-decision","ok":[],"agreed":true,"why":"ruled a marketing ask, 2026-12-01"}
 {"id":"r033","best":"product-launch-playbook","ok":[],"agreed":true}
 {"id":"r034","best":"email-sequence","ok":["social-posts","landing-page-copy","hook-and-lede-writer"],"agreed":true}
 {"id":"r035","best":"product-launch-playbook","ok":["new-product-test-plan","lead-magnet","preorder-kit"],"agreed":true}
