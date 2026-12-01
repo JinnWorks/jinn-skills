@@ -59,11 +59,15 @@ createInterface({ input: process.stdin }).on('line', async (line) => {
     })
   }
   if (id === undefined) return // notifications
-  if (method === 'tools/list') return send({ jsonrpc: '2.0', id, result: { tools: TOOLS } })
+  if (method === 'tools/list') return send({ jsonrpc: '2.0', id, result: { tools: process.env.ROUTING_NO_TOOLS ? [] : TOOLS } })
   if (method === 'tools/call') {
     const { name, arguments: args = {} } = params || {}
     if (name === 'find_skill') {
       const q = String(args.request ?? Object.values(args).find((v) => typeof v === 'string') ?? '')
+      if (!q.trim()) {
+        log({ tool: 'find_skill', request: '', args, hits: [], empty: true })
+        return send({ jsonrpc: '2.0', id, result: { content: [{ type: 'text', text: 'Pass the person\'s request as the "request" argument.' }], isError: true } })
+      }
       let hits = [], cost = 0, error
       try {
         if (MODE === 'haiku') { const h = await haikuSearch(q, 5); hits = h.hits; cost = h.cost }

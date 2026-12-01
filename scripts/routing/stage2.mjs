@@ -34,9 +34,10 @@ const OUT = join(WORK, 'results.jsonl')
 const LOGS = join(WORK, 'logs')
 mkdirSync(HOME, { recursive: true }); mkdirSync(LOGS, { recursive: true })
 const INSTR = join(ROOT, 'scripts/routing/instructions.md')
+const INSTR_SKILL = join(ROOT, 'scripts/routing/instructions-skill-only.md')
 const SERVER = join(ROOT, 'scripts/routing/search-server.mjs')
 
-function armDir(name, skills, withSearch) {
+function armDir(name, skills, withSearch, { instr = INSTR, noTools = false } = {}) {
   const dir = join(WORK, 'arms', name)
   if (!existsSync(join(dir, '.ready'))) {
     rmSync(dir, { recursive: true, force: true })
@@ -46,7 +47,7 @@ function armDir(name, skills, withSearch) {
   }
   const mcp = join(dir, 'mcp.json')
   writeFileSync(mcp, JSON.stringify({ mcpServers: withSearch ? {
-    routing: { type: 'stdio', command: process.execPath, args: [SERVER], env: { ROUTING_INSTRUCTIONS_FILE: INSTR } },
+    routing: { type: 'stdio', command: process.execPath, args: [SERVER], env: { ...(instr ? { ROUTING_INSTRUCTIONS_FILE: instr } : {}), ...(noTools ? { ROUTING_NO_TOOLS: '1' } : {}) } },
   } : {} }))
   return { dir, mcp }
 }
@@ -57,6 +58,10 @@ function setup(arm, req) {
   if (arm === 'all') return armDir('all', ALL, false)
   if (arm === 'plus') return armDir('plus', ALL, true)
   if (arm === 'search') return armDir('search', [], true)
+  // Follow-up arms: the instruction without the search, and the search without the instruction.
+  if (arm === 'all-instr') return armDir('all-instr', ALL, true, { instr: INSTR_SKILL, noTools: true })
+  if (arm === 'plus-noinstr') return armDir('plus-noinstr', ALL, true, { instr: null })
+  if (arm === 'pack-instr') { const p = packOf(LABELS.get(req.id)?.best); return { ...armDir(`pack-instr-${p.id}`, p.skills, true, { instr: INSTR_SKILL, noTools: true }), pack: p.id } }
   if (arm === 'pack') { const p = packOf(LABELS.get(req.id)?.best); return { ...armDir(`pack-${p.id}`, p.skills, false), pack: p.id } }
   throw new Error(`unknown arm ${arm}`)
 }
