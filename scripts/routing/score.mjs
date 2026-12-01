@@ -1,12 +1,40 @@
 #!/usr/bin/env node
-// score.mjs — score stage 2 results per setup against the pass bar set before running.
-//   node scripts/routing/score.mjs <results.jsonl>
+// score.mjs — score stage 2 results per setup.
+//   node scripts/routing/score.mjs <results.jsonl> [--labels <labels.jsonl>]
+//
+// By default each row is scored with the label stored in it when it ran. With --labels, every row
+// is re-scored from the skill it loaded against the labels file given (use this after a relabel).
 import { readFileSync } from 'node:fs'
 
-const rows = readFileSync(process.argv[2], 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse).filter((r) => r.scored !== false)
+const argv = process.argv.slice(2)
+const val = (k, d) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : d }
+const file = argv.find((a, i) => !a.startsWith('--') && argv[i - 1] !== '--labels')
+if (!file) { console.error('usage: score.mjs <results.jsonl> [--labels <labels.jsonl>]'); process.exit(2) }
+const labelsFile = val('--labels')
+const LABELS = labelsFile
+  ? new Map(readFileSync(labelsFile, 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse).map((l) => [l.id, l]))
+  : null
+
+// Same rules as stage2.mjs uses when it writes a row.
+function rescore(r) {
+  const L = LABELS.get(r.id)
+  const best = L?.best ?? null, ok = L?.ok ?? []
+  return {
+    ...r, best, ok, agreed: L?.agreed ?? null,
+    scored: r.scored === false && r.unscored ? false : best !== 'AMBIG',
+    right: best === 'none' ? r.loaded === null : r.loaded === best,
+    acceptable: best === 'none' ? r.loaded === null : (r.loaded === best || ok.includes(r.loaded)),
+    falseFire: best === 'none' && r.loaded !== null,
+  }
+}
+
+const all = readFileSync(file, 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse).map((r) => (LABELS ? rescore(r) : r))
+const unscored = all.filter((r) => r.scored === false && r.unscored)
+const rows = all.filter((r) => r.scored !== false)
 const arms = [...new Set(rows.map((r) => r.arm))]
 const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1)}%` : '-')
 const stats = {}
+if (LABELS) console.log(`Re-scored against ${labelsFile}\n`)
 console.log('| Setup | Right skill (strict) | Acceptable skill | Agreed-label subset | Searched (skill fits) | Wrong fires (no skill fits) | Sessions | Cost |')
 console.log('|---|---|---|---|---|---|---|---|')
 for (const arm of arms) {
@@ -20,12 +48,23 @@ for (const arm of arms) {
     searched: fit.filter((r) => r.searched).length, fitN: fit.length,
     ff: none.filter((r) => r.falseFire).length, noneN: none.length,
     cost: R.reduce((a, r) => a + (r.cost || 0), 0), timeouts: R.filter((r) => r.end === 'timeout').length,
+    wrongTools: R.reduce((a, r) => a + (r.wrongTools?.length || 0), 0),
   }
   stats[arm] = s
-  console.log(`| ${arm} | ${s.right}/${s.n} (${pct(s.right, s.n)}) | ${s.acc}/${s.n} (${pct(s.acc, s.n)}) | ${s.agreedRight}/${s.agreedN} (${pct(s.agreedRight, s.agreedN)}) | ${arm === 'plus' || arm === 'search' ? `${s.searched}/${s.fitN} (${pct(s.searched, s.fitN)})` : '-'} | ${s.ff}/${s.noneN} | ${s.n}${s.timeouts ? ` (${s.timeouts} timeouts)` : ''} | $${s.cost.toFixed(2)} |`)
+  console.log(`| ${arm} | ${s.right}/${s.n} (${pct(s.right, s.n)}) | ${s.acc}/${s.n} (${pct(s.acc, s.n)}) | ${s.agreedRight}/${s.agreedN} (${pct(s.agreedRight, s.agreedN)}) | ${s.searched}/${s.fitN} (${pct(s.searched, s.fitN)}) | ${s.ff}/${s.noneN} | ${s.n}${s.timeouts ? ` (${s.timeouts} timeouts)` : ''} | $${s.cost.toFixed(2)} |`)
 }
 const total = rows.reduce((a, r) => a + (r.cost || 0), 0)
 console.log(`\nTotal cost $${total.toFixed(2)}`)
+if (unscored.length) {
+  const by = {}
+  for (const r of unscored) by[`${r.arm}: ${r.unscored}`] = (by[`${r.arm}: ${r.unscored}`] || 0) + 1
+  console.log(`\nLeft out of the table (the session never had a working setup, so it says nothing about routing):`)
+  for (const [k, n] of Object.entries(by)) console.log(`  ${k} × ${n}`)
+  console.log(`  cost of those sessions $${unscored.reduce((a, r) => a + (r.cost || 0), 0).toFixed(2)}, not in the total above`)
+}
+const withTools = arms.filter((a) => rows.some((r) => r.arm === a && Array.isArray(r.wrongTools)))
+if (withTools.length) console.log(`\nOther connector tools called (wrong-tool calls): ${withTools.map((a) => `${a} ${stats[a].wrongTools}`).join(' · ')}`)
+
 if (stats.all && stats.plus) {
   const gain = (100 * stats.plus.acc) / stats.plus.n - (100 * stats.all.acc) / stats.all.n
   const gainStrict = (100 * stats.plus.right) / stats.plus.n - (100 * stats.all.right) / stats.all.n
@@ -35,4 +74,21 @@ if (stats.all && stats.plus) {
   console.log(`  search call rate: ${(100 * callRate).toFixed(1)}% ${callRate >= 0.9 ? 'PASS' : 'FAIL'}`)
   console.log(`  wrong fires: plus ${stats.plus.ff} vs all ${stats.all.ff} ${stats.plus.ff <= stats.all.ff ? 'PASS' : 'FAIL'}`)
   if (stats.pack) console.log(`  pack vs plus (acceptable): ${pct(stats.pack.acc, stats.pack.n)} vs ${pct(stats.plus.acc, stats.plus.n)}`)
+}
+
+// The real-connector acceptance bar (connector routing plan, after-merge run): plugin arm at 85%
+// acceptable or better and within 5 points of the same-time stand-in instruction arm (plus);
+// connector alone at 80% or better; under five wrong-tool calls in each real arm.
+const real = ['plugin', 'real', 'real-installed'].filter((a) => stats[a])
+if (real.length) {
+  const accPct = (a) => (100 * stats[a].acc) / stats[a].n
+  console.log('\nReal-connector bar: plugin 85%+ acceptable and within 5 points of plus · real 80%+ · under 5 wrong-tool calls per real arm')
+  if (stats.plugin) {
+    const p = accPct('plugin')
+    const vs = stats.plus ? ` · vs plus ${(p - accPct('plus')).toFixed(1)} points ${accPct('plus') - p <= 5 ? 'PASS' : 'FAIL'}` : ' · no same-time plus arm in this file, cannot compare'
+    console.log(`  plugin: ${p.toFixed(1)}% ${p >= 85 ? 'PASS' : 'FAIL'}${vs}`)
+  }
+  if (stats.real) console.log(`  real: ${accPct('real').toFixed(1)}% ${accPct('real') >= 80 ? 'PASS' : 'FAIL'}`)
+  if (stats['real-installed']) console.log(`  real-installed: ${accPct('real-installed').toFixed(1)}% (no bar set; compare with plus)`)
+  for (const a of real) console.log(`  wrong-tool calls, ${a}: ${stats[a].wrongTools} ${stats[a].wrongTools < 5 ? 'PASS' : 'FAIL'}`)
 }

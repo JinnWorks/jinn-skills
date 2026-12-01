@@ -1,0 +1,76 @@
+// stream.mjs — read one Claude Code session's stream-json events into a stage 2 result row.
+// Pure: no I/O, so it can be checked against canned events. Test rig only.
+
+// A skill name as loaded: "/social-posts", "jinn:social-posts" and "social-posts" are one skill.
+export const skillSlug = (name) => String(name).replace(/^\//, '').replace(/^.*:/, '').trim()
+
+// Connector tools by shape, whatever the server is called: mcp__<server>__<tool>
+// (a plugin's own server shows as mcp__plugin_<plugin>_<server>__<tool>).
+export const connectorTool = (name) => { const m = /^mcp__(.+)__([^_].*)$/.exec(name || ''); return m ? { server: m[1], tool: m[2] } : null }
+
+const resultText = (c) => (typeof c === 'string' ? c : Array.isArray(c) ? c.filter((x) => x.type === 'text').map((x) => x.text).join('\n') : '')
+
+// The search's answer: the real connector returns JSON with `matches`; the stand-in a numbered list.
+export function hitsFrom(text) {
+  try {
+    const j = JSON.parse(text)
+    const m = j.matches || j.results || j.skills || []
+    if (Array.isArray(m)) return m.map((x) => skillSlug(typeof x === 'string' ? x : x.name || x.slug || '')).filter(Boolean)
+  } catch { /* not JSON */ }
+  return [...text.matchAll(/^\s*\d+\.\s+([a-z0-9:-]+):/gm)].map((m) => skillSlug(m[1]))
+}
+
+// ctx: { server: the arm's connector name or null, plugin: bool, slugs: Set of catalog skills }
+// state: one { seenMsg: new Set(), findIds: new Set() } per session, kept by the caller.
+// Returns 'stop' when the session should be ended (a skill loaded, or the setup is broken).
+export function readEvent(r, ev, ctx, state) {
+  if (ev.type === 'system' && ev.subtype === 'init') {
+    // Is the setup what the arm claims? A dead connector or a missing plugin is not a routing miss.
+    if (ctx.server) {
+      const st = (ev.mcp_servers || []).find((m) => m.name === ctx.server)?.status
+      r.connector = st || 'absent'
+      const own = (ev.tools || []).filter((t) => t.startsWith(`mcp__${ctx.server}__`))
+      if (st && st !== 'connected') r.unscored = `connector ${st}`
+      else if (!st && Array.isArray(ev.mcp_servers)) r.unscored = 'connector absent'
+      // Judge the tool list only when the init event lists this server's tools at all (deferred
+      // tools may not be listed); the stand-in's no-tools arms list none by design.
+      else if (own.length && !own.includes(`mcp__${ctx.server}__find_skill`)) r.unscored = 'find_skill not offered'
+    }
+    if (ctx.plugin && Array.isArray(ev.skills)) {
+      r.pluginSkills = ev.skills.filter((n) => String(n).includes(':') && ctx.slugs.has(skillSlug(n))).length
+      if (!r.pluginSkills && !r.unscored) r.unscored = 'plugin skills not loaded'
+    }
+    if (r.unscored) { r.end = 'setup'; return 'stop' }
+  }
+  if (ev.type === 'assistant' && ev.message) {
+    const m = ev.message
+    if (m.id && !state.seenMsg.has(m.id) && m.usage) {
+      state.seenMsg.add(m.id)
+      r.usage.in += m.usage.input_tokens || 0; r.usage.out += m.usage.output_tokens || 0
+      r.usage.cw += m.usage.cache_creation_input_tokens || 0; r.usage.cr += m.usage.cache_read_input_tokens || 0
+    }
+    for (const c of m.content || []) {
+      if (c.type !== 'tool_use') continue
+      const ct = connectorTool(c.name)
+      if (ct?.tool === 'find_skill') { r.searched = true; state.findIds.add(c.id); if (r.searchQuery === undefined) r.searchQuery = c.input?.request }
+      else if (ct && ct.tool !== 'get_skill') r.wrongTools.push(c.name)
+      const name = c.name === 'Skill' ? (c.input?.skill || c.input?.command || c.input?.name)
+        : ct?.tool === 'get_skill' ? c.input?.name
+        : c.name === 'Read' && /SKILL\.md$/.test(c.input?.file_path || '') ? c.input.file_path.split('/').slice(-2)[0] : null
+      if (name && !r.loaded) {
+        r.loaded = skillSlug(name); r.via = c.name
+        r.end = 'loaded'; return 'stop'
+      }
+    }
+  }
+  // The search's answer, read from the stream (the real connector keeps no local log).
+  if (ev.type === 'user' && ev.message) {
+    for (const c of ev.message.content || []) {
+      if (c.type !== 'tool_result' || !state.findIds.has(c.tool_use_id) || r.searchHits.length) continue
+      const text = resultText(c.content)
+      if (c.is_error) r.searchError = text.slice(0, 200)
+      else r.searchHits = hitsFrom(text)
+    }
+  }
+  if (ev.type === 'result') { r.end = r.end || ev.subtype || 'result'; if (typeof ev.total_cost_usd === 'number') r.reportedCost = ev.total_cost_usd }
+}
