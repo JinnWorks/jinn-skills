@@ -1,0 +1,190 @@
+{
+  "about": "Skill categories: each skill sits in exactly one category, by job. Used to group the README catalog and as labels the agent can use. Not separate installs: install every skill. scripts/categories.mjs checks this file against skills/ and writes the README's category block.",
+  "categories": [
+    {
+      "id": "brand-foundation",
+      "title": "Brand foundation",
+      "job": "Who you are, who you sell to and what you say",
+      "skills": [
+        "know-your-brand-dna",
+        "brand-context-injector",
+        "product-truth-sheet",
+        "brand-story",
+        "brand-voice-guide",
+        "launch-positioning",
+        "positioning-audit",
+        "positioning-one-pager",
+        "messaging-framework",
+        "value-proposition",
+        "ideal-customer-profile",
+        "buyer-persona-generator",
+        "buyer-snapshot",
+        "claims-registry"
+      ]
+    },
+    {
+      "id": "social-and-content",
+      "title": "Social and content",
+      "job": "Posts, blogs, calendars and content ideas",
+      "skills": [
+        "social-posts",
+        "content-ideas",
+        "content-strategy",
+        "calendar-planner",
+        "content-rotation",
+        "organic-social-plan",
+        "content-atomizer",
+        "content-brief",
+        "hook-and-lede-writer",
+        "comment-replies",
+        "content-cadence-grader",
+        "blog-post-writer",
+        "community-value-planner"
+      ]
+    },
+    {
+      "id": "email-and-sms",
+      "title": "Email and SMS",
+      "job": "Flows, sends, newsletters, popups and texts",
+      "skills": [
+        "email-sequence",
+        "lifecycle-email-program",
+        "email-send-calendar",
+        "order-notification-emails",
+        "popup-and-signup-copy",
+        "lead-magnet",
+        "sms-program",
+        "cancel-and-payment-recovery",
+        "newsletter-edition",
+        "messaging-ab-tester"
+      ]
+    },
+    {
+      "id": "ads-and-creative",
+      "title": "Ads and creative",
+      "job": "Paid ads, video, shoots and creative checks",
+      "skills": [
+        "ad-copy-variants",
+        "ad-policy-check",
+        "static-ad-concepts",
+        "video-ad-plan",
+        "retargeting-sequence",
+        "creative-contrast-qa",
+        "swipe-brief-builder",
+        "ugc-script-writer",
+        "video-hook-analyzer",
+        "storyboard-from-dna",
+        "shoot-brief-builder",
+        "pin-brief-generator",
+        "offer-angle-generator",
+        "on-brand-artifact-builder"
+      ]
+    },
+    {
+      "id": "store-and-product-pages",
+      "title": "Store and product pages",
+      "job": "Listings, product pages, site copy and store measurement",
+      "skills": [
+        "product-listing-writer",
+        "product-page-audit",
+        "homepage-audit",
+        "landing-page-copy",
+        "product-answers",
+        "review-requests-and-replies",
+        "site-test-plan",
+        "tracking-plan",
+        "offer-rebuild",
+        "product-naming",
+        "one-pager-builder",
+        "customer-survey-kit",
+        "tiktok-shop-content-plan"
+      ]
+    },
+    {
+      "id": "launches-and-promotions",
+      "title": "Launches and promotions",
+      "job": "Launches, sales, preorders, giveaways and press",
+      "skills": [
+        "product-launch-playbook",
+        "launch-readiness-scorecard",
+        "seasonal-sale-kit",
+        "preorder-kit",
+        "new-product-test-plan",
+        "crowdfunding-campaign-kit",
+        "giveaway-kit",
+        "campaign-brief",
+        "press-pitch-and-release",
+        "interview-prep"
+      ]
+    },
+    {
+      "id": "search-and-ai-visibility",
+      "title": "Search and AI visibility",
+      "job": "Google, AI assistants and how they read your site",
+      "skills": [
+        "site-seo-audit",
+        "seo-content-brief",
+        "programmatic-seo-planner",
+        "topical-authority-mapper",
+        "topic-gap-analyzer",
+        "aeo-formatter",
+        "citability-checker",
+        "query-fanout-explorer",
+        "citation-source-mapper",
+        "ai-visibility-snapshot",
+        "brand-fact-checker",
+        "llms-txt-generator",
+        "agent-access-checker",
+        "agent-readiness-checker"
+      ]
+    },
+    {
+      "id": "competitors-and-market",
+      "title": "Competitors and market",
+      "job": "Rivals, the market and which move to make",
+      "skills": [
+        "competitor-positioning-map",
+        "competitor-profiler",
+        "battlecard-generator",
+        "market-map-lite",
+        "pricing-page-teardown",
+        "comparison-page",
+        "ad-teardown",
+        "review-to-adcopy",
+        "social-listening-brief",
+        "marketing-ideas-shortlist",
+        "marketing-decision"
+      ]
+    },
+    {
+      "id": "partners-and-programs",
+      "title": "Partners and programs",
+      "job": "Affiliates, referrals, loyalty, wholesale, creators and outreach",
+      "skills": [
+        "affiliate-program",
+        "referral-program",
+        "loyalty-program",
+        "wholesale-program-kit",
+        "brand-collab-plan",
+        "creator-brief-pack",
+        "creator-vetting",
+        "outbound-message-writer",
+        "sales-collateral-set",
+        "customer-story-builder"
+      ]
+    },
+    {
+      "id": "review-and-checks",
+      "title": "Review and checks",
+      "job": "Check work before it ships",
+      "skills": [
+        "suite-orchestrator",
+        "brand-guardrails-review",
+        "brand-voice-checker",
+        "brand-messaging-audit",
+        "pre-post-check",
+        "claim-provenance-checker"
+      ]
+    }
+  ]
+}
