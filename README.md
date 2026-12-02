@@ -21,15 +21,15 @@ Using Claude? Add Jinn from [Claude's connector directory](https://claude.ai/dir
 
 Every skill also runs with no account. Skip to [Install](#install).
 
-<!-- measured-activation:start -->
-## Measured activation — 97.3% top-1
+## Measured routing: the right skill in about 9 of 10 requests
 
-A skill only helps if your agent picks the right one when you ask. We benchmark exactly that: 175 realistic marketing requests, shown to three frontier Claude models (Haiku, Sonnet, Opus) three times each — 1575 trials — with only the catalog's names and descriptions to go on, the same view your agent gets.
+A skill only helps if your assistant picks the right one when you ask. We test exactly that on the live Jinn connector: 110 realistic requests a small brand would type, sent to Claude with nothing but the connector added.
 
-**Result: the correct skill ranked first in 97.3% of successfully-parsed calls — every model, all 59 skills.** 452 of 1575 calls (28.7%) returned a malformed tool call and are excluded from the accuracy denominator; they are reported in full in the results file. The benchmark measures routing (the right skill fires), not output quality. Harness, prompts, and full results are in this repo — run it yourself: [`benchmarks/`](./benchmarks/), latest report [`benchmarks/router/results/2026-08-15-deep-59.md`](./benchmarks/router/results/2026-08-15-deep-59.md).
-<!-- measured-activation:end -->
+**Result, 2 December 2026: Claude loaded a fitting skill for 98 of 109 scored requests (89.9%), and for none of the 16 requests that were not marketing.** Pieces of work ("write three Meta ads", "plan a month of posts") did best: 53 of 57. The misses were mostly quick questions that Claude answered directly, and one-word requests it asked about first.
 
-> **About this figure.** It was measured on 2026-08-15, on the 59 skills then in the catalog. The catalog now has 115 skills and many descriptions have been rewritten since, so the figure describes that earlier catalog. A re-run on the full catalog is pending; this block will be regenerated from it.
+How it was measured, the requests, the answer key and every session's result are in this repo: [`benchmarks/routing-2026-12-02/score.md`](benchmarks/routing-2026-12-02/score.md). The test rig is in [`scripts/routing/`](scripts/routing/README.md); run it yourself.
+
+> **About this figure.** One model (Claude Sonnet 5.5 in Claude Code), one run, all 115 skills. "Fitting" means the skill our answer key names for the request or one it lists as acceptable, loaded within two turns. It measures routing (the right skill loads), not the quality of what the skill then writes. An earlier figure on this page (97.3% on 59 skills, August 2026) measured a different thing, ranking from descriptions alone, and has been retired.
 
 ## Skills
 

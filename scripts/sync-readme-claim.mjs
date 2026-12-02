@@ -1,5 +1,8 @@
 #!/usr/bin/env node
 /**
+ * RETIRED 2026-12-02: the README no longer carries the measured-activation block this script
+ * regenerates. The routing figure there is cited from benchmarks/routing-2026-12-02/score.md.
+ *
  * sync-readme-claim.mjs — regenerate the README "Measured activation" block from a
  * benchmark results file, so the published claim's numbers are NEVER hand-typed.
  *
