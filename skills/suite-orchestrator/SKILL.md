@@ -28,7 +28,7 @@ Read everything the user gave before planning: pasted notes, numbers, a file, a 
 
 | The ask | Default |
 |---------|---------|
-| Names one deliverable ("write three Meta ads") | No plan. One line naming the skill that owns it and the ask to give it. Stop. |
+| Names one deliverable ("write three Meta ads") | No plan. Load the skill that owns it and follow it: with the Skill tool when the skills are installed, otherwise with the connector's `find_skill` and `get_skill`. If neither is available, name the skill and the ask to give it in one line. Stop. |
 | Names a problem ("traffic's flat", "losing deals") | Three or four steps, led by the sharpest thing the facts already show. |
 | Names a date ("launching in six weeks") | Steps by week, counted back from the date; the last step lands on the date. |
 | Names people or capacity ("me and a freelancer", "about five hours a week") | An owner on every step; no week over the stated load; work for the second person that does not wait on the first. |

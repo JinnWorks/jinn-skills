@@ -8,7 +8,7 @@ import { readFileSync } from 'node:fs'
 
 const argv = process.argv.slice(2)
 const val = (k, d) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : d }
-const file = argv.find((a, i) => !a.startsWith('--') && argv[i - 1] !== '--labels')
+const file = argv.find((a, i) => !a.startsWith('--') && argv[i - 1] !== '--labels' && argv[i - 1] !== '--intent')
 if (!file) { console.error('usage: score.mjs <results.jsonl> [--labels <labels.jsonl>]'); process.exit(2) }
 const labelsFile = val('--labels')
 const LABELS = labelsFile
@@ -94,4 +94,26 @@ if (real.length) {
   if (stats.real) console.log(`  real: ${accPct('real').toFixed(1)}% ${accPct('real') >= 80 ? 'PASS' : 'FAIL'}`)
   if (stats['real-installed']) console.log(`  real-installed: ${accPct('real-installed').toFixed(1)}% (no bar set; compare with plus)`)
   for (const a of real) console.log(`  wrong-tool calls, ${a}: ${stats[a].wrongTools} ${stats[a].wrongTools < 5 ? 'PASS' : 'FAIL'}`)
+}
+
+// ---- By what the person wanted (needs --intent <labels-intent.jsonl>) ----
+// work: a piece of work, enough to start. question: a quick answer. vague: needs a question back.
+// "Handled well" = an acceptable skill loaded by the second turn, or, on a quick question, a direct
+// answer that names an acceptable skill; on a request no skill fits, nothing loaded.
+const intentFile = val('--intent')
+if (intentFile) {
+  const INTENT = new Map(readFileSync(intentFile, 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse).map((l) => [l.id, l.intent]))
+  const okSet = (r) => new Set([r.best, ...(r.ok || [])])
+  const named = (r) => [...(r.turn1?.named || []), ...(r.named || [])].some((n) => okSet(r).has(n))
+  const handled = (r) => r.best === 'none' ? r.loaded === null
+    : r.acceptable || (INTENT.get(r.id) === 'question' && !r.loaded && named(r))
+  console.log('\n| Setup | Loaded acceptable, turn 1 | Loaded acceptable, by turn 2 | Handled well | work | question | vague | no skill fits |')
+  console.log('|---|---|---|---|---|---|---|---|')
+  for (const arm of arms) {
+    const R = rows.filter((r) => r.arm === arm)
+    const t1 = R.filter((r) => r.acceptable && (r.best === 'none' || (r.loadTurn || 1) === 1)).length
+    const by = (k) => { const X = R.filter((r) => (r.best === 'none' ? 'none' : INTENT.get(r.id)) === k); return `${X.filter(handled).length}/${X.length}` }
+    const h = R.filter(handled).length, a = R.filter((r) => r.acceptable).length
+    console.log(`| ${arm} | ${t1}/${R.length} (${pct(t1, R.length)}) | ${a}/${R.length} (${pct(a, R.length)}) | ${h}/${R.length} (${pct(h, R.length)}) | ${by('work')} | ${by('question')} | ${by('vague')} | ${by('none')} |`)
+  }
 }
