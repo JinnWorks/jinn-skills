@@ -17,7 +17,7 @@ The difference is the point. A positioning brief from the skill's own method is 
    npx skills add JinnWorks/jinn-skills
    ```
 
-Using Claude? Add Jinn from [Claude's connector directory](https://claude.ai/directory/jinn) and sign in with Jinn. Nothing to paste.
+Using Claude Code? One install brings every skill and the Jinn connector: see [the Jinn plugin](#claude-code-the-jinn-plugin). Using Claude on the web or desktop? Add Jinn from [Claude's connector directory](https://claude.ai/directory/jinn) and sign in with Jinn. Nothing to paste, and no skills to install: your assistant finds the matching skill through the connector.
 
 Every skill also runs with no account. Skip to [Install](#install).
 
@@ -268,6 +268,8 @@ Your token's plan is the `tier` field that `get_token_context` returns: `demo` (
 | Tool | Tier | What it returns |
 |------|------|-----------------|
 | `ping` | Any | A health check that the gateway is reachable |
+| `find_skill` | Any | The best few skills in this catalog for a request in plain words, each with its name, what it does and its category |
+| `get_skill` | Any | The full published text of one skill by name, for assistants with no skills installed |
 | `get_token_context` | Any | Your token's plan (`tier`), subscription status (`subscription_status`, plus `grace_warning` and `renewal_url` when a payment is past due), allowed brands, scopes, and expiry |
 | `get_brand_dna_public` | Any | A brand's bounded DNA projection (identity, voice, positioning angle, strategy layer: messaging pillars, pain points, audience tribes) by slug |
 | `get_brand_design_tokens` | Connected and up for your own brand; a demo token reads only brands that opted in to public design export | The brand's DTCG design tokens — color, type, spacing, radius, motion |
