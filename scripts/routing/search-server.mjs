@@ -44,6 +44,9 @@ const TOOLS = [
   },
 ]
 
+const EXTRA = process.env.ROUTING_EXTRA_TOOLS ? JSON.parse(readFileSync(process.env.ROUTING_EXTRA_TOOLS, 'utf8')) : []
+const REPLAY = process.env.ROUTING_REPLAY ? JSON.parse(readFileSync(process.env.ROUTING_REPLAY, 'utf8')) : null
+
 createInterface({ input: process.stdin }).on('line', async (line) => {
   let msg
   try { msg = JSON.parse(line) } catch { return }
@@ -60,7 +63,9 @@ createInterface({ input: process.stdin }).on('line', async (line) => {
     })
   }
   if (id === undefined) return // notifications
-  if (method === 'tools/list') return send({ jsonrpc: '2.0', id, result: { tools: process.env.ROUTING_NO_TOOLS ? [] : TOOLS } })
+  // ROUTING_EXTRA_TOOLS: a JSON file of other tool definitions to list beside the two skill tools
+  // (the production connector lists 24 tools); calling one answers "not available in this test".
+  if (method === 'tools/list') return send({ jsonrpc: '2.0', id, result: { tools: process.env.ROUTING_NO_TOOLS ? [] : [...TOOLS, ...EXTRA] } })
   if (method === 'tools/call') {
     const { name, arguments: args = {} } = params || {}
     if (name === 'find_skill') {
@@ -71,11 +76,18 @@ createInterface({ input: process.stdin }).on('line', async (line) => {
       }
       let hits = [], cost = 0, error
       try {
-        if (MODE === 'haiku') { const h = await haikuSearch(q, 5); hits = h.hits; cost = h.cost }
+        // ROUTING_REPLAY: answer with the hits the production connector gave for the same words.
+        if (REPLAY && REPLAY[q.trim().toLowerCase()]) { hits = REPLAY[q.trim().toLowerCase()].filter((h) => bySlug.has(h)); log({ replay: true }) }
+        else if (MODE === 'haiku') { const h = await haikuSearch(q, 5); hits = h.hits; cost = h.cost }
         else hits = search(index, q, 5).map((h) => h.slug)
       } catch (e) { error = String(e.message || e) }
       log({ tool: 'find_skill', request: q, args, hits, cost, error })
-      const text = hits.length
+      // ROUTING_ANSWER=real: answer in the shape the production connector uses (JSON, with its
+      // closing note, which describes the tools and gives no next step), to test that shape alone.
+      const text = process.env.ROUTING_ANSWER === 'real'
+        ? JSON.stringify({ matches: hits.map((h) => ({ name: h, description: bySlug.get(h).description })),
+            note: "Each match is a skill in the Jinn skill library, best first, with what it does. get_skill returns a skill's full text by its name; an installed copy of the skill holds the same text." }, null, 2)
+        : hits.length
         ? hits.map((h, i) => `${i + 1}. ${h}: ${bySlug.get(h).description}`).join('\n') +
           '\n\nLoad the best fit with get_skill (or the Skill tool if it is installed). If none fits, carry on without one.'
         : 'No skill matches this request. Carry on without one.'
@@ -91,6 +103,7 @@ createInterface({ input: process.stdin }).on('line', async (line) => {
           : { content: [{ type: 'text', text: `No skill named ${args.name}.` }], isError: true },
       })
     }
+    if (EXTRA.some((t) => t.name === name)) { log({ tool: name, extra: true }); return send({ jsonrpc: '2.0', id, result: { content: [{ type: 'text', text: 'This tool is not available in this test.' }], isError: true } }) }
     return send({ jsonrpc: '2.0', id, error: { code: -32601, message: `unknown tool ${name}` } })
   }
   send({ jsonrpc: '2.0', id, error: { code: -32601, message: `unknown method ${method}` } })

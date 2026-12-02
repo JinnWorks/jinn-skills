@@ -190,7 +190,7 @@ cp -r jinn-skills/skills/* ~/.claude/skills/       # Claude Code
 # or point your agent's skills directory at jinn-skills/skills
 ```
 
-Claude Code and Codex auto-discover `skill-name/SKILL.md`. **Cursor** has no native skill discovery — paste a skill's body into your prompt, or reference the file directly.
+Claude Code and Codex auto-discover `skill-name/SKILL.md`. **Cursor** has no native skill discovery. With the Jinn connector added, the assistant finds the matching skill with `find_skill` and reads it with `get_skill`; without the connector, paste a skill's body into your prompt or reference the file directly.
 
 ## Connect to Jinn
 

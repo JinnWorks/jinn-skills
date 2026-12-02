@@ -50,7 +50,7 @@ const MODEL = 'claude-sonnet-5-5'
 const PRICE = { in: 2, out: 10, cw: 2.5, cr: 0.1 } // $ per 1M tokens, Sonnet 5.5
 
 const REAL_ARMS = new Set(['real', 'real-installed', 'plugin'])
-const KNOWN = new Set(['all', 'pack', 'plus', 'search', 'all-instr', 'plus-noinstr', 'pack-instr', ...REAL_ARMS])
+const KNOWN = new Set(['all', 'pack', 'plus', 'search', 'all-instr', 'plus-noinstr', 'pack-instr', 'plugin-standin', ...REAL_ARMS])
 for (const a of ARMS) if (!KNOWN.has(a)) die(`stage2: unknown arm ${a}. Arms: ${[...KNOWN].join(', ')}`)
 const wantsReal = ARMS.some((a) => REAL_ARMS.has(a))
 
@@ -75,7 +75,7 @@ if (wantsReal) {
 // plugin's own MCP servers, so the plugin's connector entry (sign-in, which a headless session
 // cannot do) is ignored and the bearer config below is used.
 const PLUGIN_DIR = val('--plugin-dir') ? resolve(val('--plugin-dir')) : null
-if (ARMS.includes('plugin')) {
+if (ARMS.includes('plugin') || ARMS.includes('plugin-standin')) {
   const docs = 'https://code.claude.com/docs/en/plugins/create#load-a-plugin-from-a-directory-or-zip'
   if (!PLUGIN_DIR) die(`stage2: the plugin arm needs --plugin-dir <plugin root> (${docs})`)
   if (!existsSync(PLUGIN_DIR)) die(`stage2: --plugin-dir ${PLUGIN_DIR} does not exist`)
@@ -91,7 +91,11 @@ const HOME = join(WORK, 'home')
 const OUT = join(WORK, 'results.jsonl')
 const LOGS = join(WORK, 'logs')
 mkdirSync(HOME, { recursive: true }); mkdirSync(LOGS, { recursive: true })
-const INSTR = join(ROOT, 'scripts/routing/instructions.md')
+// --instructions <file>: try other instruction wording on the stand-in arms.
+const INSTR = val('--instructions', '') ? resolve(val('--instructions', '')) : join(ROOT, 'scripts/routing/instructions.md')
+// --two-turn: when a session ends without loading a skill, answer it once and see what it does next.
+const TWO_TURN = argv.includes('--two-turn')
+const FOLLOW_UP = 'Use your best judgement on anything I have not told you, and go ahead.'
 const INSTR_SKILL = join(ROOT, 'scripts/routing/instructions-skill-only.md')
 const SERVER = join(ROOT, 'scripts/routing/search-server.mjs')
 const STANDIN = 'routing' // the stand-in connector's server name
@@ -107,7 +111,7 @@ function armDir(name, skills, mcp, { instr = INSTR, noTools = false } = {}) {
     writeFileSync(join(dir, '.ready'), '')
   }
   const servers = {}
-  if (mcp === 'standin') servers[STANDIN] = { type: 'stdio', command: process.execPath, args: [SERVER], env: { ...(instr ? { ROUTING_INSTRUCTIONS_FILE: instr } : {}), ...(noTools ? { ROUTING_NO_TOOLS: '1' } : {}) } }
+  if (mcp === 'standin') servers[STANDIN] = { type: 'stdio', command: process.execPath, args: [SERVER], env: { ...(instr ? { ROUTING_INSTRUCTIONS_FILE: instr } : {}), ...(argv.includes('--real-answer') ? { ROUTING_ANSWER: 'real' } : {}), ...(val('--extra-tools', '') ? { ROUTING_EXTRA_TOOLS: resolve(val('--extra-tools', '')) } : {}), ...(val('--replay', '') ? { ROUTING_REPLAY: resolve(val('--replay', '')) } : {}), ...(noTools ? { ROUTING_NO_TOOLS: '1' } : {}) } }
   // The token is never written here: Claude Code expands ${JINN_RIG_TOKEN} from the session's env.
   if (mcp === 'real') servers[CONNECTOR_NAME] = { type: 'http', url: CONNECTOR_URL, headers: { Authorization: `Bearer \${${TOKEN_VAR}}` } }
   const file = join(dir, 'mcp.json')
@@ -132,6 +136,8 @@ function setup(arm, req) {
   if (arm === 'real') return armDir('real', [], 'real')
   if (arm === 'real-installed') return armDir('real-installed', ALL, 'real')
   if (arm === 'plugin') return { ...armDir('plugin', [], 'real'), pluginDir: PLUGIN_DIR }
+  // The plugin's skills with the stand-in connector: separates the plugin packaging from the real connector.
+  if (arm === 'plugin-standin') return { ...armDir('plugin-standin', [], 'standin'), pluginDir: PLUGIN_DIR }
   throw new Error(`unknown arm ${arm}`)
 }
 
@@ -194,27 +200,38 @@ function runOne(arm, req, rep) {
     const streamLog = join(LOGS, `${arm}-${req.id}-${rep}.stream.jsonl`)
     rmSync(routingLog, { force: true })
     const { args, env } = commandFor(arm, req, s, routingLog)
-    const child = spawn('claude', args, { cwd: s.dir, env, stdio: ['ignore', 'pipe', 'pipe'] })
     const r = { arm, id: req.id, rep, kind: req.kind, pack: s.pack, server: s.server, searched: false, searchHits: [], loaded: null, via: null,
       wrongTools: [], usage: { in: 0, out: 0, cw: 0, cr: 0 }, end: null }
-    const state = { seenMsg: new Set(), findIds: new Set() }
+    const state = { seenMsg: new Set(), findIds: new Set(), turn: 1 }
     const ctx = { server: s.server, plugin: !!s.pluginDir, pluginPaths: s.pluginDir ? [s.pluginDir, realpathSync(s.pluginDir)] : [], slugs: SLUGS }
     const outLog = lineWriter(streamLog), errLog = lineWriter(streamLog + '.err')
-    let buf = ''
-    const timer = setTimeout(() => { r.end = 'timeout'; child.kill('SIGTERM') }, 180000)
-    child.stdout.on('data', (d) => {
-      outLog.push(d)
-      buf += d
-      let nl
-      while ((nl = buf.indexOf('\n')) >= 0) {
-        const line = buf.slice(0, nl); buf = buf.slice(nl + 1)
-        let ev; try { ev = JSON.parse(line) } catch { continue }
-        if (readEvent(r, ev, ctx, state) === 'stop') child.kill('SIGTERM')
-      }
+    const turn = (turnArgs, done) => {
+      const child = spawn('claude', turnArgs, { cwd: s.dir, env, stdio: ['ignore', 'pipe', 'pipe'] })
+      let buf = ''
+      const timer = setTimeout(() => { r.end = 'timeout'; child.kill('SIGTERM') }, 180000)
+      child.stdout.on('data', (d) => {
+        outLog.push(d)
+        buf += d
+        let nl
+        while ((nl = buf.indexOf('\n')) >= 0) {
+          const line = buf.slice(0, nl); buf = buf.slice(nl + 1)
+          let ev; try { ev = JSON.parse(line) } catch { continue }
+          if (readEvent(r, ev, ctx, state) === 'stop') child.kill('SIGTERM')
+        }
+      })
+      child.stderr.on('data', (d) => errLog.push(d))
+      child.on('close', () => { clearTimeout(timer); done() })
+    }
+    turn(args, () => {
+      // Second turn: the session ended on a question without loading a skill, so answer it once and watch for a load.
+      if (TWO_TURN && !r.loaded && !r.unscored && r.end === 'success' && r.sessionId && r.asked) {
+        r.turn1 = { named: r.named || [], asked: !!r.asked, words: r.replyWords || 0, cost: r.reportedCost || 0 }
+        state.turn = 2; r.end = null
+        const a2 = [...args]; a2[a2.indexOf('-p') + 1] = FOLLOW_UP
+        turn([...a2, '--resume', r.sessionId], () => { r.turns = 2; if (typeof r.reportedCost === 'number') r.reportedCost += r.turn1.cost; finish() })
+      } else finish()
     })
-    child.stderr.on('data', (d) => errLog.push(d))
-    child.on('close', () => {
-      clearTimeout(timer)
+    function finish() {
       outLog.end(); errLog.end()
       if (existsSync(routingLog)) {
         const calls = readFileSync(routingLog, 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse)
@@ -235,7 +252,7 @@ function runOne(arm, req, rep) {
       spent += r.cost
       appendFileSync(OUT, scrub(JSON.stringify(r)) + '\n')
       res(r)
-    })
+    }
   })
 }
 

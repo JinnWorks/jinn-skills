@@ -1,6 +1,6 @@
 ---
 name: suite-orchestrator
-description: "Turn a broad marketing worry (traffic is flat, the brand feels inconsistent, a launch in six weeks with nothing ready, losing to rivals) into a decided plan a small team can start today: one first move, what the facts already show, three or four steps in order with how to do each, who, how long and what done looks like, the first drafts already written, and what to do when step 1 comes back. Ends with the skills in this catalog that speed each step. Use for broad asks; a specific ask goes straight to the one skill that owns it. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Turn a broad marketing worry (traffic is flat, a number dropped and nobody knows why, such as ad return, sales or conversion, the brand feels inconsistent, a launch in six weeks with nothing ready, losing to rivals) into a decided plan a small team can start today: one first move, what the facts already show, three or four steps in order with how to do each, who, how long and what done looks like, the first drafts already written, and what to do when step 1 comes back. Ends with the skills in this catalog that speed each step. Use for broad asks; a specific ask goes straight to the one skill that owns it. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Suite Orchestrator
@@ -28,7 +28,7 @@ Read everything the user gave before planning: pasted notes, numbers, a file, a 
 
 | The ask | Default |
 |---------|---------|
-| Names one deliverable ("write three Meta ads") | No plan. One line naming the skill that owns it and the ask to give it. Stop. |
+| Names one deliverable ("write three Meta ads") | No plan. Load the skill that owns it and follow it: with the Skill tool when the skills are installed, otherwise with the connector's `find_skill` and `get_skill`. If neither is available, name the skill and the ask to give it in one line. Stop. |
 | Names a problem ("traffic's flat", "losing deals") | Three or four steps, led by the sharpest thing the facts already show. |
 | Names a date ("launching in six weeks") | Steps by week, counted back from the date; the last step lands on the date. |
 | Names people or capacity ("me and a freelancer", "about five hours a week") | An owner on every step; no week over the stated load; work for the second person that does not wait on the first. |

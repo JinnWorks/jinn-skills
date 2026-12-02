@@ -8,6 +8,13 @@ export const skillSlug = (name) => String(name).replace(/^\//, '').replace(/^.*:
 // (a plugin's own server shows as mcp__plugin_<plugin>_<server>__<tool>).
 export const connectorTool = (name) => { const m = /^mcp__(.+)__([^_].*)$/.exec(name || ''); return m ? { server: m[1], tool: m[2] } : null }
 
+// Catalog skills a piece of text names (whole-name matches only).
+export function namedSkills(text, slugs) {
+  const found = []
+  for (const m of String(text).matchAll(/[a-z0-9]+(?:-[a-z0-9]+)+/g)) if (slugs?.has(m[0])) found.push(m[0])
+  return found
+}
+
 const FAILED = new Set(['failed', 'needs-auth', 'disabled'])
 
 const resultText = (c) => (typeof c === 'string' ? c : Array.isArray(c) ? c.filter((x) => x.type === 'text').map((x) => x.text).join('\n') : '')
@@ -27,6 +34,7 @@ export function hitsFrom(text) {
 // Returns 'stop' when the session should be ended (a skill loaded, or the setup is broken).
 export function readEvent(r, ev, ctx, state) {
   if (ev.type === 'system' && ev.subtype === 'init') {
+    if (ev.session_id) r.sessionId = ev.session_id
     // Is the setup what the arm claims? A dead connector or a missing plugin is not a routing miss.
     if (ctx.server) {
       const st = (ev.mcp_servers || []).find((m) => m.name === ctx.server)?.status
@@ -59,6 +67,12 @@ export function readEvent(r, ev, ctx, state) {
       r.usage.cw += m.usage.cache_creation_input_tokens || 0; r.usage.cr += m.usage.cache_read_input_tokens || 0
     }
     for (const c of m.content || []) {
+      if (c.type === 'text' && c.text) {
+        // What the reply said: the catalog skills it named, and whether it ended on a question.
+        r.named = [...new Set([...(r.named || []), ...namedSkills(c.text, ctx.slugs)])]
+        r.asked = /\?\s*$/.test(c.text.trim()) || /\?\s*\n/.test(c.text)
+        r.replyWords = (r.replyWords || 0) + c.text.trim().split(/\s+/).length
+      }
       if (c.type !== 'tool_use') continue
       const ct = connectorTool(c.name)
       if (ct?.tool === 'find_skill') { r.searched = true; state.findIds.add(c.id); if (r.searchQuery === undefined) r.searchQuery = c.input?.request }
@@ -67,7 +81,7 @@ export function readEvent(r, ev, ctx, state) {
         : ct?.tool === 'get_skill' ? c.input?.name
         : c.name === 'Read' && /SKILL\.md$/.test(c.input?.file_path || '') ? c.input.file_path.split('/').slice(-2)[0] : null
       if (name && !r.loaded) {
-        r.loaded = skillSlug(name); r.via = c.name
+        r.loaded = skillSlug(name); r.via = c.name; r.loadTurn = state.turn || 1
         r.end = 'loaded'; return 'stop'
       }
     }
