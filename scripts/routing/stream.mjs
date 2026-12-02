@@ -8,6 +8,8 @@ export const skillSlug = (name) => String(name).replace(/^\//, '').replace(/^.*:
 // (a plugin's own server shows as mcp__plugin_<plugin>_<server>__<tool>).
 export const connectorTool = (name) => { const m = /^mcp__(.+)__([^_].*)$/.exec(name || ''); return m ? { server: m[1], tool: m[2] } : null }
 
+const FAILED = new Set(['failed', 'needs-auth', 'disabled'])
+
 const resultText = (c) => (typeof c === 'string' ? c : Array.isArray(c) ? c.filter((x) => x.type === 'text').map((x) => x.text).join('\n') : '')
 
 // The search's answer: the real connector returns JSON with `matches`; the stand-in a numbered list.
@@ -30,15 +32,22 @@ export function readEvent(r, ev, ctx, state) {
       const st = (ev.mcp_servers || []).find((m) => m.name === ctx.server)?.status
       r.connector = st || 'absent'
       const own = (ev.tools || []).filter((t) => t.startsWith(`mcp__${ctx.server}__`))
-      if (st && st !== 'connected') r.unscored = `connector ${st}`
+      // Unscore only on a definite failure. Other states (such as pending: a server with a cached
+      // tool list connects on first use) are recorded and the session is still scored.
+      if (FAILED.has(st)) r.unscored = `connector ${st}`
       else if (!st && Array.isArray(ev.mcp_servers)) r.unscored = 'connector absent'
-      // Judge the tool list only when the init event lists this server's tools at all (deferred
-      // tools may not be listed); the stand-in's no-tools arms list none by design.
-      else if (own.length && !own.includes(`mcp__${ctx.server}__find_skill`)) r.unscored = 'find_skill not offered'
+      // Judge the tool list only when connected and the init event lists this server's tools at all
+      // (deferred tools may not be listed); the stand-in's no-tools arms list none by design.
+      else if (st === 'connected' && own.length && !own.includes(`mcp__${ctx.server}__find_skill`)) r.unscored = 'find_skill not offered'
     }
-    if (ctx.plugin && Array.isArray(ev.skills)) {
-      r.pluginSkills = ev.skills.filter((n) => String(n).includes(':') && ctx.slugs.has(skillSlug(n))).length
-      if (!r.pluginSkills && !r.unscored) r.unscored = 'plugin skills not loaded'
+    if (ctx.plugin) {
+      // Two signals: namespaced catalog skills in the skills list, or the plugin folder in the
+      // plugins list. Unscore only when the init event carries both lists and neither shows it.
+      const skills = Array.isArray(ev.skills) ? ev.skills : null
+      const plugins = Array.isArray(ev.plugins) ? ev.plugins : null
+      r.pluginSkills = skills ? skills.filter((n) => String(n).includes(':') && ctx.slugs.has(skillSlug(n))).length : null
+      r.pluginListed = plugins ? plugins.some((p) => (ctx.pluginPaths || []).includes(p?.path)) : null
+      if (r.pluginSkills === 0 && r.pluginListed === false && !r.unscored) r.unscored = 'plugin skills not loaded'
     }
     if (r.unscored) { r.end = 'setup'; return 'stop' }
   }

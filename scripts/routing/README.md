@@ -47,19 +47,19 @@ On the real-connector arms, the instructions and the tools come from the connect
 
 - **The folder:** point `--plugin-dir` at the plugin's root, the folder holding `.claude-plugin/plugin.json`. For this repo, once it is a plugin, that is the repo root. Pointed at a marketplace root, Claude Code does not read `marketplace.json`.
 - **The connector:** headless sessions cannot sign in. The CLI reference says `--strict-mcp-config` skips a plugin's own servers, so the plugin's sign-in entry is ignored and the connector is reached with the bearer token: <https://code.claude.com/docs/en/cli-reference>.
-- **Not yet run:** the docs do not say in so many words that `--plugin-dir` works with `-p`. If no `jinn:` skill shows up at session start, the session is left out of the score as "plugin skills not loaded". If the first three sessions all fail this way, the run stops.
+- **Not yet run:** the docs do not say in so many words that `--plugin-dir` works with `-p`. At session start the rig looks for two signs that the plugin loaded: skills named `jinn:<skill>`, and the plugin folder in the session's plugin list. If neither shows, the session is left out of the score as "plugin skills not loaded". If three sessions in a row fail their setup, the run stops.
 - **Agents:** a plugin also loads its `agents/` folder unless its manifest says otherwise, so this arm measures whatever the manifest ships.
 
 ## Running it
 
-Run from the repo root. Always try a dry run first. It builds every arm folder and config and prints each command, but launches nothing and needs no keys:
+Run from the repo root. Always try a dry run first. It builds every arm folder and config and prints each command, but launches nothing and needs no keys. Put your connector's address in place of the example URL. To include the `plugin` arm, add `plugin` to `--arms` and pass `--plugin-dir <plugin root>`. The rig refuses a folder without `.claude-plugin/plugin.json`, and this repo has none until it becomes a plugin.
 
 ```bash
 node scripts/routing/stage2.mjs --work /tmp/routing --dry-run --limit 3 \
   --requests benchmarks/routing-2026-12-01/requests-blind.jsonl \
   --labels benchmarks/routing-2026-12-01/labels.jsonl \
-  --arms all,plus,search,real,real-installed,plugin \
-  --connector-url https://<connector host>/api/mcp --plugin-dir .
+  --arms all,plus,search,real,real-installed \
+  --connector-url "https://connector.example.com/api/mcp"
 ```
 
 **Stage 1** (search alone):
@@ -84,7 +84,7 @@ For the real connector, add `--connector-url <url>` and set `JINN_RIG_TOKEN` in 
 
 **Scoring.** By default `score.mjs` uses the label stored in each row when it ran. Add `--labels <file>` to re-score every row against a newer labels file.
 
-A session whose setup never worked is left out of the table and listed below it. That covers a connector that failed to connect, a connector that does not offer `find_skill`, and plugin skills that did not load. Such a session says nothing about routing.
+A session whose setup never worked is left out of the table and listed below it. That covers a connector that failed to connect or is missing, a connected connector that does not offer `find_skill`, and a plugin that did not load. Such a session says nothing about routing. A re-run tries those sessions again, and the table keeps the newer row.
 
 ## What it costs
 
@@ -110,7 +110,7 @@ The Claude Code docs describe `${VAR}` filling for `.mcp.json` files. That it wo
 - **Before a batch of new skills merges,** run the instruction arm (`plus`, or the real-connector arms once they are live) at the same time as the same arm on main.
 - **Pass:** the new skill is found for its own requests, and the total stays within 3 points of main. 3 points is the swing measured between two same-day runs on 12-01.
 - **Compare same-time runs only, and judge totals, not single requests.** The same setup drifts from day to day, and any one request flips between runs.
-- **New skills add requests to the set.** The requests are written blind, without looking at the skill's description, and labelled separately by two labellers. Where the labellers disagree, a person rules, and the ruling is written in the label's `why` field.
+- **New skills add requests to the set.** The requests are written blind, without looking at the skill's description, and labelled separately by two labellers.
 
 ## Known caveats
 

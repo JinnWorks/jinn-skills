@@ -17,7 +17,7 @@
 // writes is scrubbed of the token's value. --dry-run builds the arm folders and configs and prints
 // the commands without launching anything; it needs neither variable.
 import { spawn } from 'node:child_process'
-import { readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync, cpSync, rmSync, readdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync, cpSync, rmSync, readdirSync, realpathSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { ROOT, loadSkills } from './catalog.mjs'
 import { readEvent } from './stream.mjs'
@@ -25,11 +25,13 @@ import { readEvent } from './stream.mjs'
 // ---- token hygiene: nothing this process prints or writes may carry the token's value ----
 const TOKEN_VAR = 'JINN_RIG_TOKEN'
 const TOKEN = process.env[TOKEN_VAR] || ''
-const scrub = (s) => (TOKEN && TOKEN.length >= 8 ? String(s).split(TOKEN).join(`[${TOKEN_VAR}]`) : String(s))
+const scrub = (s) => (TOKEN ? String(s).split(TOKEN).join(`[${TOKEN_VAR}]`) : String(s))
 const out = (...a) => console.log(scrub(a.join(' ')))
 const die = (msg, code = 2) => { console.error(scrub(msg)); process.exit(code) }
 
 const argv = process.argv.slice(2)
+// A very short value cannot be scrubbed safely (it would match ordinary text), so refuse it.
+if (TOKEN && TOKEN.length < 16) { console.error(`stage2: refusing to run: ${TOKEN_VAR} is under 16 characters, too few to scrub safely`); process.exit(2) }
 if (TOKEN && argv.some((a) => a.includes(TOKEN))) die(`stage2: refusing to run: the token was passed on the command line. Set ${TOKEN_VAR} in the environment instead.`)
 const val = (k, d) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : d }
 const DRY = argv.includes('--dry-run')
@@ -110,7 +112,7 @@ function armDir(name, skills, mcp, { instr = INSTR, noTools = false } = {}) {
   if (mcp === 'real') servers[CONNECTOR_NAME] = { type: 'http', url: CONNECTOR_URL, headers: { Authorization: `Bearer \${${TOKEN_VAR}}` } }
   const file = join(dir, 'mcp.json')
   const text = JSON.stringify({ mcpServers: servers })
-  if (TOKEN && TOKEN.length >= 8 && text.includes(TOKEN)) die('stage2: refusing to write an MCP config that contains the token')
+  if (TOKEN && text.includes(TOKEN)) die('stage2: refusing to write an MCP config that contains the token')
   writeFileSync(file, text)
   return { dir, mcp: file, server: mcp === 'real' ? CONNECTOR_NAME : mcp === 'standin' ? STANDIN : null, real: mcp === 'real' }
 }
@@ -154,7 +156,7 @@ if (DRY) {
     built++
     const cfg = readFileSync(s.mcp, 'utf8')
     if (s.real && !cfg.includes(`\${${TOKEN_VAR}}`)) die(`stage2: dry run: ${arm} config does not hold the \${${TOKEN_VAR}} placeholder`)
-    if (TOKEN && TOKEN.length >= 8 && cfg.includes(TOKEN)) die(`stage2: dry run: ${arm} config holds the token value`)
+    if (TOKEN && cfg.includes(TOKEN)) die(`stage2: dry run: ${arm} config holds the token value`)
     const key = `${arm}|${s.dir}`
     if (shown.has(key)) continue
     shown.add(key)
@@ -169,7 +171,12 @@ if (DRY) {
 }
 
 let spent = 0
-const done = new Set(existsSync(OUT) ? readFileSync(OUT, 'utf8').trim().split('\n').filter(Boolean).map((l) => { const r = JSON.parse(l); spent += r.cost || 0; return `${r.arm}|${r.id}|${r.rep}` }) : [])
+// Every row's cost counts toward the budget; a session left unscored (broken setup) is run again.
+const done = new Set()
+if (existsSync(OUT)) for (const l of readFileSync(OUT, 'utf8').trim().split('\n').filter(Boolean)) {
+  const r = JSON.parse(l); spent += r.cost || 0
+  if (!r.unscored) done.add(`${r.arm}|${r.id}|${r.rep}`)
+}
 
 // Write a stream to disk line by line, scrubbed.
 function lineWriter(file) {
@@ -191,7 +198,7 @@ function runOne(arm, req, rep) {
     const r = { arm, id: req.id, rep, kind: req.kind, pack: s.pack, server: s.server, searched: false, searchHits: [], loaded: null, via: null,
       wrongTools: [], usage: { in: 0, out: 0, cw: 0, cr: 0 }, end: null }
     const state = { seenMsg: new Set(), findIds: new Set() }
-    const ctx = { server: s.server, plugin: !!s.pluginDir, slugs: SLUGS }
+    const ctx = { server: s.server, plugin: !!s.pluginDir, pluginPaths: s.pluginDir ? [s.pluginDir, realpathSync(s.pluginDir)] : [], slugs: SLUGS }
     const outLog = lineWriter(streamLog), errLog = lineWriter(streamLog + '.err')
     let buf = ''
     const timer = setTimeout(() => { r.end = 'timeout'; child.kill('SIGTERM') }, 180000)

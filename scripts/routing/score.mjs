@@ -29,7 +29,10 @@ function rescore(r) {
 }
 
 const all = readFileSync(file, 'utf8').trim().split('\n').filter(Boolean).map(JSON.parse).map((r) => (LABELS ? rescore(r) : r))
-const unscored = all.filter((r) => r.scored === false && r.unscored)
+// A session left unscored for a broken setup and later run again keeps only the later row.
+const key = (r) => `${r.arm}|${r.id}|${r.rep}`
+const retried = new Set(all.filter((r) => !r.unscored).map(key))
+const unscored = all.filter((r) => r.scored === false && r.unscored && !retried.has(key(r)))
 const rows = all.filter((r) => r.scored !== false)
 const arms = [...new Set(rows.map((r) => r.arm))]
 const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1)}%` : '-')
