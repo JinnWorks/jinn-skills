@@ -63,9 +63,15 @@ for (const slug of folders) {
   if (!categoryBySkill.has(slug)) errors.push(`${slug} is in no category`)
   try {
     const { name, description } = frontmatter(file)
+    const category = categoryBySkill.get(slug)
     if (name !== slug) errors.push(`skills/${slug}/SKILL.md: name '${name}' does not match folder '${slug}'`)
-    if (!description) errors.push(`skills/${slug}/SKILL.md: missing description`)
-    skills.push({ name, description, category: categoryBySkill.get(slug) })
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name)) errors.push(`skills/${slug}/SKILL.md: name '${name}' must match ^[a-z0-9]+(?:-[a-z0-9]+)*$`)
+    if (name.length > 64) errors.push(`skills/${slug}/SKILL.md: name '${name}' exceeds 64 characters`)
+    if (typeof description !== 'string' || !description) errors.push(`skills/${slug}/SKILL.md: description must be a non-empty string`)
+    if (description.length > 4_000) errors.push(`skills/${slug}/SKILL.md: description exceeds 4,000 characters`)
+    if (typeof category !== 'string' || !category) errors.push(`skills/${slug}/SKILL.md: category must be a non-empty string`)
+    if (category?.length > 200) errors.push(`skills/${slug}/SKILL.md: category exceeds 200 characters`)
+    skills.push({ name, description, category })
   } catch (error) {
     errors.push(error.message)
   }
@@ -78,6 +84,10 @@ if (errors.length) {
 
 skills.sort((a, b) => a.name.localeCompare(b.name))
 const output = JSON.stringify({ version: 1, count: skills.length, skills }, null, 2) + '\n'
+if (Buffer.byteLength(output, 'utf8') >= 400_000) {
+  console.error(`catalog.json (all ${skills.length} skills): total file must be under 400,000 bytes`)
+  process.exit(1)
+}
 if (process.argv.includes('--check')) {
   if (!existsSync(catalogPath) || readFileSync(catalogPath, 'utf8') !== output) {
     console.error('catalog.json is stale, run: node scripts/catalog.mjs')
