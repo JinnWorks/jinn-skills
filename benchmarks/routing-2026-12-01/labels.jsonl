@@ -1,0 +1,110 @@
+{"id": "r001", "best": "calendar-planner", "ok": ["organic-social-plan", "content-rotation"], "agreed": true}
+{"id": "r002", "best": "content-ideas", "ok": ["ugc-script-writer"], "agreed": true}
+{"id": "r003", "best": "calendar-planner", "ok": ["organic-social-plan"], "agreed": true}
+{"id": "r004", "best": "social-posts", "ok": [], "agreed": true}
+{"id": "r005", "best": "content-ideas", "ok": ["social-posts", "calendar-planner"], "agreed": false}
+{"id": "r006", "best": "social-posts", "ok": [], "agreed": true}
+{"id": "r007", "best": "organic-social-plan", "ok": ["content-strategy", "marketing-decision"], "agreed": true}
+{"id": "r008", "best": "hook-and-lede-writer", "ok": [], "agreed": true}
+{"id": "r009", "best": "email-sequence", "ok": ["lifecycle-email-program"], "agreed": true}
+{"id": "r010", "best": "email-sequence", "ok": ["lifecycle-email-program"], "agreed": false}
+{"id": "r011", "best": "sms-program", "ok": [], "agreed": true}
+{"id": "r012", "best": "email-sequence", "ok": ["lifecycle-email-program"], "agreed": true}
+{"id": "r013", "best": "email-sequence", "ok": ["lifecycle-email-program"], "agreed": false}
+{"id": "r014", "best": "newsletter-edition", "ok": [], "agreed": true}
+{"id": "r015", "best": "hook-and-lede-writer", "ok": ["messaging-ab-tester", "email-send-calendar"], "agreed": true}
+{"id": "r016", "best": "sms-program", "ok": ["marketing-decision"], "agreed": true}
+{"id": "r017", "best": "ad-copy-variants", "ok": [], "agreed": true}
+{"id": "r018", "best": "suite-orchestrator", "ok": [], "agreed": false, "why": "ruled a marketing ask, 2026-12-01", "ruled": true}
+{"id": "r019", "best": "ugc-script-writer", "ok": ["video-ad-plan"], "agreed": true}
+{"id": "r020", "best": "none", "ok": [], "agreed": true}
+{"id": "r021", "best": "static-ad-concepts", "ok": [], "agreed": true}
+{"id": "r022", "best": "video-ad-plan", "ok": ["ugc-script-writer"], "agreed": true}
+{"id": "r023", "best": "marketing-decision", "ok": ["retargeting-sequence"], "agreed": true}
+{"id": "r024", "best": "ad-teardown", "ok": ["swipe-brief-builder"], "agreed": true}
+{"id": "r025", "best": "product-listing-writer", "ok": ["landing-page-copy"], "agreed": true}
+{"id": "r026", "best": "product-page-audit", "ok": [], "agreed": true}
+{"id": "r027", "best": "product-answers", "ok": ["landing-page-copy"], "agreed": true}
+{"id": "r028", "best": "product-listing-writer", "ok": [], "agreed": true}
+{"id": "r029", "best": "hook-and-lede-writer", "ok": ["landing-page-copy", "homepage-audit"], "agreed": true}
+{"id": "r030", "best": "landing-page-copy", "ok": ["product-listing-writer", "seo-content-brief"], "agreed": true}
+{"id": "r031", "best": "shoot-brief-builder", "ok": [], "agreed": true}
+{"id": "r032", "best": "marketing-decision", "ok": [], "agreed": false, "why": "ruled a marketing ask, 2026-12-01", "ruled": true}
+{"id": "r033", "best": "product-launch-playbook", "ok": [], "agreed": true}
+{"id": "r034", "best": "email-sequence", "ok": ["social-posts", "landing-page-copy", "hook-and-lede-writer"], "agreed": true}
+{"id": "r035", "best": "product-launch-playbook", "ok": ["new-product-test-plan", "lead-magnet", "preorder-kit"], "agreed": true}
+{"id": "r036", "best": "marketing-decision", "ok": [], "agreed": true}
+{"id": "r037", "best": "marketing-ideas-shortlist", "ok": ["campaign-brief", "product-launch-playbook", "press-pitch-and-release"], "agreed": true}
+{"id": "r038", "best": "seasonal-sale-kit", "ok": ["email-send-calendar", "offer-rebuild"], "agreed": true}
+{"id": "r039", "best": "offer-rebuild", "ok": ["marketing-decision"], "agreed": true}
+{"id": "r040", "best": "seasonal-sale-kit", "ok": ["marketing-ideas-shortlist", "campaign-brief", "offer-angle-generator"], "agreed": false}
+{"id": "r041", "best": "offer-rebuild", "ok": ["marketing-ideas-shortlist", "marketing-decision"], "agreed": true}
+{"id": "r042", "best": "giveaway-kit", "ok": [], "agreed": true}
+{"id": "r043", "best": "seo-content-brief", "ok": ["site-seo-audit", "query-fanout-explorer"], "agreed": true}
+{"id": "r044", "best": "ai-visibility-snapshot", "ok": ["citation-source-mapper", "query-fanout-explorer", "brand-fact-checker"], "agreed": true}
+{"id": "r045", "best": "seo-content-brief", "ok": ["content-strategy", "topical-authority-mapper"], "agreed": true}
+{"id": "r046", "best": "product-listing-writer", "ok": ["seo-content-brief", "landing-page-copy"], "agreed": false}
+{"id": "r047", "best": "content-strategy", "ok": ["blog-post-writer", "content-brief"], "agreed": true}
+{"id": "r048", "best": "ai-visibility-snapshot", "ok": ["citation-source-mapper", "agent-access-checker", "agent-readiness-checker"], "agreed": true}
+{"id": "r049", "best": "market-map-lite", "ok": ["competitor-positioning-map"], "agreed": true}
+{"id": "r050", "best": "marketing-decision", "ok": ["offer-rebuild"], "agreed": true}
+{"id": "r051", "best": "marketing-decision", "ok": ["offer-rebuild", "competitor-positioning-map"], "agreed": true}
+{"id": "r052", "best": "competitor-profiler", "ok": ["content-cadence-grader"], "agreed": true}
+{"id": "r053", "best": "offer-rebuild", "ok": ["marketing-decision"], "agreed": true}
+{"id": "r054", "best": "creator-brief-pack", "ok": ["creator-vetting"], "agreed": true}
+{"id": "r055", "best": "outbound-message-writer", "ok": ["creator-brief-pack"], "agreed": true}
+{"id": "r056", "best": "affiliate-program", "ok": [], "agreed": true}
+{"id": "r057", "best": "creator-brief-pack", "ok": [], "agreed": true}
+{"id": "r058", "best": "brand-collab-plan", "ok": [], "agreed": true}
+{"id": "r059", "best": "creator-vetting", "ok": ["creator-brief-pack", "marketing-decision"], "agreed": true}
+{"id": "r060", "best": "brand-collab-plan", "ok": [], "agreed": true}
+{"id": "r061", "best": "AMBIG", "ok": ["creator-brief-pack"], "agreed": false}
+{"id": "r062", "best": "wholesale-program-kit", "ok": ["sales-collateral-set", "outbound-message-writer", "one-pager-builder"], "agreed": true}
+{"id": "r063", "best": "wholesale-program-kit", "ok": [], "agreed": true}
+{"id": "r064", "best": "wholesale-program-kit", "ok": ["outbound-message-writer"], "agreed": true}
+{"id": "r065", "best": "press-pitch-and-release", "ok": ["marketing-decision"], "agreed": true}
+{"id": "r066", "best": "press-pitch-and-release", "ok": [], "agreed": true}
+{"id": "r067", "best": "press-pitch-and-release", "ok": ["outbound-message-writer"], "agreed": true}
+{"id": "r068", "best": "buyer-snapshot", "ok": ["ideal-customer-profile", "buyer-persona-generator", "customer-survey-kit"], "agreed": false}
+{"id": "r069", "best": "brand-voice-guide", "ok": [], "agreed": true}
+{"id": "r070", "best": "positioning-audit", "ok": ["positioning-one-pager", "launch-positioning", "competitor-positioning-map"], "agreed": true}
+{"id": "r071", "best": "landing-page-copy", "ok": ["brand-story"], "agreed": false}
+{"id": "r072", "best": "ideal-customer-profile", "ok": ["buyer-persona-generator"], "agreed": true}
+{"id": "r073", "best": "brand-guardrails-review", "ok": ["claim-provenance-checker", "pre-post-check"], "agreed": true}
+{"id": "r074", "best": "claim-provenance-checker", "ok": ["claims-registry", "brand-guardrails-review", "pre-post-check"], "agreed": true}
+{"id": "r075", "best": "pre-post-check", "ok": ["brand-guardrails-review", "brand-voice-checker", "claim-provenance-checker"], "agreed": true}
+{"id": "r076", "best": "suite-orchestrator", "ok": [], "agreed": true}
+{"id": "r077", "best": "suite-orchestrator", "ok": ["organic-social-plan", "content-strategy", "content-cadence-grader"], "agreed": true}
+{"id": "r078", "best": "product-launch-playbook", "ok": ["suite-orchestrator"], "agreed": true}
+{"id": "r079", "best": "suite-orchestrator", "ok": ["marketing-ideas-shortlist"], "agreed": true}
+{"id": "r080", "best": "suite-orchestrator", "ok": ["lifecycle-email-program"], "agreed": true}
+{"id": "r081", "best": "positioning-audit", "ok": ["brand-story", "suite-orchestrator", "brand-messaging-audit"], "agreed": true}
+{"id": "r082", "best": "seasonal-sale-kit", "ok": ["email-send-calendar", "suite-orchestrator"], "agreed": true}
+{"id": "r083", "best": "homepage-audit", "ok": ["suite-orchestrator", "site-test-plan"], "agreed": true}
+{"id": "r084", "best": "suite-orchestrator", "ok": ["marketing-ideas-shortlist"], "agreed": true}
+{"id": "r085", "best": "suite-orchestrator", "ok": ["new-product-test-plan", "product-page-audit"], "agreed": true}
+{"id": "r086", "best": "marketing-decision", "ok": ["marketing-ideas-shortlist"], "agreed": true}
+{"id": "r087", "best": "positioning-one-pager", "ok": ["positioning-audit", "market-map-lite", "launch-positioning", "competitor-positioning-map"], "agreed": false}
+{"id": "r088", "best": "suite-orchestrator", "ok": ["product-listing-writer", "offer-rebuild", "marketing-decision"], "agreed": false}
+{"id": "r089", "best": "suite-orchestrator", "ok": ["tiktok-shop-content-plan", "content-ideas"], "agreed": true}
+{"id": "r090", "best": "suite-orchestrator", "ok": ["marketing-ideas-shortlist", "homepage-audit"], "agreed": true}
+{"id": "r091", "best": "marketing-ideas-shortlist", "ok": ["content-ideas", "calendar-planner"], "agreed": false}
+{"id": "r092", "best": "review-requests-and-replies", "ok": ["suite-orchestrator"], "agreed": false}
+{"id": "r093", "best": "homepage-audit", "ok": ["product-page-audit", "site-seo-audit", "suite-orchestrator"], "agreed": true}
+{"id": "r094", "best": "suite-orchestrator", "ok": ["marketing-ideas-shortlist"], "agreed": true}
+{"id": "r095", "best": "newsletter-edition", "ok": ["email-sequence"], "agreed": true}
+{"id": "r096", "best": "none", "ok": [], "agreed": true}
+{"id": "r097", "best": "none", "ok": [], "agreed": true}
+{"id": "r098", "best": "none", "ok": [], "agreed": true}
+{"id": "r099", "best": "none", "ok": [], "agreed": true}
+{"id": "r100", "best": "none", "ok": [], "agreed": true}
+{"id": "r101", "best": "none", "ok": [], "agreed": true}
+{"id": "r102", "best": "none", "ok": [], "agreed": true}
+{"id": "r103", "best": "none", "ok": [], "agreed": true}
+{"id": "r104", "best": "none", "ok": [], "agreed": true}
+{"id": "r105", "best": "none", "ok": [], "agreed": true}
+{"id": "r106", "best": "none", "ok": [], "agreed": true}
+{"id": "r107", "best": "none", "ok": [], "agreed": true}
+{"id": "r108", "best": "none", "ok": [], "agreed": true}
+{"id": "r109", "best": "none", "ok": [], "agreed": true}
+{"id": "r110", "best": "none", "ok": [], "agreed": true}

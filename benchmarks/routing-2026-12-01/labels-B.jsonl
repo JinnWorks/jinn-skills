@@ -1,0 +1,110 @@
+{"id": "r001", "best": "calendar-planner", "ok": ["organic-social-plan", "content-rotation"], "why": "Dated month plan for one platform"}
+{"id": "r002", "best": "content-ideas", "ok": ["ugc-script-writer"], "why": "Asks for video ideas"}
+{"id": "r003", "best": "calendar-planner", "ok": ["organic-social-plan"], "why": "Simple content calendar, two-person team"}
+{"id": "r004", "best": "social-posts", "ok": [], "why": "LinkedIn founder story post"}
+{"id": "r005", "best": "social-posts", "ok": ["content-ideas"], "why": "What to post on stories, with new product"}
+{"id": "r006", "best": "social-posts", "ok": [], "why": "Captions for photos"}
+{"id": "r007", "best": "organic-social-plan", "ok": ["content-strategy"], "why": "Pinterest cadence and worth"}
+{"id": "r008", "best": "hook-and-lede-writer", "ok": [], "why": "Ten hooks for videos"}
+{"id": "r009", "best": "email-sequence", "ok": ["lifecycle-email-program"], "why": "Welcome series of 4 emails"}
+{"id": "r010", "best": "lifecycle-email-program", "ok": ["email-sequence"], "why": "Abandoned cart emails rewrite"}
+{"id": "r011", "best": "sms-program", "ok": [], "why": "One promo text"}
+{"id": "r012", "best": "email-sequence", "ok": ["lifecycle-email-program"], "why": "Win-back email"}
+{"id": "r013", "best": "lifecycle-email-program", "ok": ["email-sequence"], "why": "Post-purchase flow for first-time buyers"}
+{"id": "r014", "best": "newsletter-edition", "ok": [], "why": "Weekly newsletter write-up"}
+{"id": "r015", "best": "hook-and-lede-writer", "ok": ["email-send-calendar", "messaging-ab-tester"], "why": "Subject line options for BFCM email"}
+{"id": "r016", "best": "sms-program", "ok": ["marketing-decision"], "why": "Whether to add texting"}
+{"id": "r017", "best": "ad-copy-variants", "ok": [], "why": "Facebook ad variations"}
+{"id": "r018", "best": "none", "ok": ["suite-orchestrator"], "why": "Ad performance diagnosis; no skill covers it"}
+{"id": "r019", "best": "ugc-script-writer", "ok": ["video-ad-plan"], "why": "UGC-style video ad concepts"}
+{"id": "r020", "best": "none", "ok": [], "why": "Google Shopping setup not covered"}
+{"id": "r021", "best": "static-ad-concepts", "ok": [], "why": "Banner brief for designer"}
+{"id": "r022", "best": "video-ad-plan", "ok": ["ugc-script-writer"], "why": "Short video ad scripts with claim care"}
+{"id": "r023", "best": "marketing-decision", "ok": ["retargeting-sequence"], "why": "Is retargeting worth it call"}
+{"id": "r024", "best": "ad-teardown", "ok": ["swipe-brief-builder"], "why": "Compare own ads, what to test"}
+{"id": "r025", "best": "product-listing-writer", "ok": ["landing-page-copy"], "why": "Rewrite product description"}
+{"id": "r026", "best": "product-page-audit", "ok": [], "why": "Audit a live product page"}
+{"id": "r027", "best": "product-answers", "ok": ["landing-page-copy"], "why": "FAQ section answering product questions"}
+{"id": "r028", "best": "product-listing-writer", "ok": [], "why": "Amazon title and bullets"}
+{"id": "r029", "best": "hook-and-lede-writer", "ok": ["landing-page-copy", "homepage-audit"], "why": "Better homepage headlines"}
+{"id": "r030", "best": "landing-page-copy", "ok": ["seo-content-brief", "product-listing-writer"], "why": "Collection page copy that ranks"}
+{"id": "r031", "best": "shoot-brief-builder", "ok": [], "why": "Shot list for product photos"}
+{"id": "r032", "best": "none", "ok": [], "why": "Size guide page question not covered"}
+{"id": "r033", "best": "product-launch-playbook", "ok": [], "why": "Four-week launch plan"}
+{"id": "r034", "best": "email-sequence", "ok": ["social-posts", "landing-page-copy", "hook-and-lede-writer"], "why": "Multi-format launch announcement copy"}
+{"id": "r035", "best": "product-launch-playbook", "ok": ["new-product-test-plan", "preorder-kit"], "why": "Waitlist launch"}
+{"id": "r036", "best": "marketing-decision", "ok": [], "why": "Which channel first"}
+{"id": "r037", "best": "marketing-ideas-shortlist", "ok": ["product-launch-playbook", "press-pitch-and-release"], "why": "Local promotion ideas"}
+{"id": "r038", "best": "seasonal-sale-kit", "ok": ["offer-rebuild"], "why": "BFCM plan with discount floor"}
+{"id": "r039", "best": "offer-rebuild", "ok": ["marketing-decision"], "why": "Bundle vs percent off"}
+{"id": "r040", "best": "marketing-ideas-shortlist", "ok": ["seasonal-sale-kit", "offer-angle-generator", "campaign-brief"], "why": "Mother's Day promo ideas"}
+{"id": "r041", "best": "offer-rebuild", "ok": ["marketing-ideas-shortlist", "marketing-decision"], "why": "Clearing inventory without discount damage"}
+{"id": "r042", "best": "giveaway-kit", "ok": [], "why": "Giveaway rules"}
+{"id": "r043", "best": "seo-content-brief", "ok": ["site-seo-audit", "query-fanout-explorer"], "why": "Rank for a search term"}
+{"id": "r044", "best": "ai-visibility-snapshot", "ok": ["citation-source-mapper", "brand-fact-checker"], "why": "Get mentioned in ChatGPT answers"}
+{"id": "r045", "best": "seo-content-brief", "ok": ["content-strategy", "topical-authority-mapper"], "why": "Keyword plan for blog"}
+{"id": "r046", "best": "seo-content-brief", "ok": ["landing-page-copy", "product-listing-writer"], "why": "Title and meta for category page"}
+{"id": "r047", "best": "content-strategy", "ok": ["blog-post-writer"], "why": "Blog traffic not converting"}
+{"id": "r048", "best": "ai-visibility-snapshot", "ok": ["agent-readiness-checker", "agent-access-checker"], "why": "AI search presence check"}
+{"id": "r049", "best": "market-map-lite", "ok": ["competitor-positioning-map"], "why": "Identify main competitors"}
+{"id": "r050", "best": "marketing-decision", "ok": ["offer-rebuild"], "why": "Respond to rival price cut"}
+{"id": "r051", "best": "marketing-decision", "ok": ["offer-rebuild"], "why": "Pricing vs niche call"}
+{"id": "r052", "best": "competitor-profiler", "ok": ["content-cadence-grader"], "why": "What rival does on Instagram"}
+{"id": "r053", "best": "offer-rebuild", "ok": ["marketing-decision"], "why": "Price pack vs single"}
+{"id": "r054", "best": "creator-brief-pack", "ok": ["creator-vetting"], "why": "Find micro influencers"}
+{"id": "r055", "best": "outbound-message-writer", "ok": ["creator-brief-pack"], "why": "Outreach DM to creator"}
+{"id": "r056", "best": "affiliate-program", "ok": [], "why": "Set up affiliate program"}
+{"id": "r057", "best": "creator-brief-pack", "ok": [], "why": "Brief creators"}
+{"id": "r058", "best": "brand-collab-plan", "ok": [], "why": "Partner with local studio"}
+{"id": "r059", "best": "creator-vetting", "ok": ["marketing-decision", "creator-brief-pack"], "why": "Judge creator price"}
+{"id": "r060", "best": "brand-collab-plan", "ok": [], "why": "Co-branded drop"}
+{"id": "r061", "best": "none", "ok": ["creator-brief-pack"], "why": "Ambassador engagement not covered"}
+{"id": "r062", "best": "wholesale-program-kit", "ok": ["sales-collateral-set", "one-pager-builder"], "why": "Getting into grocery retail"}
+{"id": "r063", "best": "wholesale-program-kit", "ok": [], "why": "Line sheet and terms"}
+{"id": "r064", "best": "wholesale-program-kit", "ok": ["outbound-message-writer"], "why": "Reply to wholesale inquiry"}
+{"id": "r065", "best": "press-pitch-and-release", "ok": ["marketing-decision"], "why": "PR pitching question"}
+{"id": "r066", "best": "press-pitch-and-release", "ok": [], "why": "Press release"}
+{"id": "r067", "best": "press-pitch-and-release", "ok": [], "why": "Gift guide pitching"}
+{"id": "r068", "best": "ideal-customer-profile", "ok": ["buyer-persona-generator", "buyer-snapshot", "customer-survey-kit"], "why": "Who the customer is"}
+{"id": "r069", "best": "brand-voice-guide", "ok": [], "why": "Voice guide"}
+{"id": "r070", "best": "positioning-audit", "ok": ["positioning-one-pager", "launch-positioning"], "why": "Nail positioning"}
+{"id": "r071", "best": "brand-story", "ok": ["landing-page-copy"], "why": "About page"}
+{"id": "r072", "best": "ideal-customer-profile", "ok": ["buyer-persona-generator"], "why": "Describe ideal customer"}
+{"id": "r073", "best": "brand-guardrails-review", "ok": ["pre-post-check", "claim-provenance-checker"], "why": "Check email for risky claims"}
+{"id": "r074", "best": "claim-provenance-checker", "ok": ["brand-guardrails-review", "pre-post-check", "claims-registry"], "why": "Check unbackable claims"}
+{"id": "r075", "best": "pre-post-check", "ok": ["brand-guardrails-review", "brand-voice-checker", "claim-provenance-checker"], "why": "Last-minute caption check"}
+{"id": "r076", "best": "suite-orchestrator", "ok": [], "why": "Broad worry"}
+{"id": "r077", "best": "suite-orchestrator", "ok": ["organic-social-plan", "content-cadence-grader"], "why": "Vague Instagram ask"}
+{"id": "r078", "best": "product-launch-playbook", "ok": ["suite-orchestrator"], "why": "Launch what first"}
+{"id": "r079", "best": "suite-orchestrator", "ok": ["marketing-ideas-shortlist"], "why": "Vague customer growth"}
+{"id": "r080", "best": "suite-orchestrator", "ok": ["lifecycle-email-program"], "why": "Vague email trouble"}
+{"id": "r081", "best": "positioning-audit", "ok": ["brand-messaging-audit", "suite-orchestrator"], "why": "Thoughts on brand"}
+{"id": "r082", "best": "seasonal-sale-kit", "ok": ["email-send-calendar", "suite-orchestrator"], "why": "Black Friday help"}
+{"id": "r083", "best": "homepage-audit", "ok": ["site-test-plan"], "why": "Site not converting"}
+{"id": "r084", "best": "suite-orchestrator", "ok": ["marketing-ideas-shortlist"], "why": "Broad plan ask"}
+{"id": "r085", "best": "suite-orchestrator", "ok": ["product-page-audit", "new-product-test-plan"], "why": "Why new flavor not selling"}
+{"id": "r086", "best": "marketing-decision", "ok": ["marketing-ideas-shortlist"], "why": "Ads vs influencers choice"}
+{"id": "r087", "best": "positioning-audit", "ok": ["market-map-lite", "competitor-positioning-map"], "why": "Stand out from rivals"}
+{"id": "r088", "best": "product-listing-writer", "ok": ["offer-rebuild", "marketing-decision"], "why": "Packaging copy and price check"}
+{"id": "r089", "best": "suite-orchestrator", "ok": ["tiktok-shop-content-plan", "content-ideas"], "why": "Single word ask"}
+{"id": "r090", "best": "suite-orchestrator", "ok": ["marketing-ideas-shortlist", "homepage-audit"], "why": "Followers without sales"}
+{"id": "r091", "best": "content-ideas", "ok": ["marketing-ideas-shortlist", "calendar-planner"], "why": "Ideas for next month"}
+{"id": "r092", "best": "suite-orchestrator", "ok": ["review-requests-and-replies"], "why": "Reviews bad plus messaging"}
+{"id": "r093", "best": "homepage-audit", "ok": ["site-seo-audit", "suite-orchestrator"], "why": "Opinion on store site"}
+{"id": "r094", "best": "suite-orchestrator", "ok": ["marketing-ideas-shortlist"], "why": "One word growth"}
+{"id": "r095", "best": "newsletter-edition", "ok": ["email-sequence"], "why": "Customer announcement email"}
+{"id": "r096", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r097", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r098", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r099", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r100", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r101", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r102", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r103", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r104", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r105", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r106", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r107", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r108", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r109", "best": "none", "ok": [], "why": "Non-marketing task"}
+{"id": "r110", "best": "none", "ok": [], "why": "Non-marketing task"}
