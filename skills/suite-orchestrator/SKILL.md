@@ -1,6 +1,6 @@
 ---
 name: suite-orchestrator
-description: "Turn a broad marketing worry (traffic is flat, the brand feels inconsistent, a launch in six weeks with nothing ready, losing to rivals) into a decided plan a small team can start today: one first move, what the facts already show, three or four steps in order with how to do each, who, how long and what done looks like, the first drafts already written, and what to do when step 1 comes back. Ends with the skills in this catalog that speed each step. Use for broad asks; a specific ask goes straight to the one skill that owns it. Sharpest when connected to Jinn's Brand DNA over MCP."
+description: "Turn a broad marketing worry (traffic is flat, a number dropped and nobody knows why, such as ad return, sales or conversion, the brand feels inconsistent, a launch in six weeks with nothing ready, losing to rivals) into a decided plan a small team can start today: one first move, what the facts already show, three or four steps in order with how to do each, who, how long and what done looks like, the first drafts already written, and what to do when step 1 comes back. Ends with the skills in this catalog that speed each step. Use for broad asks; a specific ask goes straight to the one skill that owns it. Sharpest when connected to Jinn's Brand DNA over MCP."
 ---
 
 # Suite Orchestrator
