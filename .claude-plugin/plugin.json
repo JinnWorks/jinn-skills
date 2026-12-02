@@ -17,7 +17,7 @@
     "mcp",
     "brand-dna"
   ],
-  "icon": "https://jinn.works/jinn-logo-300x300.png",
+  "icon": "./assets/icon.png",
   "documentationUrl": "https://jinn.works/docs/mcp",
   "supportUrl": "https://jinn.works/contact",
   "privacyPolicyUrl": "https://jinn.works/privacy",
