@@ -159,6 +159,56 @@ if (existsSync(agentsDir)) {
   }
 }
 
+// Claude Code plugin manifests (.claude-plugin/): the repo is one plugin, `jinn`, that
+// ships every skill plus the Jinn connector. The connector must reach the host with NO
+// Authorization header, so the host runs "Sign in with Jinn" (OAuth) instead of carrying
+// a pasted token. A token in a public manifest would be a leaked credential, so any
+// `jmcp_` string in either file fails. `agents: []` keeps the 29 persona files in
+// agents/ from installing on every customer (the key replaces the default agents/ scan).
+const JINN_MCP_URL = 'https://app.jinn.works/api/mcp'
+const pluginDir = join(ROOT, '.claude-plugin')
+function readManifest(name) {
+  const file = join(pluginDir, name)
+  const rel = `.claude-plugin/${name}`
+  if (!existsSync(file)) {
+    errors.push(`${rel}: missing`)
+    return null
+  }
+  const raw = readFileSync(file, 'utf8')
+  if (/jmcp_/i.test(raw)) errors.push(`${rel}: contains a token-shaped string (jmcp_) — never ship a credential in a public manifest`)
+  try {
+    return JSON.parse(raw)
+  } catch (e) {
+    errors.push(`${rel}: not valid JSON (${e.message})`)
+    return null
+  }
+}
+const plugin = readManifest('plugin.json')
+const marketplace = readManifest('marketplace.json')
+if (plugin) {
+  if (plugin.name !== 'jinn') errors.push(`.claude-plugin/plugin.json: name '${plugin.name}' != 'jinn'`)
+  if (!Array.isArray(plugin.agents) || plugin.agents.length !== 0)
+    errors.push(`.claude-plugin/plugin.json: 'agents' must be [] so the persona files in agents/ are not installed on every customer`)
+  const servers = plugin.mcpServers && typeof plugin.mcpServers === 'object' ? Object.entries(plugin.mcpServers) : []
+  if (!servers.some(([key]) => key === 'jinn')) errors.push(`.claude-plugin/plugin.json: mcpServers has no 'jinn' server`)
+  for (const [key, server] of servers) {
+    if (server.url !== JINN_MCP_URL)
+      errors.push(`.claude-plugin/plugin.json: mcpServers.${key}.url '${server.url}' != '${JINN_MCP_URL}'`)
+    const headers = server.headers && typeof server.headers === 'object' ? Object.keys(server.headers) : []
+    if (headers.some((h) => h.toLowerCase() === 'authorization'))
+      errors.push(`.claude-plugin/plugin.json: mcpServers.${key} sets an Authorization header — the plugin uses Sign in with Jinn, never a token`)
+    if (server.headersHelper) errors.push(`.claude-plugin/plugin.json: mcpServers.${key} sets a headersHelper — the plugin uses Sign in with Jinn`)
+  }
+}
+if (marketplace) {
+  const entries = Array.isArray(marketplace.plugins) ? marketplace.plugins : []
+  const entry = entries.find((p) => p && p.name === 'jinn')
+  if (entries.length !== 1 || !entry)
+    errors.push(`.claude-plugin/marketplace.json: must list exactly one plugin, 'jinn'`)
+  else if (entry.source !== './' && entry.source !== '.')
+    errors.push(`.claude-plugin/marketplace.json: plugin 'jinn' source '${JSON.stringify(entry.source)}' must be the repo root ("./")`)
+}
+
 if (warnings.length) {
   console.warn(`⚠ ${warnings.length} warning(s) (non-blocking):`)
   for (const w of warnings) console.warn(`  - ${w}`)
@@ -168,4 +218,4 @@ if (errors.length) {
   for (const e of errors) console.error(`  - ${e}`)
   process.exit(1)
 }
-console.log('✓ all skills + agents valid (frontmatter, slug match, §1.10 intro on post-legacy skills)')
+console.log('✓ all skills + agents valid (frontmatter, slug match, §1.10 intro on post-legacy skills); plugin manifests valid (jinn, sign-in connector, no token)')
