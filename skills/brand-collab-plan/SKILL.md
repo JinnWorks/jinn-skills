@@ -97,14 +97,16 @@ Each call adds to the procedure above; none replaces a step, and the plan still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tribes[]` / `demographicSpectrum` | The buyer that overlap is ranked against, and the parts of their life the rows come from. No group name appears in the pitch. |
-| `painPoints` | What the buyer is trying to do, which shapes what the joint idea gives them. |
-| `industryCategory` / `positioningWedge` | What counts as a rival (same purchase) and what makes this brand worth teaming with. |
-| `coreValues` / `brandEnemy` / `bannedWords[]` | The fit tie-break, the never-stand-next-to check, and the banned-words check (hard filter). |
-| `foundingStory` / `mission` | The "why us together" line, only from what is there. Never the pitch's first line. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` / `safeWords[]` | The pitch's voice, kept plain for a peer email; casing and sign-off. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | The buyer that overlap is ranked against, and the parts of their life the rows come from. No group name appears in the pitch. |
+| `painPoints` · record `pain_points` | What the buyer is trying to do, which shapes what the joint idea gives them. |
+| `industryCategory` · record `category` / `positioningWedge` · record `positioning` | What counts as a rival (same purchase) and what makes this brand worth teaming with. |
+| `coreValues` · record `core_values` / `brandEnemy` · record `stands_against` / `bannedWords[]` · record `words_to_avoid` | The fit tie-break, the never-stand-next-to check, and the banned-words check (hard filter). |
+| `foundingStory` · record `founding_story` / `mission` · record `mission` | The "why us together" line, only from what is there. Never the pitch's first line. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` / `safeWords[]` · record `words_to_use` | The pitch's voice, kept plain for a peer email; casing and sign-off. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "brand collab plan", "audience": "<the brand's buyers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win.
 4. **Before any product claim, and for every bundle, box, sample or co-made idea** — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name. `heroIngredients` and `ingredientsContents` say what could go in a box or a co-made product; the notes' `price_single_unit` and `bundle_opportunities` back a price or bundle line, worded as given; `certificationsClaims` is the only record source for a certification or result claim. A null field means no claim of that kind.

@@ -101,17 +101,19 @@ Each call adds to the procedure above; none replaces a step, and the set still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The name as written in every piece; the official name where a formal one is needed, such as the leave-behind's footer. |
-| `industryCategory` / `demographicSpectrum` | Who the buyer is: a business buyer, or a shop or stockist for a consumer brand. Sets the row in step 2. |
-| `tribes[]` | Which buyer the set is written to. Several: pick one, say which, and say where a second set would differ. A tribe's name never appears in the copy. |
-| `painPoints` | The problem line, the cost-of-leaving-it slide and the leave-behind's opening, in the buyer's words. |
-| `positioningWedge` | The one claim the spine proves. A fact to stand behind, never pasted in as a headline. |
-| `brandEnemy` | The old way the buyer lives with now: the alternative the differences are measured against. Never a named rival. |
-| `messagingPillars[]` | Where the three differences come from, reworded for the buyer, each with its own "so what". |
-| `foundingStory` / `mission` | A "why us" line or slide, only when the record holds a real story. Thin or empty: no origin story. |
-| `tonalAttributes[]` / `safeWords[]` / `bannedWords[]` / `slangPolicy` / `formattingConstraints` | The voice, bent to a sales document's register; the banned-words check is a hard filter. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The name as written in every piece; the official name where a formal one is needed, such as the leave-behind's footer. |
+| `industryCategory` · record `category` / `demographicSpectrum` · record `demographic_spectrum` | Who the buyer is: a business buyer, or a shop or stockist for a consumer brand. Sets the row in step 2. |
+| `tribes[]` · record `customer_groups` | Which buyer the set is written to. Several: pick one, say which, and say where a second set would differ. A tribe's name never appears in the copy. |
+| `painPoints` · record `pain_points` | The problem line, the cost-of-leaving-it slide and the leave-behind's opening, in the buyer's words. |
+| `positioningWedge` · record `positioning` | The one claim the spine proves. A fact to stand behind, never pasted in as a headline. |
+| `brandEnemy` · record `stands_against` | The old way the buyer lives with now: the alternative the differences are measured against. Never a named rival. |
+| `messagingPillars[]` · record `message_pillars` | Where the three differences come from, reworded for the buyer, each with its own "so what". |
+| `foundingStory` · record `founding_story` / `mission` · record `mission` | A "why us" line or slide, only when the record holds a real story. Thin or empty: no origin story. |
+| `tonalAttributes[]` · record `tone` / `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice, bent to a sales document's register; the banned-words check is a hard filter. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "sales collateral set: one-pager, deck outline, leave-behind", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a price, proof, term or claim a piece wanted, never fill it yourself; it becomes a marked slot or the line is written without it. A fact the user gave you stays in, used exactly and named as theirs. Its `linked_assets` are image candidates. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any product claim** (what it does or contains, a certification, a price, terms, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name from the record. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price and `subscription_terms` for subscription terms (trade terms such as case size, minimum order and lead time come only from the user), and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means the set makes no claim of that kind from the record. The notes' `review_themes_positive` and `review_themes_negative` choose the proof to lead with and the doubts the speaker notes answer, never as a quote.

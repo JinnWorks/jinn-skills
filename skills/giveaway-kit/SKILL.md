@@ -102,14 +102,16 @@ Each call adds to the procedure above; none replaces a step, and the kit still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | Who runs it, in the rules. The official name goes in the rules; the brand name in the posts. |
-| `foundingStory` / `positioningWedge` | Where the brand sells and ships and how big it is, only as far as the text says: who may enter and how many winners. Never stated as fact beyond the text. |
-| `tribes[]` / `demographicSpectrum` | What makes the prize wanted and the entry question. A tribe's name never appears in copy. |
-| `industryCategory` | A health, alcohol or regulated category tightens who may enter and the claims check. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice, casing and emoji of every post and email; how loud the posts may be. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | Who runs it, in the rules. The official name goes in the rules; the brand name in the posts. |
+| `foundingStory` · record `founding_story` / `positioningWedge` · record `positioning` | Where the brand sells and ships and how big it is, only as far as the text says: who may enter and how many winners. Never stated as fact beyond the text. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | What makes the prize wanted and the entry question. A tribe's name never appears in copy. |
+| `industryCategory` · record `category` | A health, alcohol or regulated category tightens who may enter and the claims check. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice, casing and emoji of every post and email; how loud the posts may be. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "giveaway", "audience": "<followers or customers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording, and read them for where the brand sells. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it becomes a working default or a placeholder. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before naming or valuing the prize, or making any product claim** — `get_brand_products({ slug })` (Brand plan and up, when listed). The prize is a product or set from the record by its record name; `price_single_unit` sets its value, worded as given; `bundle_opportunities` can name a set of real products. `certificationsClaims` is the only record source for a benefit or result claim; `review_themes_positive` shape the entry question, never as a quote.

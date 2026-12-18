@@ -105,13 +105,15 @@ Each call adds to the procedure above; none replaces a step, and the plan still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `painPoints` | Evidence lines for cards: a question the page may not answer. An inference to test, never a fact about visitors. |
-| `tribes[]` / `demographicSpectrum` | The "which visitors" in each card. A tribe's name never appears on a page. |
-| `positioningWedge` / `messagingPillars[]` | Which proof a new version brings forward. Never pasted in as a headline. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice of any new words on a version. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `painPoints` · record `pain_points` | Evidence lines for cards: a question the page may not answer. An inference to test, never a fact about visitors. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | The "which visitors" in each card. A tribe's name never appears on a page. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | Which proof a new version brings forward. Never pasted in as a headline. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice of any new words on a version. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "site test plan", "audience": "<visitors, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it becomes a working default or a placeholder. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product fact on a version** — `get_brand_products({ slug })` (Brand plan and up, when listed). Product names exactly as recorded. `review_themes_positive` and negative themes are evidence lines for cards, worded as themes, never as quotes. `certificationsClaims` is the only record source for a claim on a new version; a null field means no claim of that kind.

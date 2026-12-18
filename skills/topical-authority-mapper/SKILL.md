@@ -94,12 +94,14 @@ On its own, the build order weighs clusters by category centrality and adjacency
 1. `get_token_context` → confirm the token and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Drives |
 |-------------------|--------|
-| `positioningWedge` | **The priority multiplier.** A cluster that carries the wedge — the specific edge the brand claims over the alternative — moves up the build order even if a category-neutral read would rank it lower. Authority is worth the most exactly where the brand has staked a claim. |
-| `messagingPillars[]` ({pillar, description}) | **A completeness check on the cluster list itself.** Every recorded messaging pillar should map to a cluster somewhere in the inventory; a pillar the brand claims with no cluster building authority behind it is itself a gap — flag it explicitly, ranked alongside the category-universe gaps from step 5. |
-| `tribes[]` ({name, description, motivation}) | Which audience a cluster serves — sharpens the reasoning line on why a given cluster deepens or widens next. |
-| `painPoints` | Cross-check against gap topics — a category-universe gap that also matches a named pain point outranks one that doesn't. |
+| `positioningWedge` · record `positioning` | **The priority multiplier.** A cluster that carries the wedge — the specific edge the brand claims over the alternative — moves up the build order even if a category-neutral read would rank it lower. Authority is worth the most exactly where the brand has staked a claim. |
+| `messagingPillars[]` · record `message_pillars` ({pillar, description}) | **A completeness check on the cluster list itself.** Every recorded messaging pillar should map to a cluster somewhere in the inventory; a pillar the brand claims with no cluster building authority behind it is itself a gap — flag it explicitly, ranked alongside the category-universe gaps from step 5. |
+| `tribes[]` · record `customer_groups` ({name, description, motivation}) | Which audience a cluster serves — sharpens the reasoning line on why a given cluster deepens or widens next. |
+| `painPoints` · record `pain_points` | Cross-check against gap topics — a category-universe gap that also matches a named pain point outranks one that doesn't. |
 
 **State which fields you used** — the wedge that reordered priority, any pillar-with-no-cluster flag — when you deliver, so the brand's contribution is visible rather than asserted.
 

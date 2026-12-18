@@ -108,18 +108,20 @@ Each call adds to the procedure above; none replaces a step, and the program sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Consumable or durable: whether replenishment is written and how soon win-back starts. A health or regulated category tightens the claims check. |
-| `tonalAttributes[]` | The voice, used as written, then kept shorter and plainer in checkout and browse emails. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `slangPolicy` / `formattingConstraints` | Register, emoji, casing and sign-off. These override the defaults above. |
-| `foundingStory` | The only source for the origin. Real story: one welcome email may tell it, in the record's own facts. Empty or thin: no email tells one. |
-| `mission` / `coreValues` | Why the brand exists, for a welcome with no story. Never the opening line. |
-| `messagingPillars[]` | A different pillar behind each welcome email; never pasted in. |
-| `painPoints` | The doubt the second checkout email answers. |
-| `positioningWedge` | The reason in the welcome proof email and the win-back. |
-| `tribes[]` / `demographicSpectrum` | Who is in which flow (gift or self buyers, first or repeat) and where a flow splits its lines. |
+| `industryCategory` · record `category` | Consumable or durable: whether replenishment is written and how soon win-back starts. A health or regulated category tightens the claims check. |
+| `tonalAttributes[]` · record `tone` | The voice, used as written, then kept shorter and plainer in checkout and browse emails. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Register, emoji, casing and sign-off. These override the defaults above. |
+| `foundingStory` · record `founding_story` | The only source for the origin. Real story: one welcome email may tell it, in the record's own facts. Empty or thin: no email tells one. |
+| `mission` · record `mission` / `coreValues` · record `core_values` | Why the brand exists, for a welcome with no story. Never the opening line. |
+| `messagingPillars[]` · record `message_pillars` | A different pillar behind each welcome email; never pasted in. |
+| `painPoints` · record `pain_points` | The doubt the second checkout email answers. |
+| `positioningWedge` · record `positioning` | The reason in the welcome proof email and the win-back. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who is in which flow (gift or self buyers, first or repeat) and where a flow splits its lines. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "lifecycle email program", "audience": "<buyers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any product claim, and for every replenishment or cross-sell email** — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` and `subscription_terms` for price and the subscribe line, and `certificationsClaims` as the only record source for a benefit or result claim. A null field means no email makes a claim of that kind from the record. The notes' `review_themes_negative` choose the doubt the checkout email answers; `review_themes_positive` choose the welcome proof, never as a quote. How long a pack lasts, shipping and returns are not in these fields: they come from the user or go in as placeholders.

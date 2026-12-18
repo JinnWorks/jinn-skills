@@ -95,15 +95,17 @@ Each call adds to the procedure above; none replaces a step, and the edition sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tonalAttributes[]` | The voice, bent to a letter from a person. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `slangPolicy` / `formattingConstraints` | Register, emoji, casing, headings and sign-off. These override the defaults above. |
-| `foundingStory` | The only source for the origin. Real story: a bare-ask lead may tell one part of it. Thin: no edition tells one. |
-| `painPoints` | The way into a bare-ask lead: a doubt customers really have, answered on the way to the idea. |
-| `messagingPillars[]` / `positioningWedge` | The thread behind a section; never pasted in, never the opening. |
-| `tribes[]` / `demographicSpectrum` | Who reads, the register, and which band of length. |
+| `tonalAttributes[]` · record `tone` | The voice, bent to a letter from a person. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Register, emoji, casing, headings and sign-off. These override the defaults above. |
+| `foundingStory` · record `founding_story` | The only source for the origin. Real story: a bare-ask lead may tell one part of it. Thin: no edition tells one. |
+| `painPoints` · record `pain_points` | The way into a bare-ask lead: a doubt customers really have, answered on the way to the idea. |
+| `messagingPillars[]` · record `message_pillars` / `positioningWedge` · record `positioning` | The thread behind a section; never pasted in, never the opening. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who reads, the register, and which band of length. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "newsletter edition", "audience": "<readers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, inside its five.
 4. **Before any product fact** — `get_brand_products({ slug })` (Brand plan and up, when listed). `heroIngredients` and `ingredientsContents` back what is in a product (pick one or two, never list them), the notes' `price_single_unit` its price, and `certificationsClaims` is the only record source for a benefit claim; `review_themes_positive` and `review_themes_negative` choose what a section answers, never as quotes. A null field means no section makes that kind of claim from the record.

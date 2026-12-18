@@ -94,13 +94,15 @@ Each call adds to the procedure above; none replaces a step, and the kit still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
 | `brandName` | Who signs the emails. |
-| `foundingStory` / `positioningWedge` | Why a small batch is real, only as far as the text says (made in small runs, by hand). Never a sales fact. |
-| `tribes[]` / `painPoints[]` | The reason to order now that fits the buyer. A tribe's name never appears in copy. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice, casing and sign-off. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `foundingStory` · record `founding_story` / `positioningWedge` · record `positioning` | Why a small batch is real, only as far as the text says (made in small runs, by hand). Never a sales fact. |
+| `tribes[]` · record `customer_groups` / `painPoints[]` · record `pain_points` | The reason to order now that fits the buyer. A tribe's name never appears in copy. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice, casing and sign-off. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "pre-order", "audience": "customers" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become working defaults or placeholders, never filled yourself. When its advice disagrees with this skill's rules on facts, dates or claims, this skill's rules win, noted in one line of the check list.
 4. **Before any product line** — `get_brand_products({ slug })` (Brand plan and up, when listed). Look for the product by name; a new product is often not on the record yet: say so and take its facts from the user. `price_single_unit` is the price, worded as given; `heroIngredients` and `ingredientsContents` back what is in it; `certificationsClaims` is the only record source for a claim; `subscription_terms` say whether a subscription order is affected.

@@ -112,15 +112,17 @@ Each call adds to the procedure above; none replaces a step, and the program sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Consumable, subscription, one-off or counter service: points, a stamp card or a level, and which pull fits. A health or regulated category tightens the claims check. |
-| `foundingStory` / `positioningWedge` | Where the brand sells and how big it is, only as far as the text says; which purchases the program can count. Never stated as fact beyond the text, never pasted in as a headline. |
-| `tribes[]` / `demographicSpectrum` | What a reward should be and the moment of use the join page names. A tribe's name never appears in copy. |
-| `painPoints` | The doubt the join page answers in one line. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice, casing and emoji of every piece. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `messagingPillars[]` / `mission` | Background for the program's name and the join page's one line. Never the opening line. |
+| `industryCategory` · record `category` | Consumable, subscription, one-off or counter service: points, a stamp card or a level, and which pull fits. A health or regulated category tightens the claims check. |
+| `foundingStory` · record `founding_story` / `positioningWedge` · record `positioning` | Where the brand sells and how big it is, only as far as the text says; which purchases the program can count. Never stated as fact beyond the text, never pasted in as a headline. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | What a reward should be and the moment of use the join page names. A tribe's name never appears in copy. |
+| `painPoints` · record `pain_points` | The doubt the join page answers in one line. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice, casing and emoji of every piece. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `messagingPillars[]` · record `message_pillars` / `mission` · record `mission` | Background for the program's name and the join page's one line. Never the opening line. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "loyalty program", "audience": "<customers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording, and read them for where the brand sells. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it becomes a working default or a placeholder. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before costing a reward or making any product claim** — `get_brand_products({ slug })` (Brand plan and up, when listed). The notes' `price_single_unit` is one unit's price, worded as given; it sets the typical order only as step 4's labelled working figure, never as the customers' order size, and adds no pack type or size the notes do not state. `subscription_terms` decide the months-on-plan reward; `bundle_opportunities` and the product names are the only source for a product reward, by its record name. No field holds a cost or a margin: name it as missing. `certificationsClaims` is the only record source for a benefit or result claim; `review_themes_positive` choose what a reward should be, never as a quote.

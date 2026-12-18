@@ -88,15 +88,17 @@ Each call adds to the procedure above; none replaces a step, and the kit and rep
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | How a customer finishes, so which kit row and channels apply; a health or regulated category turns on the no-confirming-the-patient rule. |
-| `tonalAttributes[]` | How every reply and ask sounds, used as written, then kept short and plain for a public reply. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `slangPolicy` / `formattingConstraints` | Casing, emoji and sign-off. These override the defaults above. |
-| `tribes[]` / `demographicSpectrum` | Who is asked and by what channel, and how formal the replies are. |
-| `painPoints` | The worry behind a bad review, so the reply answers it, not only the words. |
-| `coreValues` | How the brand owns a mistake and how firm it is with a fake review. |
+| `industryCategory` · record `category` | How a customer finishes, so which kit row and channels apply; a health or regulated category turns on the no-confirming-the-patient rule. |
+| `tonalAttributes[]` · record `tone` | How every reply and ask sounds, used as written, then kept short and plain for a public reply. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Casing, emoji and sign-off. These override the defaults above. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who is asked and by what channel, and how formal the replies are. |
+| `painPoints` · record `pain_points` | The worry behind a bad review, so the reply answers it, not only the words. |
+| `coreValues` · record `core_values` | How the brand owns a mistake and how firm it is with a fake review. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "review replies and review request", "audience": "<customers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a policy, a promise or a claim a reply wanted, never fill it yourself; the note names the gap. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before any product answer** (an ingredient, a size, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` and `subscription_terms` for price and subscription, and `certificationsClaims` as the only record source for a benefit or result claim. A null field means no reply makes a claim of that kind from the record. Refunds, returns and warranties come only from the user.

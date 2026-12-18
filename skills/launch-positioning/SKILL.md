@@ -97,17 +97,19 @@ Each call adds to the procedure above; none replaces a step, and the brief still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | The brand's standing position. A product or feature wedge must agree with it and be narrower. For a company launch or repositioning, start from it, run the step 4 tests on it, and say where it fails; never rewrite it silently or paste it in as the launch one-liner. |
-| `brandEnemy` | The enemy, unless the launch fights a narrower one; then say how the two relate. |
-| `messagingPillars[]` | Candidate pillars. Brand-level text: the proof column still needs a product fact or the user's word. |
-| `tribes[]` / `painPoints` | Who the brief is for first, and the frustration the enemy names, in the record's words. Several tribes: pick one and say why. |
-| `industryCategory` | The starting category frame for the one-liner. |
-| `mission` / `coreValues` / `archetype` / `secondaryArchetype` | Whether the wedge is one this brand would stand behind. A wedge that fights them fails. |
-| `foundingStory` | Proof only when it holds a real, relevant fact; never a story the brief needs but the record lacks. |
-| `brandName` / `officialName` | The exact name in the brief. |
-| `tonalAttributes[]` / `safeWords[]` / `bannedWords[]` / `slangPolicy` / `formattingConstraints` | The wording of the one-liner and the wedge, and the hard filter both pass. |
+| `positioningWedge` · record `positioning` | The brand's standing position. A product or feature wedge must agree with it and be narrower. For a company launch or repositioning, start from it, run the step 4 tests on it, and say where it fails; never rewrite it silently or paste it in as the launch one-liner. |
+| `brandEnemy` · record `stands_against` | The enemy, unless the launch fights a narrower one; then say how the two relate. |
+| `messagingPillars[]` · record `message_pillars` | Candidate pillars. Brand-level text: the proof column still needs a product fact or the user's word. |
+| `tribes[]` · record `customer_groups` / `painPoints` · record `pain_points` | Who the brief is for first, and the frustration the enemy names, in the record's words. Several tribes: pick one and say why. |
+| `industryCategory` · record `category` | The starting category frame for the one-liner. |
+| `mission` · record `mission` / `coreValues` · record `core_values` / `archetype` · record `archetype` / `secondaryArchetype` | Whether the wedge is one this brand would stand behind. A wedge that fights them fails. |
+| `foundingStory` · record `founding_story` | Proof only when it holds a real, relevant fact; never a story the brief needs but the record lacks. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The exact name in the brief. |
+| `tonalAttributes[]` · record `tone` / `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The wording of the one-liner and the wedge, and the hard filter both pass. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "positioning brief", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a product, number, rival or claim the brief wanted, never fill it yourself. A fact the user gave you stays in, used exactly and named as theirs. A fact nobody gave you stays out, and you tell the user the record is missing it. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any product claim in a pillar** (what it does, what is in it, a price, a certification, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name from the record. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means no pillar claims that kind of fact from the record. The notes' `review_themes_positive` and `review_themes_negative` show what buyers praise and doubt: use them to choose the wedge and the pillar order, never as a quote.

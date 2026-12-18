@@ -117,12 +117,14 @@ Each call adds to the procedure above; none replaces a step, and the report stil
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The llms.txt H1 and the JSON-LD `name`; `officialName` goes in `legalName` when it differs. |
-| `industryCategory` | Which pages count as key in the step 5 checks and the starter's sections (a shop: products, shipping, returns; a service: pricing, how it works). |
-| `mission` / `positioningWedge` / `tribes[]` | The facts behind the starter's one summary sentence: what is sold and to whom, in plain words. Never the tagline pasted in. |
-| `bannedWords[]` / `formattingConstraints` | The hard filter and casing for every drafted line. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The llms.txt H1 and the JSON-LD `name`; `officialName` goes in `legalName` when it differs. |
+| `industryCategory` · record `category` | Which pages count as key in the step 5 checks and the starter's sections (a shop: products, shipping, returns; a service: pricing, how it works). |
+| `mission` · record `mission` / `positioningWedge` · record `positioning` / `tribes[]` · record `customer_groups` | The facts behind the starter's one summary sentence: what is sold and to whom, in plain words. Never the tagline pasted in. |
+| `bannedWords[]` · record `words_to_avoid` / `formattingConstraints` · record `writing_rules` | The hard filter and casing for every drafted line. |
 
 3. **`brief_task`** (Connected and up, when listed): `{ "slug", "task": "<the ask in plain words>", "format": "llms.txt starter and Organization JSON-LD" }`. Its `do` and `dont` lines become rules. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before naming a product in a fix file** — `get_brand_products({ slug })` (Brand plan and up, when listed). Product names come exactly from the record, and a product line links only to a page that resolved. Brand-level text is for the summary sentence, never proof of a product fact. Prices and claims stay out of llms.txt unless the product's own record backs them.

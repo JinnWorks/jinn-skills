@@ -88,15 +88,17 @@ Each call adds to the procedure above; none replaces a step, and the personas st
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tribes[]` | The seeds. Each recorded tribe anchors one or more personas, and its motivation shapes the trigger. Personas described in plain words, never by the tribe's name. |
-| `painPoints` | Each persona's core pain, as the record states it; confirmed for the brand, never stretched to a buyer it does not describe. |
-| `demographicSpectrum` | The ranges a persona's age, life stage or company size stay inside. |
-| `industryCategory` | Whether the buyers are shoppers or a business committee, and so the shape in step 2. |
-| `positioningWedge` / `messagingPillars[]` | The brand's side of the language gap, and a check: do the personas' top weighings match what the brand leads on? A mismatch goes in the note. |
-| `brandEnemy` | The old way, for each persona's alternative. Never a named competitor. |
-| `bannedWords[]` / `safeWords[]` | Candidates for the words that lose a buyer and the words to reach for, in the gap table. |
+| `tribes[]` · record `customer_groups` | The seeds. Each recorded tribe anchors one or more personas, and its motivation shapes the trigger. Personas described in plain words, never by the tribe's name. |
+| `painPoints` · record `pain_points` | Each persona's core pain, as the record states it; confirmed for the brand, never stretched to a buyer it does not describe. |
+| `demographicSpectrum` · record `demographic_spectrum` | The ranges a persona's age, life stage or company size stay inside. |
+| `industryCategory` · record `category` | Whether the buyers are shoppers or a business committee, and so the shape in step 2. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | The brand's side of the language gap, and a check: do the personas' top weighings match what the brand leads on? A mismatch goes in the note. |
+| `brandEnemy` · record `stands_against` | The old way, for each persona's alternative. Never a named competitor. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | Candidates for the words that lose a buyer and the words to reach for, in the gap table. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "buyer personas", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a buyer, a pain or a number a persona wanted, never fill it yourself. A fact the user gave you stays in, used exactly and named as theirs. A fact nobody gave you stays a labelled guess, and you tell the user the record is missing it. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any product claim** (what is in it, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for the price a buyer weighs, and `certificationsClaims` as the only record source for a certification, benefit or result. On a brand the user owns, the notes' `review_themes_positive` and `review_themes_negative` are evidence for what buyers praise and doubt: use them for pains and reasons to say no, labelled as review themes, never as a quote.

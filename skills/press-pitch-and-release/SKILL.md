@@ -110,16 +110,18 @@ Each call adds to the procedure above; none replaces a step, and the pack still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `foundingStory` | The only source for the founder angle. Empty or thin: no founder story is told and no founder detail appears. |
-| `brandEnemy` | The broken-system angle, stated as a habit or norm, never a named rival. |
-| `positioningWedge` / `industryCategory` | The underdog angle and the beats: which trade press and publications cover this. |
-| `painPoints` / `tribes[]` / `demographicSpectrum` | Why it matters to readers, and which beats reach the buyer. No group name appears in a piece. |
-| `mission` / `coreValues` / `officialName` / `brandName` | The About paragraph, with the exact name. Never the opening line of a pitch. |
-| `messagingPillars[]` | A different pillar behind each pitch's proof; never pasted in. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The pitch's voice, kept plain for email; casing and sign-off. The release stays third person and plain. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `foundingStory` · record `founding_story` | The only source for the founder angle. Empty or thin: no founder story is told and no founder detail appears. |
+| `brandEnemy` · record `stands_against` | The broken-system angle, stated as a habit or norm, never a named rival. |
+| `positioningWedge` · record `positioning` / `industryCategory` · record `category` | The underdog angle and the beats: which trade press and publications cover this. |
+| `painPoints` · record `pain_points` / `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Why it matters to readers, and which beats reach the buyer. No group name appears in a piece. |
+| `mission` · record `mission` / `coreValues` · record `core_values` / `officialName` (absent on the new record: use `brandName`) / `brandName` | The About paragraph, with the exact name. Never the opening line of a pitch. |
+| `messagingPillars[]` · record `message_pillars` | A different pillar behind each pitch's proof; never pasted in. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The pitch's voice, kept plain for email; casing and sign-off. The release stays third person and plain. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "press pitch and release", "audience": "<the outlets' readers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; a news detail becomes a blank (step 1), anything else comes out. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product claim, price or availability line** — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name. `price_single_unit` and `subscription_terms` from the notes fill availability, worded as given; `heroIngredients` and `ingredientsContents` back what is in it, one or two facts picked for the story, never the list; anything the record marks limited, seasonal or out of stock decides whether that product can lead (step 3); `certificationsClaims` is the only record source for a certification, health or result claim. A null field means no claim of that kind.

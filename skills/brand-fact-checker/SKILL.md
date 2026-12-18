@@ -83,12 +83,14 @@ Lead with a one-line verdict: how many claims were tested, how many landed in ea
 
 Call `get_token_context` to get the `brand_slugs` your token can read, then `get_brand_dna_public` with `{ "slug": "<slug>" }`. Use the projection as ground truth in Step 3 alongside whatever the user supplies — the single biggest failure mode of a manual fact-check is the human getting their own brand's history slightly wrong, and the record settles it.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Grounds which claims |
 |-------------------|----------------------|
-| `brandName`, `officialName` | Identity claims — is the entity name an engine states actually right |
-| `foundingStory` | Founding claims — who, when, where, under what name |
-| `mission`, `coreValues` | Positioning-adjacent claims about what the brand stands for |
-| `positioningWedge`, `brandEnemy` | Claims about what the brand does and how it competes |
+| `brandName`, `officialName` (absent on the new record: use `brandName`) | Identity claims — is the entity name an engine states actually right |
+| `foundingStory` · record `founding_story` | Founding claims — who, when, where, under what name |
+| `mission` · record `mission`, `coreValues` · record `core_values` | Positioning-adjacent claims about what the brand stands for |
+| `positioningWedge` · record `positioning`, `brandEnemy` · record `stands_against` | Claims about what the brand does and how it competes |
 
 Say so in the verdict when you use it: "Checked against **`<brandName>`**'s live Brand DNA for founding, identity, and positioning claims."
 

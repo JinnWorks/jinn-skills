@@ -90,15 +90,17 @@ Each call adds to the procedure above; none replaces a step, and the map still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo. It holds the brand's side only, never rivals:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | Where the brand says it stands. Place the dot by evidence; when the wedge and the evidence disagree, show both and say so. |
-| `brandEnemy` | The old way the brand stands against: one end of an axis, and the direction of the open space. Never a rival's dot. |
-| `tribes[]` | The buyer the map is drawn for. Several tribes: one map each, or say which one this map serves. |
-| `painPoints` | Candidate axes, and the answer to "who would choose this corner". |
-| `messagingPillars[]` | What the brand can point to in the open space. Brand text, not proof of a product fact. |
-| `industryCategory` | The category frame, in specific words. |
-| `bannedWords[]` / `tonalAttributes[]` / `formattingConstraints` | The wording of the claim line only. |
+| `positioningWedge` · record `positioning` | Where the brand says it stands. Place the dot by evidence; when the wedge and the evidence disagree, show both and say so. |
+| `brandEnemy` · record `stands_against` | The old way the brand stands against: one end of an axis, and the direction of the open space. Never a rival's dot. |
+| `tribes[]` · record `customer_groups` | The buyer the map is drawn for. Several tribes: one map each, or say which one this map serves. |
+| `painPoints` · record `pain_points` | Candidate axes, and the answer to "who would choose this corner". |
+| `messagingPillars[]` · record `message_pillars` | What the brand can point to in the open space. Brand text, not proof of a product fact. |
+| `industryCategory` · record `category` | The category frame, in specific words. |
+| `bannedWords[]` · record `words_to_avoid` / `tonalAttributes[]` · record `tone` / `formattingConstraints` · record `writing_rules` | The wording of the claim line only. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "competitor positioning map", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself, and tell the user the record is missing it. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **The brand's recorded rivals** (Brand plan and up, when listed) — `get_brand_dna({ slug })`. `competitors` and `competitorTypes[]` are a starting list to confirm with the user, quoted as written; plot a recorded rival only after the user confirms it belongs on this map. `differentiationMatrix` gives axis candidates; still test them in step 3. `vulnerabilityWindows[]` feed the trade and the timing. `snapshot.ingested_at` and `competitiveIntel` give the record's as-of date: print it. `absentFields` names what the record lacks; say so instead of filling it. Every dot from this record is labeled *the brand's own record, not verified market fact*; where the user and the record disagree on a rival, the user's read wins and the map notes the conflict.

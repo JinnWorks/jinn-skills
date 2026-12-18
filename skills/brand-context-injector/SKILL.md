@@ -115,14 +115,16 @@ Each call adds to the procedure above; none replaces a step, and the stanza stil
 1. `get_token_context` → `brand_slugs`, `tier` and the expiry. The slug and plan go in the stanza's Source line; the expiry decides the access line. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides in the stanza |
 |------------------|-----------------------|
-| `brandName` / `officialName` | The heading and the name later sessions use, not a guess off the domain. |
-| `positioningWedge` | The edge line, quoted. Context for angle, never pasted into copy as an opener. |
-| `tonalAttributes[]` | The voice line, exactly. |
-| `bannedWords[]` / `safeWords[]` | Never use and reach for, exactly. The hard filter for every later draft. |
-| `slangPolicy` / `formattingConstraints` | The formatting line, exactly. |
-| `tribes[]` / `demographicSpectrum` / `painPoints` / `messagingPillars[]` / `brandEnemy` | Audience fields fill the For line, short, plain words, no internal labels. Pillars and enemy inform the edge line only; never copied in as lines to reuse. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The heading and the name later sessions use, not a guess off the domain. |
+| `positioningWedge` · record `positioning` | The edge line, quoted. Context for angle, never pasted into copy as an opener. |
+| `tonalAttributes[]` · record `tone` | The voice line, exactly. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | Never use and reach for, exactly. The hard filter for every later draft. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The formatting line, exactly. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` / `painPoints` · record `pain_points` / `messagingPillars[]` · record `message_pillars` / `brandEnemy` · record `stands_against` | Audience fields fill the For line, short, plain words, no internal labels. Pillars and enemy inform the edge line only; never copied in as lines to reuse. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call: `{ "slug", "task": "standing brand context for a new project", "format": "project notes" }`. Its `do` and `dont` lines may go in the stanza only where they quote the record. Its `unknowns` and `coverage.gaps` fill the "Not on record" line. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **`get_brand_products({ slug })`** (Brand plan and up, when listed) → the Products line: names, grouped past about ten, and each product's own figures under it. Where two records give the same figure differently, write their range, marked as differing. Brand-level text is for voice and angle, never proof of a product fact.

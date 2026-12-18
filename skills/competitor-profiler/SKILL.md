@@ -104,15 +104,17 @@ Each call adds to the procedure above; none replaces a step, and the profile sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | Whether the rival's claim stands on the brand's ground, next to it or elsewhere: a head-on rival or a parallel one. Never pasted in as a line. |
-| `brandEnemy` | Whether this rival is the old way the brand stands against, a stand-in for it, or a different fight. |
-| `tribes[]` | Whether the rival's buyer is the brand's buyer. Several tribes: say which ones overlap. |
-| `painPoints` | Which of the rival's counted complaints match pains the brand says it solves: the exposed rows worth acting on. |
-| `messagingPillars[]` | Overlap with the rival's repeated messages: a fight over the same message, or a split by buyer. Brand text, not proof of a product fact. |
-| `industryCategory` | The category words for searches, and the check that you found the right company. |
-| `bannedWords[]` / `tonalAttributes[]` / `formattingConstraints` | The wording of the closing line for a decision only. The rival is quoted in its own words. |
+| `positioningWedge` · record `positioning` | Whether the rival's claim stands on the brand's ground, next to it or elsewhere: a head-on rival or a parallel one. Never pasted in as a line. |
+| `brandEnemy` · record `stands_against` | Whether this rival is the old way the brand stands against, a stand-in for it, or a different fight. |
+| `tribes[]` · record `customer_groups` | Whether the rival's buyer is the brand's buyer. Several tribes: say which ones overlap. |
+| `painPoints` · record `pain_points` | Which of the rival's counted complaints match pains the brand says it solves: the exposed rows worth acting on. |
+| `messagingPillars[]` · record `message_pillars` | Overlap with the rival's repeated messages: a fight over the same message, or a split by buyer. Brand text, not proof of a product fact. |
+| `industryCategory` · record `category` | The category words for searches, and the check that you found the right company. |
+| `bannedWords[]` · record `words_to_avoid` / `tonalAttributes[]` · record `tone` / `formattingConstraints` · record `writing_rules` | The wording of the closing line for a decision only. The rival is quoted in its own words. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "competitor profile", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself, and tell the user the record is missing it. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **What the record already believes about this rival** (Brand plan and up, when listed) — `get_brand_dna({ slug })`. `competitors`, `competitorTypes[]` and `competitiveIntel` are beliefs to test: each one you can check ends confirmed, contradicted or untested, in a short "What our record said" list under the table, and where the record disagrees with itself, say so there. An untested belief may fill an otherwise empty row, labeled *our record says, untested*; it never outranks a sourced finding. `differentiationMatrix` and `vulnerabilityWindows[]` may shape the closing line for a decision, labeled *the brand's own record*. Print `snapshot.ingested_at` as the record's date. `absentFields` names what the record lacks; say so instead of filling it.

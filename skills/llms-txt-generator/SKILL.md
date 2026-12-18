@@ -56,15 +56,17 @@ Two calls, same sequence as every skill in this repo:
 1. `get_token_context` → confirm the token and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Drives |
 |-------------------|--------|
-| `brandName`, `officialName` | The H1 — the brand's own recorded name, exactly as the record spells it. |
-| `mission` | The blockquote value prop and the About section, in the brand's own recorded words. |
-| `positioningWedge`, `messagingPillars` | The **What Makes Us Different** section — the wedge as the headline line, pillars as the supporting bullets. |
-| `foundingStory` | A short About addition, when the field is present. |
-| `coreValues` | A **Values** section — add it even when the free rung's site read found nothing to put there. |
-| `tonalAttributes` | The register every description line is written in. |
-| `bannedWords` | Hard filter — no line in the file uses one; flag it if the site's own copy already does. |
+| `brandName`, `officialName` (absent on the new record: use `brandName`) | The H1 — the brand's own recorded name, exactly as the record spells it. |
+| `mission` · record `mission` | The blockquote value prop and the About section, in the brand's own recorded words. |
+| `positioningWedge` · record `positioning`, `messagingPillars` · record `message_pillars` | The **What Makes Us Different** section — the wedge as the headline line, pillars as the supporting bullets. |
+| `foundingStory` · record `founding_story` | A short About addition, when the field is present. |
+| `coreValues` · record `core_values` | A **Values** section — add it even when the free rung's site read found nothing to put there. |
+| `tonalAttributes` · record `tone` | The register every description line is written in. |
+| `bannedWords` · record `words_to_avoid` | Hard filter — no line in the file uses one; flag it if the site's own copy already does. |
 
 That's the concrete delta: the value prop, differentiators, and values come straight from the brand's own DNA record, so the file stays canonical no matter how page copy shifts. **State which fields you used** when you deliver, same as every other connected skill here.
 

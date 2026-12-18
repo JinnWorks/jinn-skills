@@ -108,16 +108,18 @@ Each call adds to the procedure above; none replaces a step, and the listings st
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The brand name in every title, in the casing the brand uses in running text. |
-| `industryCategory` | Which marketplace fits when none is named, and the category words a buyer uses. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice, casing, emoji and units, bent to each channel. |
-| `safeWords[]` / `bannedWords[]` | Words to reach for, and the hard filter every field passes, tags included. |
-| `tribes[]` / `demographicSpectrum` | Who the buyer is, so what the first line answers and which moments of use to name. Never named in the copy. |
-| `painPoints` | The doubt one bullet or one line of the description answers. |
-| `positioningWedge` / `messagingPillars[]` | The reason to choose the brand behind one bullet. Never a title or a first line, and never proof of a product fact, except a range fact as step 1 defines it. |
-| `foundingStory` | The only source for a line of the brand's story on its own store page. Empty or thin: no story line. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The brand name in every title, in the casing the brand uses in running text. |
+| `industryCategory` · record `category` | Which marketplace fits when none is named, and the category words a buyer uses. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice, casing, emoji and units, bent to each channel. |
+| `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | Words to reach for, and the hard filter every field passes, tags included. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who the buyer is, so what the first line answers and which moments of use to name. Never named in the copy. |
+| `painPoints` · record `pain_points` | The doubt one bullet or one line of the description answers. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | The reason to choose the brand behind one bullet. Never a title or a first line, and never proof of a product fact, except a range fact as step 1 defines it. |
+| `foundingStory` · record `founding_story` | The only source for a line of the brand's story on its own store page. Empty or thin: no story line. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "<channel> product listing", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself; handle them as step 1 says. A fact the user gave stays in, used exactly. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before writing any listing** — `get_brand_products({ slug })` (Brand plan and up, when listed), the listings' main source. On a bare or shop ask, the products are every record here plus every pack and product named in their notes or in the brand's text, chosen as step 2 says. Take the exact `name`, cut to the plain product name for a store title. Each field backs only its own kind of fact: `oneLineDescription`, `category` and `formFactor` for what it is; `heroIngredients` and `ingredientsContents` for what is in it; `dimensions` and `weight` for size; `certificationsClaims` as the only record source for a certification, benefit or result claim; `productUrl` as the only product link. A null field means no prose states that kind of fact from this record, except a range fact. When a product's record and brand text disagree on a figure, the product's record wins and the check list says so.

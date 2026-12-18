@@ -101,15 +101,17 @@ Each call adds to the procedure above; none replaces a step, and the sheet still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `foundingStory` | The first source for every story's moments (what happened, what was decided, what it cost) and the only one for the origin. Empty or thin: no origin story is told and no founder detail appears. |
-| `brandEnemy` | The honest answer to "why not just buy the big brand?", as a system, never a named rival; never a story by itself. |
-| `positioningWedge` / `industryCategory` / `brandName` | The one line to land: the name next to the category. |
-| `messagingPillars[]` | Which point a story or answer supports; never its words, never a story by itself. |
-| `painPoints` / `tribes[]` / `demographicSpectrum` | Who is listening, and the hard questions a buyer would ask. No group name in the guest's words. |
-| `tonalAttributes[]` / `slangPolicy` / `safeWords[]` | How the guest sounds, bent to speech. |
-| `bannedWords[]` | Words that never come out on air (hard filter). |
+| `foundingStory` · record `founding_story` | The first source for every story's moments (what happened, what was decided, what it cost) and the only one for the origin. Empty or thin: no origin story is told and no founder detail appears. |
+| `brandEnemy` · record `stands_against` | The honest answer to "why not just buy the big brand?", as a system, never a named rival; never a story by itself. |
+| `positioningWedge` · record `positioning` / `industryCategory` · record `category` / `brandName` | The one line to land: the name next to the category. |
+| `messagingPillars[]` · record `message_pillars` | Which point a story or answer supports; never its words, never a story by itself. |
+| `painPoints` · record `pain_points` / `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who is listening, and the hard questions a buyer would ask. No group name in the guest's words. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `safeWords[]` · record `words_to_use` | How the guest sounds, bent to speech. |
+| `bannedWords[]` · record `words_to_avoid` | Words that never come out on air (hard filter). |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "interview prep", "audience": "<the show's listeners, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled from memory; it is filled only from a public page opened this session, labelled as public, or the line is said without it, and what the guest alone knows goes in the Fill line. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement takes one check-list line.
 4. **Before any number, product fact or claim said on air** — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name. `heroIngredients` and `ingredientsContents` back what is in it; `price_single_unit` from the notes is the figure when the host asks for one, worded as given; `certificationsClaims` is the only record source for a certification, health or result claim. `review_themes_negative` becomes hard questions only, never a story or a say line; `review_themes_positive` may shape a customer story, never as a quote. A number held here is said with its product name (step 1); a null field means no claim of that kind.

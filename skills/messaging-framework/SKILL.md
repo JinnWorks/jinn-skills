@@ -103,16 +103,18 @@ Each call adds to the procedure above; none replaces a step, and the framework s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo. The record holds candidates, not the framework: every field below goes through steps 3 to 5 like anything the user gave.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | The difference the main message turns on. Tested, put in the buyer's terms, never pasted as the main message. |
-| `messagingPillars[]` | Candidate supporting points. Each passes the checks in step 5 or goes; more than three, merge or rank and say which you dropped. Never copied as headlines. |
-| `brandEnemy` | The old way in the line against the alternative. Never a named competitor. |
-| `painPoints` | The doubt each supporting point answers, each audience's pain, and the objections. |
-| `tribes[]` / `demographicSpectrum` | The primary buyer and the audiences, described in plain words; a tribe's name never appears. |
-| `industryCategory` / `brandName` / `officialName` | The category the main message names, and the exact name in the boilerplate. |
-| `mission` / `coreValues` / `foundingStory` | Background for the boilerplate. `foundingStory` is the only source for any origin detail; empty means none. |
-| `tonalAttributes[]` / `safeWords[]` / `bannedWords[]` / `slangPolicy` / `formattingConstraints` | The voice traits, the say-this-not-that pairs, the channel sample lines and the banned-words check, over the defaults above. |
+| `positioningWedge` · record `positioning` | The difference the main message turns on. Tested, put in the buyer's terms, never pasted as the main message. |
+| `messagingPillars[]` · record `message_pillars` | Candidate supporting points. Each passes the checks in step 5 or goes; more than three, merge or rank and say which you dropped. Never copied as headlines. |
+| `brandEnemy` · record `stands_against` | The old way in the line against the alternative. Never a named competitor. |
+| `painPoints` · record `pain_points` | The doubt each supporting point answers, each audience's pain, and the objections. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | The primary buyer and the audiences, described in plain words; a tribe's name never appears. |
+| `industryCategory` · record `category` / `brandName` / `officialName` (absent on the new record: use `brandName`) | The category the main message names, and the exact name in the boilerplate. |
+| `mission` · record `mission` / `coreValues` · record `core_values` / `foundingStory` · record `founding_story` | Background for the boilerplate. `foundingStory` is the only source for any origin detail; empty means none. |
+| `tonalAttributes[]` · record `tone` / `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice traits, the say-this-not-that pairs, the channel sample lines and the banned-words check, over the defaults above. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "messaging framework", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is proof a point wanted, never fill it yourself; stand the point on a confirmed fact and list the proof to collect in the note, as in step 4. A fact the user gave you stays in, used exactly and named as theirs. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any proof item or product claim** — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means no point makes a claim of that kind from the record. The notes' `review_themes_positive` choose the points; `review_themes_negative` are the objections to answer. Never quote either.

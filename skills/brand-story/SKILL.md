@@ -98,19 +98,21 @@ Each call adds to the procedure above; none replaces a step, and the foundation 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The name used, exactly; the official name only where a legal line needs it. |
-| `industryCategory` | The category in the brand line, and whose default step 3 breaks. |
-| `foundingStory` | The only source for where it started. Empty or thin: the origin paragraph is marked asks. |
-| `mission` / `coreValues` | What it stands for. Values become decisions only where the record gives one. Never an opening line. |
-| `positioningWedge` | The "that" and "because" of the brand line. |
-| `brandEnemy` | The usual way in the contrast line. Never a named competitor. |
-| `painPoints` / `tribes[]` / `demographicSpectrum` | The "for who" and the "before" in the customer's change, in plain words. |
-| `messagingPillars[]` | What the story stands on. Never pasted in as lines. |
-| `tonalAttributes[]` / `archetype` / `secondaryArchetype` | The voice traits, ranked from the record, and the feel of the look. Archetype names never appear in the document. |
-| `safeWords[]` / `bannedWords[]` | Words to reach for and never says (a hard filter). |
-| `slangPolicy` / `formattingConstraints` | Register, casing and emoji in every sample line, over your defaults. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The name used, exactly; the official name only where a legal line needs it. |
+| `industryCategory` · record `category` | The category in the brand line, and whose default step 3 breaks. |
+| `foundingStory` · record `founding_story` | The only source for where it started. Empty or thin: the origin paragraph is marked asks. |
+| `mission` · record `mission` / `coreValues` · record `core_values` | What it stands for. Values become decisions only where the record gives one. Never an opening line. |
+| `positioningWedge` · record `positioning` | The "that" and "because" of the brand line. |
+| `brandEnemy` · record `stands_against` | The usual way in the contrast line. Never a named competitor. |
+| `painPoints` · record `pain_points` / `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | The "for who" and the "before" in the customer's change, in plain words. |
+| `messagingPillars[]` · record `message_pillars` | What the story stands on. Never pasted in as lines. |
+| `tonalAttributes[]` · record `tone` / `archetype` · record `archetype` / `secondaryArchetype` | The voice traits, ranked from the record, and the feel of the look. Archetype names never appear in the document. |
+| `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | Words to reach for and never says (a hard filter). |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Register, casing and emoji in every sample line, over your defaults. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "brand foundation: story, voice and look", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself; it becomes an open item. Its `linked_assets` are picture candidates. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **The look** — call each that is listed, on its own; one that fails never drops the others. `get_brand_design_tokens({ slug })` → the brand's colours and type, copied exactly into the colour and type rules. `get_brand_kit({ slug })` (Brand plan and up, when listed) → logo, name and fonts; the logo brief then describes how the existing mark is used, not a new one. On a demo token the design tools answer only for brands that opted in to public design export and otherwise return error `-32004`: propose that part of the look and label it proposed.

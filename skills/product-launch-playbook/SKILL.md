@@ -96,16 +96,18 @@ Each call adds to the procedure above; none replaces a step, and the plan still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tribes[]` | Who hears it first and on which channels. Several tribes: say which one the launch leads with. |
-| `painPoints` | The problem the build-up opens on. |
-| `messagingPillars[]` | What each phase stands on, a different pillar per phase. The lines say something new on top of it, never the pillar's words. |
-| `positioningWedge` | The "what changes now" line on launch day. |
-| `brandEnemy` | The old way the build-up names. Never a named competitor. |
-| `foundingStory` | The only source for an origin story. A real story may be told once, on launch day. Empty or thin: no piece tells one. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | Voice, casing and emoji of every what-it-says line. |
-| `bannedWords[]` / `safeWords[]` | The hard filter on every line, and the words to reach for. |
+| `tribes[]` · record `customer_groups` | Who hears it first and on which channels. Several tribes: say which one the launch leads with. |
+| `painPoints` · record `pain_points` | The problem the build-up opens on. |
+| `messagingPillars[]` · record `message_pillars` | What each phase stands on, a different pillar per phase. The lines say something new on top of it, never the pillar's words. |
+| `positioningWedge` · record `positioning` | The "what changes now" line on launch day. |
+| `brandEnemy` · record `stands_against` | The old way the build-up names. Never a named competitor. |
+| `foundingStory` · record `founding_story` | The only source for an origin story. A real story may be told once, on launch day. Empty or thin: no piece tells one. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Voice, casing and emoji of every what-it-says line. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The hard filter on every line, and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "launch plan", "audience": "<audience, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a product, number, offer or claim the plan wanted, never fill it yourself; make it a placeholder and tell the user. A fact the user gave you stays in, used exactly and named as theirs. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any product claim** (an ingredient, a certification, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Look for the launching product by its name. A new product is often not on the record yet: say so and take its facts from the user, named as theirs. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in it, the notes' `price_single_unit` and `subscription_terms` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means no piece makes a claim of that kind from the record.

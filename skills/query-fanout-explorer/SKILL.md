@@ -101,15 +101,17 @@ Each call adds to the procedure above; none replaces a step, and the plan still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The spelling in brand questions and page titles. |
-| `industryCategory` | The category word, whether it needs pinning, and the first read on whether the question fits. |
-| `tribes[]` | Which buyers get questions, each written as a situation in plain words, never a tribe name. |
-| `painPoints` | The buyer's words for the problem in the first stage; pain-led pages rank higher. |
-| `brandEnemy` | The other way to do the job. It never replaces a rival the user named. |
-| `positioningWedge` / `messagingPillars[]` | Where the brand has something of its own to say; those pages move up. Never pasted in as a page title. |
-| `bannedWords[]` / `formattingConstraints` | A hard filter on questions, titles and notes, and the brand's casing. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The spelling in brand questions and page titles. |
+| `industryCategory` · record `category` | The category word, whether it needs pinning, and the first read on whether the question fits. |
+| `tribes[]` · record `customer_groups` | Which buyers get questions, each written as a situation in plain words, never a tribe name. |
+| `painPoints` · record `pain_points` | The buyer's words for the problem in the first stage; pain-led pages rank higher. |
+| `brandEnemy` · record `stands_against` | The other way to do the job. It never replaces a rival the user named. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | Where the brand has something of its own to say; those pages move up. Never pasted in as a page title. |
+| `bannedWords[]` · record `words_to_avoid` / `formattingConstraints` · record `writing_rules` | A hard filter on questions, titles and notes, and the brand's casing. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "question map and page plan", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a rival, price or claim a page wanted, never fill it; use the unnamed form and name the gap in the check list. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before deciding the fit or saying a page is ready** — `get_brand_products({ slug })` (Brand plan and up, when listed). The product list decides whether the question fits what the brand sells. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in it, the notes' `price_single_unit` for price, `certificationsClaims` for a certification, benefit or result. A null field means the brand does not yet hold that answer from the record.

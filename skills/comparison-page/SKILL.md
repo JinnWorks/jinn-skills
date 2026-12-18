@@ -106,16 +106,18 @@ Each call adds to the procedure above; none replaces a step, and the page still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | The edge the verdict rests on: where the brand truly wins. A fact to stand behind, never pasted in as the verdict. |
-| `brandEnemy` | The old way, for a page against a category. Never a named company. |
-| `painPoints` | Which rows come first and what the FAQ answers. |
-| `tribes[]` | The reader the page is for, and the "who should pick us" section. Described in plain words, never by the tribe's name. |
-| `messagingPillars[]` | Which of the brand's wins get a section of their own. |
-| `industryCategory` | The category for an alternatives list and its "what to look for" criteria. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice, casing and emoji, over the defaults above. A comparison page keeps the voice and drops the jokes from rival sections. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `positioningWedge` · record `positioning` | The edge the verdict rests on: where the brand truly wins. A fact to stand behind, never pasted in as the verdict. |
+| `brandEnemy` · record `stands_against` | The old way, for a page against a category. Never a named company. |
+| `painPoints` · record `pain_points` | Which rows come first and what the FAQ answers. |
+| `tribes[]` · record `customer_groups` | The reader the page is for, and the "who should pick us" section. Described in plain words, never by the tribe's name. |
+| `messagingPillars[]` · record `message_pillars` | Which of the brand's wins get a section of their own. |
+| `industryCategory` · record `category` | The category for an alternatives list and its "what to look for" criteria. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice, casing and emoji, over the defaults above. A comparison page keeps the voice and drops the jokes from rival sections. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 These fields carry no rival facts. Anything the record or a brief line says about a rival is the brand's belief: check it against the rival's own page, or treat it as general knowledge under step 1. Brand-level text is for voice, angle and reader, never proof of a product fact.
 

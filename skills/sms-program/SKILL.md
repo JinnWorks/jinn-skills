@@ -109,15 +109,17 @@ Each call adds to the procedure above; none replaces a step, and the program sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
 | `brandName` | The sender name, counted in every text. |
-| `industryCategory` | Consumable or durable: whether the reorder flow is written. A regulated category drops claims from texts. |
-| `tonalAttributes[]` | The voice, cut down to a text's length. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `slangPolicy` / `formattingConstraints` | Register, casing, emoji and sign-off. These override the defaults above; emoji change the count. |
-| `painPoints` | The one doubt the second checkout text answers. |
-| `tribes[]` / `demographicSpectrum` | Business or consumer, gift or self: how far the program goes past reminders. |
+| `industryCategory` · record `category` | Consumable or durable: whether the reorder flow is written. A regulated category drops claims from texts. |
+| `tonalAttributes[]` · record `tone` | The voice, cut down to a text's length. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Register, casing, emoji and sign-off. These override the defaults above; emoji change the count. |
+| `painPoints` · record `pain_points` | The one doubt the second checkout text answers. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Business or consumer, gift or self: how far the program goes past reminders. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "SMS program", "audience": "<customers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product fact or offer** — `get_brand_products({ slug })` (Brand plan and up, when listed). `heroIngredients` and `ingredientsContents` back what is in a product; the notes' `price_single_unit` and `subscription_terms` back price and the subscribe line; `certificationsClaims` is the only record source for a benefit claim; `review_themes_negative` choose the cart doubt. Cross-sell and calendar texts name only products in this answer or the user's words. A null field means no text makes that kind of claim from the record.

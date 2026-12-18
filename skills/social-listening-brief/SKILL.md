@@ -79,13 +79,15 @@ Ground which angles are worth pursuing in the brand's real strategy, straight fr
 1. `get_token_context` → confirm the token and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Drives |
 |-------------------|--------|
-| `tribes[]` (`{name, description, motivation}`) | Which findings actually matter — an angle resonating with a group outside the brand's real tribes is noise, however loud. |
-| `painPoints` | Which comment-pattern findings (complaints, corrections) map to a pain the brand actually addresses vs. one it doesn't. |
-| `messagingPillars[]` (`{pillar, description}`) | Whether a promising angle reinforces a pillar the brand actually owns, or just sounds adjacent. |
-| `positioningWedge`, `brandEnemy` | Sharpens comparison-flavored findings — an angle that plays to the brand's real wedge outranks a generic one at step 5. |
-| `safeWords` / `bannedWords` | Filters vocabulary in the angle write-ups and any suggested draft language. |
+| `tribes[]` · record `customer_groups` (`{name, description, motivation}`) | Which findings actually matter — an angle resonating with a group outside the brand's real tribes is noise, however loud. |
+| `painPoints` · record `pain_points` | Which comment-pattern findings (complaints, corrections) map to a pain the brand actually addresses vs. one it doesn't. |
+| `messagingPillars[]` · record `message_pillars` (`{pillar, description}`) | Whether a promising angle reinforces a pillar the brand actually owns, or just sounds adjacent. |
+| `positioningWedge` · record `positioning`, `brandEnemy` · record `stands_against` | Sharpens comparison-flavored findings — an angle that plays to the brand's real wedge outranks a generic one at step 5. |
+| `safeWords` · record `words_to_use` / `bannedWords` · record `words_to_avoid` | Filters vocabulary in the angle write-ups and any suggested draft language. |
 
 State which fields fed the angle ranking when you deliver the brief: "Ranked against `<brandName>`'s live tribes and pillars, not an inferred audience."
 

@@ -108,14 +108,16 @@ Each call adds to the procedure above; none replaces a step, and the kit still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The page header and who signs the email; the official name goes on quotes and invoice lines. |
-| `industryCategory` | Food or drink adds an allergy question to the order form and keeps packing close to the delivery date. |
-| `tribes[]` / `demographicSpectrum` | Which offices fit and each option's one reason. A tribe's name never appears in copy. |
-| `positioningWedge` / `messagingPillars[]` | The one line on what the brand makes, below the headline; never stated as a sales fact. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice of the page, the email and the reply, kept a shade plainer for an office reader. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The page header and who signs the email; the official name goes on quotes and invoice lines. |
+| `industryCategory` · record `category` | Food or drink adds an allergy question to the order form and keeps packing close to the delivery date. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Which offices fit and each option's one reason. A tribe's name never appears in copy. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | The one line on what the brand makes, below the headline; never stated as a sales fact. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice of the page, the email and the reply, kept a shade plainer for an office reader. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "corporate gifting program", "audience": "office buyers" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become working defaults or placeholders, never filled yourself. When its advice disagrees with this skill's rules on facts, prices, dates, claims or proof, this skill's rules win, noted in one line of the check list.
 4. **Before any price, option or claim** — `get_brand_products({ slug })` (Brand plan and up, when listed). Read every product. `price_single_unit`, and each variant's price where the entry lists one, is the shelf price the options and tiers start from, worded as given; a set the brand already sells or a `bundle_opportunities` entry can be a ready gift option; `subscription_terms` and any sale or offer price feed the no-stack check; `certificationsClaims` is the only record source for a claim on the page. Costs, stock, packing time and shipping rates are not in the record.

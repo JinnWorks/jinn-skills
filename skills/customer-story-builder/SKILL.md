@@ -102,15 +102,17 @@ Each call adds to the procedure above; none replaces a step, and the story still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Drives |
 |------------------|--------|
-| `positioningWedge` | The fit test: does this customer prove the edge the brand claims? If the story proves a different buyer or use, say so in the hand-over; never bend the story to fit. Never pasted in as a headline. |
-| `tribes[]` | Which buyers the story speaks to: the customer's reason for buying set against each tribe's motivation. A tribe's name never appears in the story. |
-| `painPoints` | The before-state a prospect recognises; the customer's own words for the pain go first. |
-| `messagingPillars[]` | Which promise the result proves; it picks the lead quote and headline subject, never their wording. |
-| `brandEnemy` | The old way the customer left, for the why-they-chose part. Never a named competitor unless the customer named one. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice of the brand's own sentences, and casing, emoji and hashtags in posts. Customer quotes keep the customer's voice. |
-| `bannedWords[]` / `safeWords[]` | The hard filter on the brand's own sentences, and the words to reach for. |
+| `positioningWedge` · record `positioning` | The fit test: does this customer prove the edge the brand claims? If the story proves a different buyer or use, say so in the hand-over; never bend the story to fit. Never pasted in as a headline. |
+| `tribes[]` · record `customer_groups` | Which buyers the story speaks to: the customer's reason for buying set against each tribe's motivation. A tribe's name never appears in the story. |
+| `painPoints` · record `pain_points` | The before-state a prospect recognises; the customer's own words for the pain go first. |
+| `messagingPillars[]` · record `message_pillars` | Which promise the result proves; it picks the lead quote and headline subject, never their wording. |
+| `brandEnemy` · record `stands_against` | The old way the customer left, for the why-they-chose part. Never a named competitor unless the customer named one. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice of the brand's own sentences, and casing, emoji and hashtags in posts. Customer quotes keep the customer's voice. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The hard filter on the brand's own sentences, and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "customer case study", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself. A fact the user gave you stays in, used exactly and named as theirs. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any product claim** (what the product does or contains, a price, a certification) — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name from the record; on thin material, the product the customer used and what it is give the story its concrete detail. `heroIngredients` and `ingredientsContents` back what is in it, the notes' `price_single_unit` backs price, and `certificationsClaims` is the only record source for a benefit or certification claim. The customer's result stays theirs: it is never restated as a product claim. The notes' `review_themes_positive` and `review_themes_negative` are other buyers, never this customer's words.

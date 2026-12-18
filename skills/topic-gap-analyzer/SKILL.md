@@ -98,14 +98,16 @@ Two calls, same sequence as every skill in this repo:
 1. `get_token_context` → confirm the token and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+   On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 The standalone method above doesn't change — connecting changes what a gap is *worth*, not whether it's a gap:
 
 | Projection field | Drives |
 |-------------------|--------|
-| `positioningWedge` | Gaps that sit near the brand's chosen wedge outrank generic category topics of the same competitor coverage — a topic close to what the brand already claims to own is a faster, more credible fill than one adjacent to nothing it stands for. |
-| `messagingPillars[]` | Whether a gap reinforces a pillar the brand is actively trying to build, versus a topic disconnected from any stated pillar — reinforcing gaps move up. |
-| `painPoints` | A gap that directly answers a stated pain outranks one of similar competitor coverage that doesn't — it's closer to a buyer's actual question. |
-| `tribes[]` (`{name, description, motivation}`) | Which audience lens the gap list is read through — a topic that matters to the primary tribe outweighs one that doesn't, even at equal competitor coverage. |
+| `positioningWedge` · record `positioning` | Gaps that sit near the brand's chosen wedge outrank generic category topics of the same competitor coverage — a topic close to what the brand already claims to own is a faster, more credible fill than one adjacent to nothing it stands for. |
+| `messagingPillars[]` · record `message_pillars` | Whether a gap reinforces a pillar the brand is actively trying to build, versus a topic disconnected from any stated pillar — reinforcing gaps move up. |
+| `painPoints` · record `pain_points` | A gap that directly answers a stated pain outranks one of similar competitor coverage that doesn't — it's closer to a buyer's actual question. |
+| `tribes[]` · record `customer_groups` (`{name, description, motivation}`) | Which audience lens the gap list is read through — a topic that matters to the primary tribe outweighs one that doesn't, even at equal competitor coverage. |
 
 State which fields you used and that the ranking (not the gap-detection itself) is grounded in the brand's live DNA.
 

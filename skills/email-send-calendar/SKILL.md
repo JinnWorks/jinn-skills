@@ -90,14 +90,16 @@ Each call adds to the procedure above; none replaces a step, and the calendar st
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice, emoji, casing and sign-off. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `painPoints` | The doubt a reminder or a useful send answers. |
-| `tribes[]` / `demographicSpectrum` | Who is on the list, which moments fit, and the register per group. |
-| `messagingPillars[]` / `positioningWedge` | The thread behind a send, in the brand's phrases; never the opening. |
-| `industryCategory` | Which calendar moments fit and which to drop. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice, emoji, casing and sign-off. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `painPoints` · record `pain_points` | The doubt a reminder or a useful send answers. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who is on the list, which moments fit, and the register per group. |
+| `messagingPillars[]` · record `message_pillars` / `positioningWedge` · record `positioning` | The thread behind a send, in the brand's phrases; never the opening. |
+| `industryCategory` · record `category` | Which calendar moments fit and which to drop. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "email send calendar", "audience": "<the list, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become step 1 questions, range-level writing, or a proposed offer, never filled yourself. When its advice disagrees with this skill's rules on facts, claims, prices or proof, this skill's rules win.
 4. **Before any product fact** — `get_brand_products({ slug })` (Brand plan and up, when listed). Exact product names; `price_single_unit`, `subscription_terms` and `bundle_opportunities` back prices, multi-buys and the offers in step 1, worded as given; `ingredientsContents` and pack names back what is in a pack; `certificationsClaims` is the only source for a benefit claim; `review_themes_positive` and `review_themes_negative` choose what a send answers, never as quotes. A product's stock or seasonal label comes only from its own entry.

@@ -86,15 +86,17 @@ Each call adds to the procedure above; none replaces a step, and the post still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tonalAttributes[]` | The voice, bent to a post a reader stays with. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `slangPolicy` / `formattingConstraints` | Register, casing, emoji and headings. These override the defaults above. |
-| `painPoints` | The doubt a post answers; often the best topic angle for a bare ask. |
-| `tribes[]` / `demographicSpectrum` | Who reads, the register, and the shape. |
-| `positioningWedge` / `brandEnemy` | The take a point-of-view post argues; never pasted in as a line. |
-| `foundingStory` | The only source for the origin. Thin: no post tells one. |
+| `tonalAttributes[]` · record `tone` | The voice, bent to a post a reader stays with. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Register, casing, emoji and headings. These override the defaults above. |
+| `painPoints` · record `pain_points` | The doubt a post answers; often the best topic angle for a bare ask. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who reads, the register, and the shape. |
+| `positioningWedge` · record `positioning` / `brandEnemy` · record `stands_against` | The take a point-of-view post argues; never pasted in as a line. |
+| `foundingStory` · record `founding_story` | The only source for the origin. Thin: no post tells one. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "blog post", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself; the line is written without it, and a fact the post needs takes one line of the claims check. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the claims check in one line, outside its line limit.
 4. **Before any product fact** — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name. `heroIngredients` and `ingredientsContents` back what is in a product, `price_single_unit` its price, `bundle_opportunities` a pairing; `certificationsClaims` is the only record source for a benefit or certification claim; `review_themes_positive` and `review_themes_negative` choose which doubts a section answers, never as quotes. A null field means the post makes no claim of that kind from the record.

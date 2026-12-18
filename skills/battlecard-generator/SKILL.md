@@ -101,23 +101,25 @@ Each call adds to our half of the card; none replaces a step, and the card still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo. It holds no rival data:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Drives |
 |------------------|--------|
-| `positioningWedge` | The edge in step 3 and the top of "where we win". A fact to stand behind, never pasted in as "say this first". |
-| `messagingPillars[]` | Candidate win lines and the reason behind each reply. A pillar is not proof; it reaches "proof to use" only with a source. |
-| `painPoints` | The criteria the early questions plant. |
-| `brandEnemy` | The brand's stance on the old way, for the middle ground and a card against doing nothing. Never a fact about the named rival. |
-| `tribes[]` | Who the buyer is, to tune the lead and the questions. A tribe name never appears on the card. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice of the replies, kept in a rep's spoken register. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `positioningWedge` · record `positioning` | The edge in step 3 and the top of "where we win". A fact to stand behind, never pasted in as "say this first". |
+| `messagingPillars[]` · record `message_pillars` | Candidate win lines and the reason behind each reply. A pillar is not proof; it reaches "proof to use" only with a source. |
+| `painPoints` · record `pain_points` | The criteria the early questions plant. |
+| `brandEnemy` · record `stands_against` | The brand's stance on the old way, for the middle ground and a card against doing nothing. Never a fact about the named rival. |
+| `tribes[]` · record `customer_groups` | Who the buyer is, to tune the lead and the questions. A tribe name never appears on the card. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice of the replies, kept in a rep's spoken register. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **The brand's own rival record** (Brand plan and up, when listed) — `get_brand_dna` with `{ "slug" }`:
 
 | Field | Drives |
 |-------|--------|
-| `competitors` / `competitorTypes[]` | Whether this rival is in the brand's record, and its entry quoted as written. Never infer a threat level the entry does not state. |
-| `differentiationMatrix` | Candidate side-by-side rows and where the brand believes it wins. Each "them" cell still needs a source from step 1. |
-| `vulnerabilityWindows[]` | Openings the brand has logged, quoted as written, as a reason to decide now. Never infer urgency the entry does not state. |
+| `competitors` · record `competitors` / `competitorTypes[]` | Whether this rival is in the brand's record, and its entry quoted as written. Never infer a threat level the entry does not state. |
+| `differentiationMatrix` · record `differentiation` | Candidate side-by-side rows and where the brand believes it wins. Each "them" cell still needs a source from step 1. |
+| `vulnerabilityWindows[]` · record `vulnerability_windows` | Openings the brand has logged, quoted as written, as a reason to decide now. Never infer urgency the entry does not state. |
 | `competitiveIntel` | The date of the brand's competitive analysis, when present, printed beside the card's own date. |
 | `absentFields` | What the record does not hold. Name each empty rival field in the hand-over; never fill it. |
 

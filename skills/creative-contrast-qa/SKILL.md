@@ -111,11 +111,13 @@ Each call adds to the procedure above; none replaces a step, and the report stil
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Drives |
 |------------------|--------|
-| `brandName` / `officialName` | The exact spelling the brand name must have on the image. |
-| `formattingConstraints` | The casing and emoji the on-image copy follows, and that every fix keeps. |
-| `bannedWords[]` | Words that must not appear on the image; a hit is a finding. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The exact spelling the brand name must have on the image. |
+| `formattingConstraints` · record `writing_rules` | The casing and emoji the on-image copy follows, and that every fix keeps. |
+| `bannedWords[]` · record `words_to_avoid` | Words that must not appear on the image; a hit is a finding. |
 
    No other field changes a legibility check.
 3. **The brand's colours and logo rules**, each when listed:

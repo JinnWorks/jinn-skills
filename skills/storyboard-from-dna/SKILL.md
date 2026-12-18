@@ -95,6 +95,8 @@ On-screen text treatments and the end-card lockup use the DTCG color/type tokens
 
 **Product step (Brand plan and up, on top of any rung).** If `get_token_context` returned `tier: "brand"` or `"agency"` and `get_brand_products` appears in `tools/list`, call `get_brand_products({ slug })` and pick the SKU(s) the board features by `name`. Their `heroIngredients`, `formFactor` and `certificationsClaims` become the named product truth for the board. `certificationsClaims` is the only record source for a claim in on-screen text or voiceover: when it's null, the board uses no claim from the record and says so, and any claim the user supplies is marked user-supplied. Never invent one. `{ products: [] }` is a valid answer: say no products are captured for this brand and board from the user's concept. Below Brand tier the tool isn't listed: skip this step.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Source · field | Tier needed | Drives |
 |-----------------|-------------|--------|
 | `get_brand_products` — `formFactor` | Brand | The product shot: what the object physically is and how it's held, poured, or opened on screen. |
@@ -103,10 +105,10 @@ On-screen text treatments and the end-card lockup use the DTCG color/type tokens
 | `get_brand_design_tokens` — color / type (DTCG) | Connected and up; demo: opted-in brands only | On-screen text styling and end-card colors/type, verbatim. |
 | `get_brand_kit` — logo, wordmark, brand name | Brand | End-card / lower-third lockup. |
 | `get_brand_design_md` — layout & usage conventions | Connected and up; demo: opted-in brands only | Any documented motion, imagery, or type-on-video rules; overrides generic taste on conflict. |
-| `get_brand_dna_public` — `tonalAttributes` | Any | The continuity spine's "mood in 3 words" language. |
-| `get_brand_dna_public` — `archetype` | Any | The narrative stance — whose story this is and how it's told (a Hero-archetype brand boards differently than a Caregiver-archetype one telling the same concept). |
-| `get_brand_dna_public` — `messagingPillars` | Any | Which pillar the key shot has to visually carry. |
-| `get_brand_dna_public` — `tribes` / `painPoints` | Any | Who's in frame (if the board includes people) and what problem the story shows them solving. |
+| `get_brand_dna_public` — `tonalAttributes` · record `tone` | Any | The continuity spine's "mood in 3 words" language. |
+| `get_brand_dna_public` — `archetype` · record `archetype` | Any | The narrative stance — whose story this is and how it's told (a Hero-archetype brand boards differently than a Caregiver-archetype one telling the same concept). |
+| `get_brand_dna_public` — `messagingPillars` · record `message_pillars` | Any | Which pillar the key shot has to visually carry. |
+| `get_brand_dna_public` — `tribes` · record `customer_groups` / `painPoints` · record `pain_points` | Any | Who's in frame (if the board includes people) and what problem the story shows them solving. |
 
 Connected, the board's "on-brand" mood is the brand's own, and so are its colors wherever the design tools answered — taken from its record rather than inferred for it. State the rung you reached, and which design tools answered, in the storyboard's notes so the user can see which record fed it.
 

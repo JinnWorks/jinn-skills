@@ -74,14 +74,17 @@ Read the brand's real name and what it's actually known for straight from its ow
 
 1. Call **`get_token_context`** for the brand slug(s) (`brand_slugs`).
 2. Call **`get_brand_dna_public`** with `{ "slug": "<slug>" }`.
+
+   On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 3. Recalibrate against the projection:
 
 | Projection field | Drives |
 |-------------------|--------|
-| `brandName`, `officialName` | **Supplies** the canonical name for the entity-clarity check — is the piece naming the brand by its real, correctly-cased identity rather than a variant an engine can't confidently resolve. |
-| `messagingPillars[]` | Whether the piece's central claim lands inside territory the brand is actually known for, or drifts somewhere unrelated that dilutes what an engine would attribute to it. |
-| `tribes[]` / `painPoints` | Sharpens the target-question inference and which FAQ-shaped questions are worth adding — grounded in who the brand's real audience is. |
-| `tonalAttributes[]` | Calibrates the specificity check against this brand's actual register — a brand that's deliberately terse and plainspoken shouldn't be dinged for short declarative sentences the way a data-heavy brand's copy would be. |
+| `brandName`, `officialName` (absent on the new record: use `brandName`) | **Supplies** the canonical name for the entity-clarity check — is the piece naming the brand by its real, correctly-cased identity rather than a variant an engine can't confidently resolve. |
+| `messagingPillars[]` · record `message_pillars` | Whether the piece's central claim lands inside territory the brand is actually known for, or drifts somewhere unrelated that dilutes what an engine would attribute to it. |
+| `tribes[]` · record `customer_groups` / `painPoints` · record `pain_points` | Sharpens the target-question inference and which FAQ-shaped questions are worth adding — grounded in who the brand's real audience is. |
+| `tonalAttributes[]` · record `tone` | Calibrates the specificity check against this brand's actual register — a brand that's deliberately terse and plainspoken shouldn't be dinged for short declarative sentences the way a data-heavy brand's copy would be. |
 
 Boundary, restated: this rung checks whether claims are *stated* specifically, sourced, and attributed to the right entity — it still does not verify that a cited fact is *true*. Checking your own claims for evidence before they ship is `claim-provenance-checker`'s lane; checking what AI assistants already believe about the brand is `brand-fact-checker`'s lane.
 

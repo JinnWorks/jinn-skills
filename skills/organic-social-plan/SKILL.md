@@ -104,15 +104,17 @@ Each call adds to the procedure above; none replaces a step, and the plan and po
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tribes[]` / `demographicSpectrum` | Who the plan is written to, which platforms it uses, and who it is not for. A tribe's name never appears in a post. |
-| `painPoints` | The problems the stranger-useful posts solve. |
-| `messagingPillars[]` | What the themes rest on: a different pillar behind each theme. Never pasted in as a post. |
-| `positioningWedge` / `brandEnemy` | Why each theme is this brand's, and the point-of-view posts. Never a named competitor. |
-| `foundingStory` | The only source for an origin post. Empty or thin: no post tells an origin story. |
-| `tonalAttributes[]` / `safeWords[]` / `bannedWords[]` | The voice as written, the words to reach for, and the banned-words check. |
-| `slangPolicy` / `formattingConstraints` | Register, emoji, hashtags and casing, over the platform defaults. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who the plan is written to, which platforms it uses, and who it is not for. A tribe's name never appears in a post. |
+| `painPoints` · record `pain_points` | The problems the stranger-useful posts solve. |
+| `messagingPillars[]` · record `message_pillars` | What the themes rest on: a different pillar behind each theme. Never pasted in as a post. |
+| `positioningWedge` · record `positioning` / `brandEnemy` · record `stands_against` | Why each theme is this brand's, and the point-of-view posts. Never a named competitor. |
+| `foundingStory` · record `founding_story` | The only source for an origin post. Empty or thin: no post tells an origin story. |
+| `tonalAttributes[]` · record `tone` / `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | The voice as written, the words to reach for, and the banned-words check. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Register, emoji, hashtags and casing, over the platform defaults. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "organic social plan with posts", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a product, number, offer or claim a post wanted, never fill it yourself. A fact the user gave you stays in, used exactly and named as theirs. A fact nobody gave you stays out, and you tell the user the record is missing it. Its `linked_assets` are picture candidates. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before any product claim** (an ingredient, a certification, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means no post makes a claim of that kind from the record. The notes' `review_themes_positive` and `review_themes_negative` choose the stranger-useful posts and the doubts to answer, never as a quote.

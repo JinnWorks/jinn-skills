@@ -103,12 +103,14 @@ Each call adds to the procedure above; none replaces a step, and the read still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The name every surface should match, in the name check and the llms.txt `#` line. |
-| `industryCategory` / `mission` / `positioningWedge` | Whether the llms.txt summary says what the brand says it is. A fact to check against, never pasted in as the summary. |
-| `messagingPillars[]` | Whether the pages the llms.txt lists cover what the brand wants to be known for. |
-| `tonalAttributes[]` / `bannedWords[]` / `formattingConstraints` | The voice and hard filter for any rewritten line or description. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The name every surface should match, in the name check and the llms.txt `#` line. |
+| `industryCategory` · record `category` / `mission` · record `mission` / `positioningWedge` · record `positioning` | Whether the llms.txt summary says what the brand says it is. A fact to check against, never pasted in as the summary. |
+| `messagingPillars[]` · record `message_pillars` | Whether the pages the llms.txt lists cover what the brand wants to be known for. |
+| `tonalAttributes[]` · record `tone` / `bannedWords[]` · record `words_to_avoid` / `formattingConstraints` · record `writing_rules` | The voice and hard filter for any rewritten line or description. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "agent readiness audit" }`. Its `do` and `dont` lines become rules for the fix wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself in a fix block. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before any product field in a fix** — `get_brand_products({ slug })` (Brand plan and up, when listed). Take each product's exact name from the record and the notes' `price_single_unit` for price; compare them with the site's `Product` markup. Product facts come from that product's own record, never from brand-level text and never from another product.

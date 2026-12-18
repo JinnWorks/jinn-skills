@@ -76,13 +76,15 @@ Connecting sharpens claims **about the brand itself** — its founding, mission,
 1. `get_token_context` → confirm the token and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Grounds which claims |
 |-------------------|----------------------|
-| `brandName`, `officialName`, `foundingStory` | Identity and origin claims — is the founding story an about-to-publish claim states actually right, per the brand's own record |
-| `mission`, `coreValues`, `archetype` | "What we stand for" claims — checked against the documented mission and values instead of a paraphrase someone half-remembers |
-| `positioningWedge`, `brandEnemy` | Competitive-stance claims — does "how we win" match the brand's actual chosen wedge, or has the copy drifted from it |
-| `messagingPillars[]` (`{pillar, description}`) | Differentiator claims — is a stated strength one of the brand's real proof pillars, or an assertion with nothing behind it |
-| `painPoints`, `tribes[]` | Audience claims — does "who this is for" and "what it solves" match the documented pains and segments |
+| `brandName`, `officialName` (absent on the new record: use `brandName`), `foundingStory` · record `founding_story` | Identity and origin claims — is the founding story an about-to-publish claim states actually right, per the brand's own record |
+| `mission` · record `mission`, `coreValues` · record `core_values`, `archetype` · record `archetype` | "What we stand for" claims — checked against the documented mission and values instead of a paraphrase someone half-remembers |
+| `positioningWedge` · record `positioning`, `brandEnemy` · record `stands_against` | Competitive-stance claims — does "how we win" match the brand's actual chosen wedge, or has the copy drifted from it |
+| `messagingPillars[]` · record `message_pillars` (`{pillar, description}`) | Differentiator claims — is a stated strength one of the brand's real proof pillars, or an assertion with nothing behind it |
+| `painPoints` · record `pain_points`, `tribes[]` · record `customer_groups` | Audience claims — does "who this is for" and "what it solves" match the documented pains and segments |
 
 A claim that matches the record moves from Asserted toward Cited (cited against the brand's own DNA). A claim that *contradicts* the record is a stronger flag than a plain Unverifiable — it's not just unsourced, it's off-message. State which fields grounded which claims when you deliver: "Checked against `<brandName>`'s live Brand DNA for founding, positioning, and pillar claims."
 
