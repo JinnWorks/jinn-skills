@@ -11,7 +11,7 @@ Works in full with no Jinn connection: the user pastes the copy and states or de
 
 Connect a brand at [jinn.works/products/agents](https://jinn.works/products/agents) — once it's Connected, its live Brand DNA feeds this skill (and every skill in this catalog) automatically.
 
-Not this skill: a line-by-line red-line of a draft before it ships (`brand-guardrails-review`), whether copy reads as written by a machine (`brand-voice-checker`), rewriting a draft into the brand's voice with no audit (`brand-voice-rewrite`), sourcing each claim in a document (`claim-provenance-checker`), what AI assistants say about the brand (`brand-fact-checker`), writing the strategy itself (`positioning-one-pager`, `messaging-framework`).
+Not this skill: a line-by-line red-line of a draft before it ships (`brand-guardrails-review`), whether copy reads as written by a machine (`brand-voice-checker`), sourcing each claim in a document (`claim-provenance-checker`), what AI assistants say about the brand (`brand-fact-checker`), writing the strategy itself (`positioning-one-pager`, `messaging-framework`).
 
 ## Procedure (standalone — no Jinn connection needed)
 
