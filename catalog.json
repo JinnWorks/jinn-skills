@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 115,
+  "count": 118,
   "skills": [
     {
       "name": "ad-copy-variants",
@@ -233,6 +233,11 @@
       "category": "email-and-sms"
     },
     {
+      "name": "email-template-design",
+      "description": "Design your email template so every send looks like you: one reusable layout delivered as HTML that pastes into any email platform (tables and inline styles, built to hold up in the major mail apps, in light and dark, with pictures on or off), with the blocks named (header, hero, text block, product row, button, footer) and built from your colours, fonts and logo rules. You also get a block-by-block guide for building the next email from the same parts, which blocks make a newsletter, a sale or a plain letter, and a plain list of any colour or font that is a stand-in until you confirm it. Use when your emails look generic or never match each other, when you are setting up or moving email platforms, or when a template breaks in a mail app. This builds the layout, not the words: for a flow's emails use lifecycle-email-program or email-sequence; for this week's edition use newsletter-edition; for order and shipping emails use order-notification-emails; for a web page, deck or carousel use on-brand-artifact-builder. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "email-and-sms"
+    },
+    {
       "name": "giveaway-kit",
       "description": "Get a giveaway ready to run: the way people enter, chosen for your goal (followers, email sign-ups, or both), the official rules in plain words, and every post and email written out. You get the launch post and story frames, the reminder and last-call posts, the entry email, the winner announcement, a day-by-day run from opening to follow-up, a fair draw with a record of the pick, the prize valued from your real prices, a rule that keeps prize hunters off your list, and a short list of the lines a lawyer or the platform's current rules must confirm. Works for prize draws on social or your own site, photo contests, and joint draws with a partner already agreed. For finding a brand to partner with, use brand-collab-plan. For a single post or caption, use social-posts. For a free download in exchange for emails, use lead-magnet. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "launches-and-promotions"
@@ -453,6 +458,11 @@
       "category": "partners-and-programs"
     },
     {
+      "name": "retail-launch-support",
+      "description": "Help a product sell once shops have it on the shelf, so they order again: the first eight weeks after stock lands, every piece written out. You get a dated run of who does what (you, the shop, by when), a shelf talker cut for each fixture, a one-page product sheet shop staff can read in a minute, a demo or tasting day plan with the 20-second talk, the 'now in these shops' announcement for your email list, social and site, a sell-through check you run by texting each shop (no store data needed) with the sum worked and a call on every shop, and the note to send a shop that is due to order again or is selling slowly. For a small brand newly stocked in independents or a small chain. For wholesale prices, minimums, terms and the line sheet, use wholesale-program-kit. For winning a buyer who has not ordered, use sales-collateral-set or outbound-message-writer. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
       "name": "retargeting-sequence",
       "description": "Get the paid ads people see after they visit your site and leave without buying: who sees what and for how long (cart, pricing, product and all-visitor windows), the message and proof at each stage, how often each person sees an ad and when they drop out, and every ad written out stage by stage. Use when you want a retargeting sequence for site visitors on Meta, Google, TikTok or LinkedIn. For one set of ad copy to test, use ad-copy-variants. For still ads specified for a designer, use static-ad-concepts. For a store's automated emails, use lifecycle-email-program. For one email sequence, use email-sequence. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "ads-and-creative"
@@ -485,6 +495,11 @@
     {
       "name": "shoot-brief-builder",
       "description": "Turn a product and an idea into a finished photo shoot brief a photographer, stylist or AI image tool can work from without a call: the look locked once so every shot matches, a shot list where every shot has a home, props in and out, the day's order and the delivery specs. Covers a full shoot day, a marketplace listing set (Amazon, Etsy, Shopify), a lifestyle shoot with people, a phone shoot by the founder and an AI image shoot. Use before any stills shoot, by camera or AI render. For a shot-by-shot board for a video, use storyboard-from-dna. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "ads-and-creative"
+    },
+    {
+      "name": "shopping-feed-optimizer",
+      "description": "Fix the product feed behind Google Shopping and Meta catalog ads: for every product and variant, the feed title, description, product type and key attributes, written to the limits and required fields Google Merchant Center and Meta have published, as rows ready to paste into a feed sheet. Every flavor, shade, size and pack gets its own title that says what the thing is and which one, the required fields still missing are named row by row, pasted disapprovals and warnings each get a cause and a fix, and barcodes, multipacks and bundles follow the published rules, never a guess. Use when products look wrong, all read the same or get disapproved in Shopping or catalog ads, or a new range needs feed rows. For store and marketplace listings, use product-listing-writer. For whether a finished ad will be rejected, use ad-policy-check. For pixel events and tagged links, use tracking-plan. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "ads-and-creative"
     },
     {
