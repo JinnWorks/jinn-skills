@@ -1,6 +1,6 @@
 # Jinn Skills
 
-118 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
+117 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
 
 - **Standalone:** a complete, client-ready deliverable from the skill's own procedure.
 - **Connected (Jinn MCP):** the same deliverable, anchored to a brand's actual positioning wedge, banned words, audience tribes, and messaging pillars.
@@ -151,7 +151,6 @@ How it was measured, the requests, the answer key and every session's result are
 | `blog-post-writer` | A finished long-form article for your website's blog, ready to paste: the title, an opening that answers at once, sections that each make a point and a call to action, then the search title, description and web address, links to add, an email and social cut, and a check of every product or health line |
 | `product-naming` | A name for a new flavor, shade, scent or line, picked and shown on the pack and in a launch line, with a ranked shortlist of five checked against your range, six to eight more names by idea, and the checks to run before you commit |
 | `email-template-design` | One reusable email template as HTML that pastes into any email platform: your colours, fonts and logo rules listed once at the top, a header, hero, text block, product row, button and footer you can reuse for every send, a guide to each block, and a plain list of any value that is a stand-in |
-| `retail-launch-support` | The first eight weeks after shops stock you, written out: a dated run of who does what, a shelf talker, a staff product sheet, a demo-day plan, the where-to-buy announcement, a sell-through check by text with a call on every shop, and the reorder notes |
 | `shopping-feed-optimizer` | Feed rows for Google Shopping and Meta catalog ads, ready to paste: a distinct title for every flavor, shade, size and pack, descriptions, product type and attributes to each channel's published limits, a cause and fix for each disapproval, and a row-by-row list of what the store still has to supply |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
@@ -159,7 +158,7 @@ Personas — 29 installable marketing agents, each complete on its own and sharp
 <!-- categories:start -->
 ## Skill categories
 
-All 118 skills install together; these categories only group them by job.
+All 117 skills install together; these categories only group them by job.
 
 | Category | For | Skills |
 |----------|-----|--------|
@@ -171,7 +170,7 @@ All 118 skills install together; these categories only group them by job.
 | **Launches and promotions** | Launches, sales, preorders, giveaways and press | `product-launch-playbook`, `launch-readiness-scorecard`, `seasonal-sale-kit`, `preorder-kit`, `new-product-test-plan`, `crowdfunding-campaign-kit`, `giveaway-kit`, `campaign-brief`, `press-pitch-and-release`, `interview-prep` |
 | **Search and AI visibility** | Google, AI assistants and how they read your site | `site-seo-audit`, `seo-content-brief`, `programmatic-seo-planner`, `topical-authority-mapper`, `topic-gap-analyzer`, `aeo-formatter`, `citability-checker`, `query-fanout-explorer`, `citation-source-mapper`, `ai-visibility-snapshot`, `brand-fact-checker`, `llms-txt-generator`, `agent-access-checker`, `agent-readiness-checker` |
 | **Competitors and market** | Rivals, the market and which move to make | `competitor-positioning-map`, `competitor-profiler`, `battlecard-generator`, `market-map-lite`, `pricing-page-teardown`, `comparison-page`, `ad-teardown`, `review-to-adcopy`, `social-listening-brief`, `marketing-ideas-shortlist`, `marketing-decision` |
-| **Partners and programs** | Affiliates, referrals, loyalty, wholesale, creators and outreach | `affiliate-program`, `referral-program`, `loyalty-program`, `wholesale-program-kit`, `retail-launch-support`, `brand-collab-plan`, `creator-brief-pack`, `creator-vetting`, `outbound-message-writer`, `sales-collateral-set`, `customer-story-builder` |
+| **Partners and programs** | Affiliates, referrals, loyalty, wholesale, creators and outreach | `affiliate-program`, `referral-program`, `loyalty-program`, `wholesale-program-kit`, `brand-collab-plan`, `creator-brief-pack`, `creator-vetting`, `outbound-message-writer`, `sales-collateral-set`, `customer-story-builder` |
 | **Review and checks** | Check work before it ships | `suite-orchestrator`, `brand-guardrails-review`, `brand-voice-checker`, `brand-messaging-audit`, `pre-post-check`, `claim-provenance-checker` |
 <!-- categories:end -->
 
