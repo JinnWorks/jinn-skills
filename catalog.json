@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 117,
+  "count": 119,
   "skills": [
     {
       "name": "ad-copy-variants",
@@ -193,6 +193,11 @@
       "category": "social-and-content"
     },
     {
+      "name": "corporate-gifting-program",
+      "description": "Set up bulk gift orders for companies that want your products as client or staff gifts: gift options built from your real products, quantity price tiers worked from your shelf prices with the sum shown so you can check each tier against your cost, the custom note card, the packaging options, order-by dates counted back from the day the gifts must arrive, delivery to one office or to many addresses, and payment and change terms. You get the terms on one screen, the price sheet, the order-by calendar, the order form an office fills in, the corporate gifts page for your site, the email to offices, note-card wording, the reply to 'do you do bulk orders?' and a worked quote for one enquiry. For Christmas, year-end, thank-yous and new-starter gifts. For shops that resell your products, use wholesale-program-kit. For a Christmas sale to the public, use seasonal-sale-kit. For cold emails to companies that have not asked, use outbound-message-writer. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
       "name": "creative-contrast-qa",
       "description": "Check whether the words on one finished ad, pin, story, Reel or carousel can actually be read: text over a face or the product, contrast worked out from real colours, copy hidden under the platform's own buttons and bars, type shrunk too small or cut, and on-image words that are misspelt or were never approved. Returns a pass, flag or fail verdict with one exact fix per problem. Use before a creative runs, not to judge its idea or its voice. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "ads-and-creative"
@@ -371,6 +376,11 @@
       "name": "outbound-message-writer",
       "description": "Write finished one-to-one outreach in a brand's voice to people who do not know you yet: a first cold email and its follow-ups, a LinkedIn connection note or message, a pitch to a stockist, partner, creator or agency prospect, or the answer to a prospect's reply. Each message opens on the person, carries one proof and one ask, and fits its channel. Use when you have the prospect facts and need words to send; it never sends and never looks people up. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "partners-and-programs"
+    },
+    {
+      "name": "packaging-copy-kit",
+      "description": "Write the words printed on a physical pack before it goes to print: a box, carton, pouch or sleeve, or the label on a can, bottle, jar or tube. You get the finished copy panel by panel (front, back, sides, top or flap, and the legal block), the list of what the label must carry for your product type, with the official page behind each line for US food, cosmetics and supplement claims and for EU food, and who to ask anywhere else, a check of every claim on the pack (keep, reword or cut, with the line to print instead), and the print brief and schedule for your designer and printer. Covers a new pack, the label for a new variant, a rewrite before a reprint, a new market, and 'can we print this line on the pack?'. Only for printed packaging. For naming a new flavour, scent or shade, use product-naming. For online store and marketplace listings, use product-listing-writer. For a standing sheet of what the brand may claim anywhere, use claims-registry. For how the pack looks, use brand-story. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
     },
     {
       "name": "pin-brief-generator",
