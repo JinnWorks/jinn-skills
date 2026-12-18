@@ -1,6 +1,6 @@
 # Jinn Skills
 
-115 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
+117 open, MIT-licensed marketing skills for AI agents (Claude Code, Codex, Cursor). Each skill produces a complete, client-ready deliverable **on its own** — and gets sharper when you connect it to Jinn's Brand DNA over MCP, drawing on a real brand's recorded positioning, voice, and strategy.
 
 - **Standalone:** a complete, client-ready deliverable from the skill's own procedure.
 - **Connected (Jinn MCP):** the same deliverable, anchored to a brand's actual positioning wedge, banned words, audience tribes, and messaging pillars.
@@ -150,20 +150,22 @@ How it was measured, the requests, the answer key and every session's result are
 | `cancel-and-payment-recovery` | Your subscription's cancel flow and failed-payment emails written out in full: a why-are-you-leaving picker, a save offer matched to each reason, the confirmation screen and email, and the timed emails and account notice that bring back customers whose card failed |
 | `blog-post-writer` | A finished long-form article for your website's blog, ready to paste: the title, an opening that answers at once, sections that each make a point and a call to action, then the search title, description and web address, links to add, an email and social cut, and a check of every product or health line |
 | `product-naming` | A name for a new flavor, shade, scent or line, picked and shown on the pack and in a launch line, with a ranked shortlist of five checked against your range, six to eight more names by idea, and the checks to run before you commit |
+| `email-template-design` | One reusable email template as HTML that pastes into any email platform: your colours, fonts and logo rules listed once at the top, a header, hero, text block, product row, button and footer you can reuse for every send, a guide to each block, and a plain list of any value that is a stand-in |
+| `shopping-feed-optimizer` | Feed rows for Google Shopping and Meta catalog ads, ready to paste: a distinct title for every flavor, shade, size and pack, descriptions, product type and attributes to each channel's published limits, a cause and fix for each disapproval, and a row-by-row list of what the store still has to supply |
 
 Personas — 29 installable marketing agents, each complete on its own and sharper with a brand connected — live in [`agents/`](./agents/).
 
 <!-- categories:start -->
 ## Skill categories
 
-All 115 skills install together; these categories only group them by job.
+All 117 skills install together; these categories only group them by job.
 
 | Category | For | Skills |
 |----------|-----|--------|
 | **Brand foundation** | Who you are, who you sell to and what you say | `know-your-brand-dna`, `brand-context-injector`, `product-truth-sheet`, `brand-story`, `brand-voice-guide`, `launch-positioning`, `positioning-audit`, `positioning-one-pager`, `messaging-framework`, `value-proposition`, `ideal-customer-profile`, `buyer-persona-generator`, `buyer-snapshot`, `claims-registry` |
 | **Social and content** | Posts, blogs, calendars and content ideas | `social-posts`, `content-ideas`, `content-strategy`, `calendar-planner`, `content-rotation`, `organic-social-plan`, `content-atomizer`, `content-brief`, `hook-and-lede-writer`, `comment-replies`, `content-cadence-grader`, `blog-post-writer`, `community-value-planner` |
-| **Email and SMS** | Flows, sends, newsletters, popups and texts | `email-sequence`, `lifecycle-email-program`, `email-send-calendar`, `order-notification-emails`, `popup-and-signup-copy`, `lead-magnet`, `sms-program`, `cancel-and-payment-recovery`, `newsletter-edition`, `messaging-ab-tester` |
-| **Ads and creative** | Paid ads, video, shoots and creative checks | `ad-copy-variants`, `ad-policy-check`, `static-ad-concepts`, `video-ad-plan`, `retargeting-sequence`, `creative-contrast-qa`, `swipe-brief-builder`, `ugc-script-writer`, `video-hook-analyzer`, `storyboard-from-dna`, `shoot-brief-builder`, `pin-brief-generator`, `offer-angle-generator`, `on-brand-artifact-builder` |
+| **Email and SMS** | Flows, sends, newsletters, popups and texts | `email-sequence`, `lifecycle-email-program`, `email-send-calendar`, `order-notification-emails`, `email-template-design`, `popup-and-signup-copy`, `lead-magnet`, `sms-program`, `cancel-and-payment-recovery`, `newsletter-edition`, `messaging-ab-tester` |
+| **Ads and creative** | Paid ads, video, shoots and creative checks | `ad-copy-variants`, `ad-policy-check`, `shopping-feed-optimizer`, `static-ad-concepts`, `video-ad-plan`, `retargeting-sequence`, `creative-contrast-qa`, `swipe-brief-builder`, `ugc-script-writer`, `video-hook-analyzer`, `storyboard-from-dna`, `shoot-brief-builder`, `pin-brief-generator`, `offer-angle-generator`, `on-brand-artifact-builder` |
 | **Store and product pages** | Listings, product pages, site copy and store measurement | `product-listing-writer`, `product-page-audit`, `homepage-audit`, `landing-page-copy`, `product-answers`, `review-requests-and-replies`, `site-test-plan`, `tracking-plan`, `offer-rebuild`, `product-naming`, `one-pager-builder`, `customer-survey-kit`, `tiktok-shop-content-plan` |
 | **Launches and promotions** | Launches, sales, preorders, giveaways and press | `product-launch-playbook`, `launch-readiness-scorecard`, `seasonal-sale-kit`, `preorder-kit`, `new-product-test-plan`, `crowdfunding-campaign-kit`, `giveaway-kit`, `campaign-brief`, `press-pitch-and-release`, `interview-prep` |
 | **Search and AI visibility** | Google, AI assistants and how they read your site | `site-seo-audit`, `seo-content-brief`, `programmatic-seo-planner`, `topical-authority-mapper`, `topic-gap-analyzer`, `aeo-formatter`, `citability-checker`, `query-fanout-explorer`, `citation-source-mapper`, `ai-visibility-snapshot`, `brand-fact-checker`, `llms-txt-generator`, `agent-access-checker`, `agent-readiness-checker` |
