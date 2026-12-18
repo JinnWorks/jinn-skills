@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 121,
+  "count": 119,
   "skills": [
     {
       "name": "ad-copy-variants",
@@ -488,11 +488,6 @@
       "category": "partners-and-programs"
     },
     {
-      "name": "sampling-program-kit",
-      "description": "Run a sampling program that turns samples into sales, for a product you already sell: who gets samples and how many, what one sample really costs you, how many samples one sale has to pay for, and a keep-or-stop line fixed before the first one goes out. You get the plan on one screen with the sum worked from your own prices, the sample card with its offer and its QR or code, one code per place you hand them out, the words to say at a tasting table, the follow-up messages, and the count sheet that shows what each place sold. Covers tasting and demo days at shops, markets and events, a sample slipped into every order, and samples posted to people who ask. For testing whether to make a new product, or which of several to make, use new-product-test-plan. For a prize draw, use giveaway-kit. For sending product to creators, use creator-brief-pack. For asking for reviews, use review-requests-and-replies. Sharpest when connected to Jinn's Brand DNA over MCP.",
-      "category": "launches-and-promotions"
-    },
-    {
       "name": "seasonal-sale-kit",
       "description": "Plan a whole seasonal sale and get it ready to run: Black Friday, Christmas, Mother's Day, a summer or birthday sale. First the dated run, counted back from the sale and the last day to order for delivery, with every message written out (teaser, early access, launch, mid-sale, last chance, thank-you) for email, text, social and the site banner. Then the offer and its floor worked from your real prices, what is in and out, the site checklist, a day-before ready check and how the sale ends. For one brief a team builds a campaign from, use campaign-brief. For whether one discount pays, or a better offer, use offer-rebuild. For a month of content slots, use calendar-planner. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "launches-and-promotions"
@@ -576,11 +571,6 @@
       "name": "tracking-plan",
       "description": "Know which posts, emails, ads, creators and partners actually bring sales, and check your store is counting them. You get a link sheet with every link for your channels already tagged and one naming rule everyone follows (newsletters, creators, podcasts, affiliates and printed QR codes included), the store events to count from product view to purchase and refund, step-by-step set-up for Shopify or WooCommerce with Google and Meta, and a test purchase with what you should see in each tool, so you know the numbers are real before you trust them. For one creator's deal and its code, use creator-brief-pack. For reading the site for Google search, use site-seo-audit. For testing two message versions, use messaging-ab-tester. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "store-and-product-pages"
-    },
-    {
-      "name": "trade-show-kit",
-      "description": "Get ready for a trade show where shop buyers walk the aisles: the show special for orders written at your table, worked from your wholesale price with its cost to you and one end date; what to take, sized to the table; the banner line and the words to say, from the first question to the close, with a spoken answer for what buyers ask (price, margin, minimum, lead time, who else stocks it); one lead sheet that grades every buyer A, B or C in under a minute; the follow-up message for each grade with the day it sends; the invite to buyers you already know; and the show-day running order with who does what. Also sorts a pile of cards after a show. For gift, food, beauty and home brands taking a table or stand to win stockists. For wholesale prices, terms, the line sheet and the order form, use wholesale-program-kit. For a buyer deck, handout or leave-behind, use sales-collateral-set, or one-pager-builder for one designed page. For cold emails to buyers you have not met, use outbound-message-writer. Sharpest when connected to Jinn's Brand DNA over MCP.",
-      "category": "partners-and-programs"
     },
     {
       "name": "ugc-script-writer",
