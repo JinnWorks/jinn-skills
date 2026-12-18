@@ -91,15 +91,17 @@ Each call adds to the procedure above; none replaces a step, and the map still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | The category words in the questions, and the check that an assistant read the category the same way. |
-| `brandName` / `officialName` | The names searched on every source, so a short name does not cause a false "absent". Never in a question that is not about the brand. |
-| `tribes[]` / `painPoints` | Who the questions are written for, and the problem questions in the buyer's own words. Tribe names never appear in a question or the plan. |
-| `positioningWedge` | Which "best for" and comparison questions to run: the ground the brand says it wins on. Never pasted into a question. |
-| `brandEnemy` | The old way, for an "alternatives to" or problem question. Never treated as a named rival. |
-| `messagingPillars[]` | Breaks ties when ranking: a source on a question near a pillar ranks above an equal one. Brand text, not proof of a fact. |
-| `bannedWords[]` / `tonalAttributes[]` / `formattingConstraints` | The wording of the read and the plan, and the avoid-list check on listing wording in step 4. |
+| `industryCategory` · record `category` | The category words in the questions, and the check that an assistant read the category the same way. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The names searched on every source, so a short name does not cause a false "absent". Never in a question that is not about the brand. |
+| `tribes[]` · record `customer_groups` / `painPoints` · record `pain_points` | Who the questions are written for, and the problem questions in the buyer's own words. Tribe names never appear in a question or the plan. |
+| `positioningWedge` · record `positioning` | Which "best for" and comparison questions to run: the ground the brand says it wins on. Never pasted into a question. |
+| `brandEnemy` · record `stands_against` | The old way, for an "alternatives to" or problem question. Never treated as a named rival. |
+| `messagingPillars[]` · record `message_pillars` | Breaks ties when ranking: a source on a question near a pillar ranks above an equal one. Brand text, not proof of a fact. |
+| `bannedWords[]` · record `words_to_avoid` / `tonalAttributes[]` · record `tone` / `formattingConstraints` · record `writing_rules` | The wording of the read and the plan, and the avoid-list check on listing wording in step 4. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "citation source map", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself; name it in the check list. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **The rivals** (Brand plan and up, when listed) — `get_brand_dna({ slug })`: `competitors` gives the rivals for comparison questions and the rival column. A rival named in two or more captured answers joins the column even when the record does not list it.

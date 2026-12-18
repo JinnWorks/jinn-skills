@@ -99,14 +99,16 @@ Each call adds to the procedure above; none replaces a step, and the plan still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `messagingPillars[]` | The themes the span returns to: spread slots across them so a week is not one note on repeat. Never pasted in as an angle or an opening line. |
-| `positioningWedge` | The edge behind promo angles. A fact to stand behind, never an angle line. |
-| `painPoints` | Problems that useful and promo angles open on, in the audience's words. |
-| `tribes[]` | Who each slot is for. With no platform named, they decide the platforms. Their names stay out of the grid. |
-| `tonalAttributes[]` / `safeWords[]` / `bannedWords[]` | The voice of every angle line and post, and the banned-words check. |
-| `slangPolicy` / `formattingConstraints` | Casing and naming, and what `social-posts` must follow. |
+| `messagingPillars[]` · record `message_pillars` | The themes the span returns to: spread slots across them so a week is not one note on repeat. Never pasted in as an angle or an opening line. |
+| `positioningWedge` · record `positioning` | The edge behind promo angles. A fact to stand behind, never an angle line. |
+| `painPoints` · record `pain_points` | Problems that useful and promo angles open on, in the audience's words. |
+| `tribes[]` · record `customer_groups` | Who each slot is for. With no platform named, they decide the platforms. Their names stay out of the grid. |
+| `tonalAttributes[]` · record `tone` / `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | The voice of every angle line and post, and the banned-words check. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Casing and naming, and what `social-posts` must follow. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "posting plan", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a product, date or claim a slot wanted, never fill it yourself. A fact the user gave you stays in, used exactly and named as theirs. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **The roster and product facts** — `get_brand_products({ slug })` (Brand plan and up, when listed). Its products are the candidate properties when the user named none; say which you took. When the user named them, still read each one's record for stock, season and any live offer or code, and apply them as in step 2. Last-promoted dates never come from the record: they come from the user or the log. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in a product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a benefit or result claim. A null field means no angle or post makes a claim of that kind from the record.

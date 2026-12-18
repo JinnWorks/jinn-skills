@@ -109,15 +109,17 @@ Each call adds to the procedure above; none replaces a step, and the audit still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo. The stated position is the thing under audit, not the rubric:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | The position the brand believes it holds: run it through every test, and set the read-aloud gap between it and the first screen. |
-| `brandEnemy` | A candidate for "instead of what". Test it: an old way no buyer is choosing is no alternative. |
-| `tribes[]` / `painPoints` / `demographicSpectrum` | Who it is for. Test the copy against them; a gap between the record's buyer and the page's is a finding. |
-| `industryCategory` | The category the buyer files the brand under, and the field for "could a rival say it". |
-| `messagingPillars[]` | The reasons to believe: each is checked for whether it is different or what every brand in the category says. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice and form of every rewritten line. |
-| `bannedWords[]` / `safeWords[]` | The avoid-list check and words the rewrite reaches for. |
+| `positioningWedge` · record `positioning` | The position the brand believes it holds: run it through every test, and set the read-aloud gap between it and the first screen. |
+| `brandEnemy` · record `stands_against` | A candidate for "instead of what". Test it: an old way no buyer is choosing is no alternative. |
+| `tribes[]` · record `customer_groups` / `painPoints` · record `pain_points` / `demographicSpectrum` · record `demographic_spectrum` | Who it is for. Test the copy against them; a gap between the record's buyer and the page's is a finding. |
+| `industryCategory` · record `category` | The category the buyer files the brand under, and the field for "could a rival say it". |
+| `messagingPillars[]` · record `message_pillars` | The reasons to believe: each is checked for whether it is different or what every brand in the category says. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice and form of every rewritten line. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The avoid-list check and words the rewrite reaches for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call: `{ "slug", "task": "<the ask in plain words>", "format": "positioning audit and rewrite", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` go in the note; never fill them yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **The brand's recorded rivals** (Brand plan and up, when listed) — `get_brand_dna({ slug })`. `competitors` and `competitorTypes[]` are rivals for "could a rival say it", quoted as written; the note says once they are the brand's own record, not verified market fact. Where the user names other rivals, theirs win.

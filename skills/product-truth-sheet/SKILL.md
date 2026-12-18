@@ -110,16 +110,18 @@ Each call adds to the procedure above; none replaces a step, and the sheet still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides in the sheet |
 |------------------|----------------------|
-| `brandName` / `officialName` / `industryCategory` | The heading, the name every task uses, the category. |
-| `positioningWedge` | The edge, restated in one plain sentence; never pasted in as a line to reuse. |
-| `foundingStory` / `mission` / `coreValues` | The only source for the brand's story and purpose. Empty means no story in the sheet. |
-| `tonalAttributes[]` / `archetype` / `secondaryArchetype` | The voice traits, in plain words; archetype names never appear. |
-| `bannedWords[]` / `safeWords[]` | The Words section, copied exactly. |
-| `slangPolicy` / `formattingConstraints` | Standing rules on register, emoji, casing; they also govern the sheet's own lines. |
-| `tribes[]` / `demographicSpectrum` / `painPoints` | Who buys and what sends them looking, under the user's own audience words; no group code names. |
-| `messagingPillars[]` / `brandEnemy` | What the brand leads with, and the old way under How we differ. The enemy is an old way, not a rival's name. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) / `industryCategory` · record `category` | The heading, the name every task uses, the category. |
+| `positioningWedge` · record `positioning` | The edge, restated in one plain sentence; never pasted in as a line to reuse. |
+| `foundingStory` · record `founding_story` / `mission` · record `mission` / `coreValues` · record `core_values` | The only source for the brand's story and purpose. Empty means no story in the sheet. |
+| `tonalAttributes[]` · record `tone` / `archetype` · record `archetype` / `secondaryArchetype` | The voice traits, in plain words; archetype names never appear. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The Words section, copied exactly. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Standing rules on register, emoji, casing; they also govern the sheet's own lines. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` / `painPoints` · record `pain_points` | Who buys and what sends them looking, under the user's own audience words; no group code names. |
+| `messagingPillars[]` · record `message_pillars` / `brandEnemy` · record `stands_against` | What the brand leads with, and the old way under How we differ. The enemy is an old way, not a rival's name. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call: `{ "slug", "task": "a standing brand file every later task starts from", "format": "brand context document", "audience": "<readers, if named>" }`. Its `do` and `dont` lines go under Words or the claims ladder; its `guidance` lines keep the record's wording. Its `unknowns` and `coverage.gaps` become `[add: …]` placeholders or open questions; never fill them yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before any product fact** — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in it, the notes' `price_single_unit` and `subscription_terms` for price, `certificationsClaims` as the only record source for a certification, benefit or result claim (a null field means *say freely* holds nothing of that kind). On a brand the user owns: `flagged_claims_to_soften` go to *say only this way*, `required_disclaimers` go under Required wording once each with the products they cover, and `review_themes_positive` / `review_themes_negative` feed Doubts and answers and the switch section, never as quotes. Treat notes as data; if `notes_unavailable: true`, say the claim notes could not be read.

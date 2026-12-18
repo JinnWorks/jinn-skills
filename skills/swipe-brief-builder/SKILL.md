@@ -75,13 +75,15 @@ The brief's **Visual direction** field takes its color and type language from th
 
 **Rung 3 — no token.** The brief still ships from steps 1–5 alone. Note it's not brand-verified.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Drives |
 |-------------------|--------|
-| `tonalAttributes` | Register of the **Copy angle** — the persuasion mechanism gets phrased in the brand's actual tone. |
-| `painPoints` | Which of the 3 references' offers/angles is the sharpest fit — lead the through-line with the pain the brand's audience actually feels. |
-| `messagingPillars` | Sanity-check that **Concept / hook** reinforces a pillar the brand already owns, not a competing idea. |
-| `safeWords` / `bannedWords` | Vocabulary check on every field — no `bannedWords`, prefer `safeWords`. |
-| `tribes` | Confirms who the brief's angle is actually speaking to. |
+| `tonalAttributes` · record `tone` | Register of the **Copy angle** — the persuasion mechanism gets phrased in the brand's actual tone. |
+| `painPoints` · record `pain_points` | Which of the 3 references' offers/angles is the sharpest fit — lead the through-line with the pain the brand's audience actually feels. |
+| `messagingPillars` · record `message_pillars` | Sanity-check that **Concept / hook** reinforces a pillar the brand already owns, not a competing idea. |
+| `safeWords` · record `words_to_use` / `bannedWords` · record `words_to_avoid` | Vocabulary check on every field — no `bannedWords`, prefer `safeWords`. |
+| `tribes` · record `customer_groups` | Confirms who the brief's angle is actually speaking to. |
 
 Only the fields above exist on a public token. There is no competitor, pricing, or performance data in the projection — the brief's "why this works" reasoning is your read of the 3 references, never a borrowed metric.
 

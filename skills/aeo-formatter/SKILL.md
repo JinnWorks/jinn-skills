@@ -94,15 +94,18 @@ On its own, the rewrite holds one named subject consistent and keeps the page's 
 
 1. Call **`get_token_context`** for the brand slug(s) (`brand_slugs`).
 2. Call **`get_brand_dna_public`** with `{ "slug": "<slug>" }`.
+
+   On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 3. Recalibrate against the projection:
 
 | Projection field | Drives |
 |-------------------|--------|
-| `brandName`, `officialName` | **Supplies** the name for the entity-clarity pass — every section names the brand by its real, correctly-cased identity. |
-| `messagingPillars[]` | Which claims the rewrite foregrounds in the answer-first openings — the page argues the brand's actual recorded position. |
-| `tribes[]` / `painPoints` | Sharpens the inferred target question per section and which FAQ-shaped questions are worth adding, grounded in who the brand's real audience is. |
-| `tonalAttributes[]` | The register the rewrite is written in — restructuring for extraction never means flattening the brand's actual voice into generic AEO-speak. |
-| `bannedWords[]` | Hard filter on the rewrite — no line uses one; flag it if the original page already does. |
+| `brandName`, `officialName` (absent on the new record: use `brandName`) | **Supplies** the name for the entity-clarity pass — every section names the brand by its real, correctly-cased identity. |
+| `messagingPillars[]` · record `message_pillars` | Which claims the rewrite foregrounds in the answer-first openings — the page argues the brand's actual recorded position. |
+| `tribes[]` · record `customer_groups` / `painPoints` · record `pain_points` | Sharpens the inferred target question per section and which FAQ-shaped questions are worth adding, grounded in who the brand's real audience is. |
+| `tonalAttributes[]` · record `tone` | The register the rewrite is written in — restructuring for extraction never means flattening the brand's actual voice into generic AEO-speak. |
+| `bannedWords[]` · record `words_to_avoid` | Hard filter on the rewrite — no line uses one; flag it if the original page already does. |
 
 Boundary, restated: this rung rewrites the page's *structure and clarity*, grounded in the brand's real positioning — it still isn't checking whether the page's claims are the ones AI assistants already believe about the brand externally (`brand-fact-checker`'s lane) or whether a claim can be evidenced before it ships (`claim-provenance-checker`'s lane).
 

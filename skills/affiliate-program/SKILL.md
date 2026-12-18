@@ -109,15 +109,17 @@ Each call adds to the procedure above; none replaces a step, and the program sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Impulse buy, considered buy or subscription: the tracking window, and how tight the claims rules are. |
-| `tribes[]` / `demographicSpectrum` | Which sites and channels the buyer reads, so which partner types come first. A tribe's name never appears in copy. |
-| `positioningWedge` | The one reason a partner's readers would want it, in the recruit message. Never pasted in as a headline. |
-| `painPoints` | The question a partner's review answers; the first placement idea. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice of the application page and emails, casing and emoji. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `messagingPillars[]` / `mission` | Background for the application page's opening lines. Never the opening line. |
+| `industryCategory` · record `category` | Impulse buy, considered buy or subscription: the tracking window, and how tight the claims rules are. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Which sites and channels the buyer reads, so which partner types come first. A tribe's name never appears in copy. |
+| `positioningWedge` · record `positioning` | The one reason a partner's readers would want it, in the recruit message. Never pasted in as a headline. |
+| `painPoints` · record `pain_points` | The question a partner's review answers; the first placement idea. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice of the application page and emails, casing and emoji. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `messagingPillars[]` · record `message_pillars` / `mission` · record `mission` | Background for the application page's opening lines. Never the opening line. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "affiliate program", "audience": "<partner sites, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it becomes a working default or a placeholder. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the fact in question goes in the check line, in plain words.
 4. **Before any commission sum or product claim** — `get_brand_products({ slug })` (Brand plan and up, when listed). The notes' `price_single_unit` sets the order value in the sum, worded as given; `subscription_terms` decide whether the commission is on the first order or the first year. `heroIngredients` and `ingredientsContents` back a product line; `certificationsClaims` is the only record source for a benefit or result claim and builds the approved claims list, and a null field means no claim of that kind. `review_themes_positive` choose the recruit message's reason, never as a quote.

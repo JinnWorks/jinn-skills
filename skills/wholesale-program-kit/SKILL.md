@@ -96,14 +96,16 @@ Each call adds to the procedure above; none replaces a step, and the kit still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The line sheet header and the order form; the official name goes where invoices and terms need it. |
-| `industryCategory` | Food, drink or beauty adds shelf life to the reorder timing and labelling to the confirm list. |
-| `tribes[]` / `demographicSpectrum` | The kind of shop that fits, its usual margin, and each product's one reason. A tribe's name never appears in copy. |
-| `positioningWedge` / `messagingPillars[]` | The one line on what the brand makes; never stated as a sales fact. |
-| `tonalAttributes[]` / `formattingConstraints` | The voice of the notes and the sheet. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The line sheet header and the order form; the official name goes where invoices and terms need it. |
+| `industryCategory` · record `category` | Food, drink or beauty adds shelf life to the reorder timing and labelling to the confirm list. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | The kind of shop that fits, its usual margin, and each product's one reason. A tribe's name never appears in copy. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | The one line on what the brand makes; never stated as a sales fact. |
+| `tonalAttributes[]` · record `tone` / `formattingConstraints` · record `writing_rules` | The voice of the notes and the sheet. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "wholesale program", "audience": "shop buyers" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become working defaults or placeholders, never filled yourself. When its advice disagrees with this skill's rules on facts, prices, claims or proof, this skill's rules win, noted in one line of the check list.
 4. **Before any price, pack or claim** — `get_brand_products({ slug })` (Brand plan and up, when listed). Read every product. `price_single_unit` is the shelf price the table starts from, worded as given; pack sizes come from the product's name or entry; `bundle_opportunities` can name a real mixed case; `certificationsClaims` is the only record source for a claim on the sheet. Any sale or offer price the record holds feeds the undercut check. Costs are not in the record.

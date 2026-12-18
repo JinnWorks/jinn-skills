@@ -99,16 +99,18 @@ Each call adds to the procedure above; none replaces a step, and the brief still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | The angle, when it fits a real gap on the results page. Every brief in a batch argues the same position. Never pasted in as a title. |
-| `painPoints` | The searcher's real worry: which headings answer it and the intent behind the term. |
-| `tribes[]` | Who the brief is written for, described in plain words. Several tribes: say which one this page serves. |
-| `industryCategory` / `brandName` / `officialName` | The category word in titles, whether a term means something else elsewhere, and how the brand is spelled. |
-| `messagingPillars[]` | Which section the brand has something of its own to say in. Never heading text. |
-| `brandEnemy` | The old way, for a section on what searchers do now. Never a named competitor. |
-| `tonalAttributes[]` / `formattingConstraints` | The voice notes for the writer, used as written. |
-| `bannedWords[]` / `safeWords[]` | A hard filter on titles, meta, headings and guidance, and the words to reach for. Flag a target term that trips a banned word. |
+| `positioningWedge` · record `positioning` | The angle, when it fits a real gap on the results page. Every brief in a batch argues the same position. Never pasted in as a title. |
+| `painPoints` · record `pain_points` | The searcher's real worry: which headings answer it and the intent behind the term. |
+| `tribes[]` · record `customer_groups` | Who the brief is written for, described in plain words. Several tribes: say which one this page serves. |
+| `industryCategory` · record `category` / `brandName` / `officialName` (absent on the new record: use `brandName`) | The category word in titles, whether a term means something else elsewhere, and how the brand is spelled. |
+| `messagingPillars[]` · record `message_pillars` | Which section the brand has something of its own to say in. Never heading text. |
+| `brandEnemy` · record `stands_against` | The old way, for a section on what searchers do now. Never a named competitor. |
+| `tonalAttributes[]` · record `tone` / `formattingConstraints` · record `writing_rules` | The voice notes for the writer, used as written. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | A hard filter on titles, meta, headings and guidance, and the words to reach for. Flag a target term that trips a banned word. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "SEO content brief", "audience": "<searcher, if known>" }`. Its `do` and `dont` lines become rules for the writer; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a fact a section wanted, never fill it yourself; name the section as waiting for it and tell the user. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any guidance line tells the writer to state a product fact** (an ingredient, a certification, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means the brief tells the writer to make no claim of that kind.

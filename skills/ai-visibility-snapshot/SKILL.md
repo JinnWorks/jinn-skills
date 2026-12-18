@@ -105,15 +105,17 @@ Each call adds to the procedure above; none replaces a step, and the answer stil
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The names that count as a mention, the "what is" row and the "with our name" questions. |
-| `industryCategory` | The category row and its words, as a buyer would type them. |
-| `painPoints` | The problem row and problem questions, in the buyer's words. |
-| `tribes[]` | Which buyers ask, in plain words, never by the tribe's name. |
-| `positioningWedge` / `brandEnemy` | The rival row: a named rival gets its row and questions by name; an old way shapes a problem row. |
-| `messagingPillars[]` | The brand's claims: which rows its claims give an assistant a reason to name it, and where no page backs them. Never pasted in as a reason word for word. |
-| `mission` / `foundingStory` | What a "what is <brand>?" answer is checked against. Never proof of a product fact. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The names that count as a mention, the "what is" row and the "with our name" questions. |
+| `industryCategory` · record `category` | The category row and its words, as a buyer would type them. |
+| `painPoints` · record `pain_points` | The problem row and problem questions, in the buyer's words. |
+| `tribes[]` · record `customer_groups` | Which buyers ask, in plain words, never by the tribe's name. |
+| `positioningWedge` · record `positioning` / `brandEnemy` · record `stands_against` | The rival row: a named rival gets its row and questions by name; an old way shapes a problem row. |
+| `messagingPillars[]` · record `message_pillars` | The brand's claims: which rows its claims give an assistant a reason to name it, and where no page backs them. Never pasted in as a reason word for word. |
+| `mission` · record `mission` / `foundingStory` · record `founding_story` | What a "what is <brand>?" answer is checked against. Never proof of a product fact. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "AI visibility read", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself; name it in the check list. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before the rows, the fixes or what a right answer says** — `get_brand_products({ slug })` (Brand plan and up, when listed). Every main product gets a row or a question. Take exact product names from it. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, `certificationsClaims` for a certification, benefit or result claim. A null field makes that fact "not on file", never wrong.

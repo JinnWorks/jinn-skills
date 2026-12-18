@@ -101,13 +101,15 @@ Each call adds to the procedure above; none replaces a step, and the set still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Software, a box or a service: which reasons go on the picker and whether skip comes before pause. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice at full strength in headings, saves and the goodbye; plain only in the line with the money or the date. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `painPoints` | The wording of the reasons and what the help save answers. |
-| `tribes[]` / `demographicSpectrum` | Business or consumer, the life moment the product serves, and who signs. |
+| `industryCategory` · record `category` | Software, a box or a service: which reasons go on the picker and whether skip comes before pause. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice at full strength in headings, saves and the goodbye; plain only in the line with the money or the date. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `painPoints` · record `pain_points` | The wording of the reasons and what the help save answers. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Business or consumer, the life moment the product serves, and who signs. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "<cancel flow, failed-payment emails, or both>", "audience": "subscribers" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become step 1 questions, never filled yourself. When its advice disagrees with this skill's rules on facts, claims, prices or proof, this skill's rules win.
 4. **Before any price, plan or term** — `get_brand_products({ slug })` (Brand plan and up, when listed). `subscription_terms` are the only record source for plans, cycle, skip, pause, swap and subscriber perks; `price_single_unit` for price; the product range for a swap save; `review_themes_negative` for the reasons people give. A null field means no screen states that kind of fact from the record.

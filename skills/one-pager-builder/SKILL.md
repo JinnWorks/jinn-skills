@@ -112,15 +112,17 @@ Each call adds to the procedure above; none replaces a step, and the page still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tribes[]` / `painPoints` | Who the page is for on a one-line ask, which kind of page fits, and the worry the first block answers. |
-| `positioningWedge` | The headline's edge: why this over the usual choice. Never pasted in as the headline. |
-| `messagingPillars[]` | Which reasons make the page, a different one per block. |
-| `tonalAttributes[]` / `slangPolicy` | The voice of every line. A sell sheet keeps the warmth and drops the slang; a flyer can carry it. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `formattingConstraints` | Casing, emoji and type rules, over the defaults above. |
-| `brandName` / `officialName` | The name on the page and the company name at the foot. |
+| `tribes[]` · record `customer_groups` / `painPoints` · record `pain_points` | Who the page is for on a one-line ask, which kind of page fits, and the worry the first block answers. |
+| `positioningWedge` · record `positioning` | The headline's edge: why this over the usual choice. Never pasted in as the headline. |
+| `messagingPillars[]` · record `message_pillars` | Which reasons make the page, a different one per block. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` | The voice of every line. A sell sheet keeps the warmth and drops the slang; a flyer can carry it. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `formattingConstraints` · record `writing_rules` | Casing, emoji and type rules, over the defaults above. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The name on the page and the company name at the foot. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "<kind of page>", "audience": "<reader and setting>" }`. Its `do` and `dont` lines become rules; keep the wording its `guidance` lines quote. Its `unknowns` and `coverage.gaps` follow step 2's fill-in rule or go on the check list, never a guess. Its `linked_assets` are picture candidates. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product fact** — `get_brand_products({ slug })` (Brand plan and up, when listed). Take each exact product name from the record. `oneLineDescription` and `category` give the main reason to buy and, on a chooser, how it is used. `heroIngredients` and `ingredientsContents` back what is in it; a figure in the product's name counts as its record; `certificationsClaims` is the only source for a certification, standard or result claim; a null field means no claim of that kind. `pictures[].url` are the product shots, often signed links: embed or swap them per step 4. `productUrl` is where a shopper buys it. In the notes, `price_single_unit` is the online price, and `subscription_terms` and `bundle_opportunities` are online offers: they go only on a page read online, worded exactly, never on an in-person or buyer page.

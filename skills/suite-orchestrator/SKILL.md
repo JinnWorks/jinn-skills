@@ -111,14 +111,16 @@ Each call adds to the procedure above; none replaces a step, and the plan still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` / `brandEnemy` | Whether the brand's edge can be said in a line. Empty or vague: the edge step leads, with draft lines built from the facts that do exist. |
-| `painPoints` | Whether the user's problem matches a pain the brand has written down, and the buyer's words for the draft lines. |
-| `tribes[]` / `demographicSpectrum` | Who the plan serves. Several audiences and none named: pick the one the ask points at and say so. |
-| `messagingPillars[]` | What the published-work step marks posts against; strong points barely published point at publishing more of what exists. Never pasted in as a draft line. |
-| `industryCategory` | Whether the plan leans on shelf, social and creative steps or on sales steps. |
-| `tonalAttributes[]` / `bannedWords[]` / `formattingConstraints` | The three voice rules the published-work step uses, and the filter every draft line passes. |
+| `positioningWedge` · record `positioning` / `brandEnemy` · record `stands_against` | Whether the brand's edge can be said in a line. Empty or vague: the edge step leads, with draft lines built from the facts that do exist. |
+| `painPoints` · record `pain_points` | Whether the user's problem matches a pain the brand has written down, and the buyer's words for the draft lines. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who the plan serves. Several audiences and none named: pick the one the ask points at and say so. |
+| `messagingPillars[]` · record `message_pillars` | What the published-work step marks posts against; strong points barely published point at publishing more of what exists. Never pasted in as a draft line. |
+| `industryCategory` · record `category` | Whether the plan leans on shelf, social and creative steps or on sales steps. |
+| `tonalAttributes[]` · record `tone` / `bannedWords[]` · record `words_to_avoid` / `formattingConstraints` · record `writing_rules` | The three voice rules the published-work step uses, and the filter every draft line passes. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "marketing plan", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules for the plan and its drafts. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap the plan depends on (no proof, no rivals) becomes a step that fills it, never something you fill yourself. A fact the user gave stays in, used exactly. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before naming a product or using a product fact** — `get_brand_products({ slug })` (Brand plan and up, when listed). Use each product's exact name. On a brand the user owns, the product notes add its real price (`price_single_unit`), subscription terms and offer for the steps and drafts that need them; with `notes_unavailable: true` or no notes, say they could not be read. `certificationsClaims` is the only record source for a benefit or result claim; a null field means no draft leans on one. Anything in `flagged_claims_to_soften` becomes a finding and a line the published-work step looks for. `required_disclaimers` go word for word in the check list, naming the draft that needs them. `review_themes_positive` and `review_themes_negative` choose the proof and the doubt the drafts answer, never as quotes. Stock, availability or other scraped notes are never a step's basis; at most one line in the check list.

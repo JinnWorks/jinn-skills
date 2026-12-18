@@ -105,14 +105,16 @@ Each call adds to the procedure above; none replaces a step, and the kit still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Consumable, subscription or one-off: the wait after delivery and whether the cancel row applies. |
-| `tribes[]` / `demographicSpectrum` | Question 4's options and the groups the sheet splits by. A tribe's name never appears in a question. |
-| `painPoints` | Question 3's options and the starting codes for question 7, as guesses. |
-| `positioningWedge` / `messagingPillars[]` | Starting codes for questions 2 and 6, and the guesses to prove wrong. Never written into a question. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The invite, reminder, intro and thank-you only. These override the defaults above there. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check on the wrapping. |
+| `industryCategory` · record `category` | Consumable, subscription or one-off: the wait after delivery and whether the cancel row applies. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Question 4's options and the groups the sheet splits by. A tribe's name never appears in a question. |
+| `painPoints` · record `pain_points` | Question 3's options and the starting codes for question 7, as guesses. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | Starting codes for questions 2 and 6, and the guesses to prove wrong. Never written into a question. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The invite, reminder, intro and thank-you only. These override the defaults above there. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check on the wrapping. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "customer survey", "audience": "<customers, if known>" }`. Its `do` and `dont` lines become rules for the invite and wrapping; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it becomes a question worth asking or a placeholder. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Product names and what customers say** — `get_brand_products({ slug })` (Brand plan and up, when listed). Product names fill `[product]` and the joined order columns, worded as given. `review_themes_positive` and `review_themes_negative` seed the starting codes and question 3's options as guesses, never as quotes or results.

@@ -72,18 +72,20 @@ Read the voice and the narrative straight off the record. Two calls:
 1. `get_token_context` → confirm the token is live and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+   On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 Then take the shaping straight from the record. Field → decision map:
 
 | Projection field | Drives |
 |-------------------|--------|
-| `tonalAttributes[]` | **The voice** every derivative is written in — verbatim adjectives, not a paraphrase. |
-| `safeWords[]` | Diction to reach for across all derivatives — pre-approved brand language. |
-| `bannedWords[]` | **Hard filter** on every derivative — a hit anywhere is a rewrite, not a shrug. |
-| `slangPolicy` | Register rule — how casual the short-form pieces (X, carousel, video script) are allowed to go. |
-| `formattingConstraints` | Literal formatting rules — emoji, hashtags, casing — override the general per-platform defaults above. |
-| `messagingPillars[]` ({pillar, description}) | **Map each derivative to the pillar its angle actually serves** — a real strategic mapping, not just a platform-shaped split. State the mapping when you deliver. |
-| `positioningWedge` | Sharpens which angle gets the hot-take-shaped derivatives (X, LinkedIn contrarian framing). |
-| `tribes[]` ({name, description, motivation}) | Who each derivative is aimed at — pick the platform's audience against a named tribe rather than a general reader. |
+| `tonalAttributes[]` · record `tone` | **The voice** every derivative is written in — verbatim adjectives, not a paraphrase. |
+| `safeWords[]` · record `words_to_use` | Diction to reach for across all derivatives — pre-approved brand language. |
+| `bannedWords[]` · record `words_to_avoid` | **Hard filter** on every derivative — a hit anywhere is a rewrite, not a shrug. |
+| `slangPolicy` · record `slang_policy` | Register rule — how casual the short-form pieces (X, carousel, video script) are allowed to go. |
+| `formattingConstraints` · record `writing_rules` | Literal formatting rules — emoji, hashtags, casing — override the general per-platform defaults above. |
+| `messagingPillars[]` · record `message_pillars` ({pillar, description}) | **Map each derivative to the pillar its angle actually serves** — a real strategic mapping, not just a platform-shaped split. State the mapping when you deliver. |
+| `positioningWedge` · record `positioning` | Sharpens which angle gets the hot-take-shaped derivatives (X, LinkedIn contrarian framing). |
+| `tribes[]` · record `customer_groups` ({name, description, motivation}) | Who each derivative is aimed at — pick the platform's audience against a named tribe rather than a general reader. |
 
 Connected, the set changes shape: on top of the per-platform craft, each derivative carries the brand's exact `tonalAttributes`, is provably free of `bannedWords`, and maps to a real `messagingPillar` and `tribe`. **State which pillar and tribe each derivative maps to** when you deliver, so the mapping is visible, not asserted.
 

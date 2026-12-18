@@ -94,15 +94,17 @@ Each call adds to the procedure above; none replaces a step, and the replies sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tonalAttributes[]` | How every reply sounds, used as written, then bent to the platform's register. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `slangPolicy` / `formattingConstraints` | Casing, emoji and sign-off in replies. These override the platform habits above. |
-| `tribes[]` / `demographicSpectrum` | Who is likely commenting and how much they already know, so how much to explain. |
-| `painPoints` | The doubts behind questions and complaints, so the reply answers the worry, not only the words. |
-| `coreValues` | How the brand owns a mistake and how firm it is with trolls. |
-| `brandEnemy` | The old way, for a comparison comment. Never a named competitor. |
+| `tonalAttributes[]` · record `tone` | How every reply sounds, used as written, then bent to the platform's register. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Casing, emoji and sign-off in replies. These override the platform habits above. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who is likely commenting and how much they already know, so how much to explain. |
+| `painPoints` · record `pain_points` | The doubts behind questions and complaints, so the reply answers the worry, not only the words. |
+| `coreValues` · record `core_values` | How the brand owns a mistake and how firm it is with trolls. |
+| `brandEnemy` · record `stands_against` | The old way, for a comparison comment. Never a named competitor. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "<platform> comment replies", "audience": "<commenters, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a price, policy or claim a reply wanted, never fill it yourself; the reply gives the nearest fact and where to check, and the note names the gap. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before any product answer** (an ingredient, a size, a price, a certification, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means the reply makes no claim of that kind from the record.

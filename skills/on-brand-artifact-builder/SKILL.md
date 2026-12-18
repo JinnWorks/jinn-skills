@@ -75,16 +75,18 @@ Colors, type, spacing, radius, and motion come from the DTCG tokens, when they a
 
 Field → Drives — covers both the voice/copy fields and the design sources:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Source · field | Tier needed | Drives |
 |----------------|-------------|--------|
 | `get_brand_design_system` — colors, surfaces, type, buttons, borders, logos (measured, with confidence) | Brand | Values the tokens don't hold (grounds, card fills, button states, radius scale, font roles); confidence listed, `low` flagged; tokens win on any disagreement. |
 | `get_brand_design_tokens` — color / type / spacing / radius / motion (DTCG) | Connected and up; demo: opted-in brands only | **Every CSS value, verbatim** — hexes, font stacks, spacing scale, border-radius, transitions/easing. Never round or re-mix a token. |
 | `get_brand_kit` — logo, wordmark, brand name | Brand | Logo/name placement — deck cover, section header, carousel cover + CTA lockup. |
 | `get_brand_design_md` — layout & usage conventions | Connected and up; demo: opted-in brands only | Grid, do/don't rules, component conventions; **overrides generic taste on any conflict.** |
-| `get_brand_dna_public` — `tonalAttributes` | Any | Voice of any drafted copy. |
-| `get_brand_dna_public` — `safeWords` / `bannedWords` | Any | Prefer / hard-filter vocabulary in drafted copy. |
-| `get_brand_dna_public` — `messagingPillars` | Any | What each slide or section reinforces. |
-| `get_brand_dna_public` — `tribes` / `painPoints` | Any | Who the artifact speaks to, and the angle. |
+| `get_brand_dna_public` — `tonalAttributes` · record `tone` | Any | Voice of any drafted copy. |
+| `get_brand_dna_public` — `safeWords` · record `words_to_use` / `bannedWords` · record `words_to_avoid` | Any | Prefer / hard-filter vocabulary in drafted copy. |
+| `get_brand_dna_public` — `messagingPillars` · record `message_pillars` | Any | What each slide or section reinforces. |
+| `get_brand_dna_public` — `tribes` · record `customer_groups` / `painPoints` · record `pain_points` | Any | Who the artifact speaks to, and the angle. |
 
 At Rung 1, each piece whose tool answered is byte-accurate to the brand's system: the exact hexes and real font stack from the tokens, the kit's logo lockup, the DESIGN.md grid. State the rung you reached, and which design tools answered, in the customization note so the user can see which sources it drew on.
 

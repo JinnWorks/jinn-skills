@@ -109,17 +109,19 @@ Each call adds to the procedure above; none replaces a step, and the page still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | The one reason to choose behind the first screen. Never pasted in as the headline. |
-| `painPoints` | The moment-or-problem section, the doubt the line under the button answers, and the FAQ questions, in the buyer's words. |
-| `tribes[]` | Who the page talks to: the one the ask names, or the one the product suits; on a homepage, one path each. A tribe's name never appears on the page. |
-| `messagingPillars[]` | The three reasons, one pillar behind each. A figure found only here follows step 4's rule. |
-| `coreValues` | The trust strip: only the standards and terms in it (testing, making, what it leaves out, the guarantee). A benefit or result claim in it is not proof. |
-| `foundingStory` / `mission` | Who is behind it, on a landing, about or long page. Empty or thin: no origin story is told. |
-| `brandEnemy` / `industryCategory` | The old way, for an old-against-new angle (never a named rival); the words a buyer searches, for the title and meta. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice at full strength, casing and emoji. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `positioningWedge` · record `positioning` | The one reason to choose behind the first screen. Never pasted in as the headline. |
+| `painPoints` · record `pain_points` | The moment-or-problem section, the doubt the line under the button answers, and the FAQ questions, in the buyer's words. |
+| `tribes[]` · record `customer_groups` | Who the page talks to: the one the ask names, or the one the product suits; on a homepage, one path each. A tribe's name never appears on the page. |
+| `messagingPillars[]` · record `message_pillars` | The three reasons, one pillar behind each. A figure found only here follows step 4's rule. |
+| `coreValues` · record `core_values` | The trust strip: only the standards and terms in it (testing, making, what it leaves out, the guarantee). A benefit or result claim in it is not proof. |
+| `foundingStory` · record `founding_story` / `mission` · record `mission` | Who is behind it, on a landing, about or long page. Empty or thin: no origin story is told. |
+| `brandEnemy` · record `stands_against` / `industryCategory` · record `category` | The old way, for an old-against-new angle (never a named rival); the words a buyer searches, for the title and meta. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice at full strength, casing and emoji. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "<page type> page", "audience": "<visitor, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it becomes step 5's placeholder or comes off the page. A fact the user gave you stays in, used exactly. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product claim** (an ingredient, a feature, a pack, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name. Fill ways to buy from the notes: `price_single_unit` (with any per-serving or per-unit figure in it), `subscription_terms` and `bundle_opportunities`, each worded as given. `heroIngredients` and `ingredientsContents` back what's inside; `certificationsClaims` backs a product's certification or result claim; a null field means no product-level claim of that kind, while the brand's stated standards still fill the trust strip. A pack's count or contents goes on the page only when a record states it.

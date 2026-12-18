@@ -113,15 +113,17 @@ Each call adds to the procedure above; none replaces a step, and the kit still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The name on the front; the official name is only a draft for the business-name line, which the owner confirms. |
-| `industryCategory` | The product type, and so which row of the required list applies. |
-| `positioningWedge` / `messagingPillars[]` | The one reason on the front and the second on the side. Stood on, never pasted in as a line. |
-| `painPoints[]` / `tribes[]` | The doubt the back headline settles. A tribe's name never appears on a pack. |
-| `foundingStory` | The story lines on the back, only as far as the text goes. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice and casing of the selling panels. These override the defaults above and never touch the legal block. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The name on the front; the official name is only a draft for the business-name line, which the owner confirms. |
+| `industryCategory` · record `category` | The product type, and so which row of the required list applies. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | The one reason on the front and the second on the side. Stood on, never pasted in as a line. |
+| `painPoints[]` · record `pain_points` / `tribes[]` · record `customer_groups` | The doubt the back headline settles. A tribe's name never appears on a pack. |
+| `foundingStory` · record `founding_story` | The story lines on the back, only as far as the text goes. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice and casing of the selling panels. These override the defaults above and never touch the legal block. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "pack copy", "audience": "shoppers at the shelf" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become named slots or lines in the confirm list, never filled yourself. When its advice disagrees with this skill's rules on facts, claims or required text, this skill's rules win, noted in one line of the check list.
 4. **Before any pack line** — `get_brand_products({ slug })` (Brand plan and up, when listed). Find the product by name. An entry that holds only a name, variants and a price is thin: write the full pack from the user's words and what is true of the whole brand, and name the one or two facts to confirm. `heroIngredients` and `ingredientsContents` back what is in it and are the draft for the ingredient slot; `certificationsClaims` is the only record source for a claim or proof point; `required_disclaimers` and `regulatory_legal_text` go into the legal block word for word. `price_single_unit` never goes on a pack.

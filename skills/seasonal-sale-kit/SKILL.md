@@ -110,15 +110,17 @@ Each call adds to the procedure above; none replaces a step, and the kit still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Consumable, gift or one-off: whether the sale leans on stocking up or on gifting, and how tight the claims check is. |
-| `tribes[]` / `demographicSpectrum` | Who buys for themselves and who buys as a gift, and the moment each message names. A tribe's name never appears in copy. |
-| `positioningWedge` | The reason to buy now on the launch send. Never pasted in as a headline. |
-| `painPoints` | The doubt the mid-sale send answers. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice, casing and emoji of every message. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `messagingPillars[]` / `mission` | Background for the sale page's two lines. Never the opening line. |
+| `industryCategory` · record `category` | Consumable, gift or one-off: whether the sale leans on stocking up or on gifting, and how tight the claims check is. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who buys for themselves and who buys as a gift, and the moment each message names. A tribe's name never appears in copy. |
+| `positioningWedge` · record `positioning` | The reason to buy now on the launch send. Never pasted in as a headline. |
+| `painPoints` · record `pain_points` | The doubt the mid-sale send answers. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice, casing and emoji of every message. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `messagingPillars[]` · record `message_pillars` / `mission` · record `mission` | Background for the sale page's two lines. Never the opening line. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "seasonal sale", "audience": "<customers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it becomes a working default named in the check line, or a fill-in line. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win.
 4. **Before any price, floor sum or product claim** — `get_brand_products({ slug })` (Brand plan and up, when listed). The notes' `price_single_unit` is the price each floor sum starts from, worded as given; `subscription_terms` decide whether subscribers get early access or are left out of the discount, and their stated saving is the standing discount the floor starts from (step 3). `heroIngredients` and `ingredientsContents` back a product line (the ingredient's name; its figures only under the claims check); `certificationsClaims` is the only record source for a benefit or result claim, and a null field means no claim of that kind. `review_themes_positive` choose a send's angle, never as a quote. Only products in this answer may appear in the run; the record's product count is counted before it is stated.

@@ -92,14 +92,16 @@ Read the voice, the real pain, and the real objection straight from the brand's 
 1. `get_token_context` → confirm the token is live and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Drives |
 |------------------|--------|
-| `painPoints` (via `tribes[]`) | **The problem-lived beat.** Use the brand's real, named pain, so the "before" state is specific enough to feel true. |
-| `positioningWedge` | **The objection flip.** The skepticism worth naming is almost always the thing the brand's own wedge is arguing against — flip that objection, don't invent an easier one. |
-| `tonalAttributes[]` | Bounds the creator's register — even in a relatable, informal voice, a script for a clinical/precise brand reads differently than one for a playful/loud brand. Use these adjectives to keep the creator-voice on-brand, not to make it sound corporate. |
-| `slangPolicy` | How casual the creator can be — whether slang, profanity-adjacent language, or heavy internet-speak is on the table for this brand at all. |
-| `safeWords[]` / `bannedWords[]` | Prefer `safeWords` where they fit naturally in spoken language; treat `bannedWords` as a hard filter on every line, including ad-libbed-sounding ones — a scripted line is still a brand line. |
-| `tribes[]` ({name, description, motivation}) | Shapes the creator persona — who plausibly has this problem and this motivation, so the casting brief (not just the words) is on-target. |
+| `painPoints` · record `pain_points` (via `tribes[]` · record `customer_groups`) | **The problem-lived beat.** Use the brand's real, named pain, so the "before" state is specific enough to feel true. |
+| `positioningWedge` · record `positioning` | **The objection flip.** The skepticism worth naming is almost always the thing the brand's own wedge is arguing against — flip that objection, don't invent an easier one. |
+| `tonalAttributes[]` · record `tone` | Bounds the creator's register — even in a relatable, informal voice, a script for a clinical/precise brand reads differently than one for a playful/loud brand. Use these adjectives to keep the creator-voice on-brand, not to make it sound corporate. |
+| `slangPolicy` · record `slang_policy` | How casual the creator can be — whether slang, profanity-adjacent language, or heavy internet-speak is on the table for this brand at all. |
+| `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | Prefer `safeWords` where they fit naturally in spoken language; treat `bannedWords` as a hard filter on every line, including ad-libbed-sounding ones — a scripted line is still a brand line. |
+| `tribes[]` · record `customer_groups` ({name, description, motivation}) | Shapes the creator persona — who plausibly has this problem and this motivation, so the casting brief (not just the words) is on-target. |
 
 Connected, the script names the brand's actual customer pain and actual competitive objection, in a register the brand's real `tonalAttributes` would allow. State which fields you used — the pain point, the wedge, the tone — when you deliver.
 

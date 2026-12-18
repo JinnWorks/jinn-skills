@@ -101,17 +101,19 @@ Each call adds to the procedure above; none replaces a step, and the batch still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tribes[]` / `demographicSpectrum` | Who each idea is for, and with no platform named, which platforms the batch covers. A tribe's name never appears in a card. |
-| `painPoints` | The "why it lands" line, and the problem and question ideas. |
-| `messagingPillars[]` | The lane: every idea sits under one, spread across them. Never pasted in as a first line. |
-| `positioningWedge` / `brandEnemy` | The contrarian takes and the swap test: a habit in the category to push against, never a named rival. |
-| `foundingStory` | The only source for origin and behind-the-scenes ideas about the brand's start. Empty or thin: no such idea. |
-| `mission` / `coreValues` | Ideas where the brand takes a stand. A fact to stand behind, not a line. |
-| `industryCategory` | Which formats fit at all (a how-it-is-made video for a maker, a worked example for a service). |
-| `tonalAttributes[]` / `safeWords[]` / `bannedWords[]` | The voice of every first line and the banned-words check. |
-| `slangPolicy` / `formattingConstraints` | Register, casing, emoji and hashtags in first lines, over the defaults above. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who each idea is for, and with no platform named, which platforms the batch covers. A tribe's name never appears in a card. |
+| `painPoints` · record `pain_points` | The "why it lands" line, and the problem and question ideas. |
+| `messagingPillars[]` · record `message_pillars` | The lane: every idea sits under one, spread across them. Never pasted in as a first line. |
+| `positioningWedge` · record `positioning` / `brandEnemy` · record `stands_against` | The contrarian takes and the swap test: a habit in the category to push against, never a named rival. |
+| `foundingStory` · record `founding_story` | The only source for origin and behind-the-scenes ideas about the brand's start. Empty or thin: no such idea. |
+| `mission` · record `mission` / `coreValues` · record `core_values` | Ideas where the brand takes a stand. A fact to stand behind, not a line. |
+| `industryCategory` · record `category` | Which formats fit at all (a how-it-is-made video for a maker, a worked example for a service). |
+| `tonalAttributes[]` · record `tone` / `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | The voice of every first line and the banned-words check. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Register, casing, emoji and hashtags in first lines, over the defaults above. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "content ideas batch", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: an idea that needs one is swapped as in step 1, or keeps a placeholder in "Needs", never a fact you filled yourself. A fact the user gave you stays in, used exactly and named as theirs. Its `linked_assets` are picture candidates. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before an idea rests on a product fact** (an ingredient, a feature, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name from the record. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means no idea makes a claim of that kind from the record.

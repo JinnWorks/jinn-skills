@@ -88,15 +88,18 @@ Read the banned words and the tone calibration straight from the brand's own rec
 
 1. Call **`get_token_context`** for the brand slug(s) (`brand_slugs`). Match the user's named brand, or use the one in scope.
 2. Call **`get_brand_dna_public`** with `{ "slug": "<slug>" }`.
+
+   On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 3. Recalibrate the checklist against the projection:
 
 | Projection field | Drives |
 |-------------------|--------|
-| `bannedWords[]` | **Replaces** the user-supplied list — the brand's own hard red-line. |
-| `safeWords[]` | Vocabulary to reach for in every rewrite — the brand's own approved language. |
-| `tonalAttributes[]` | Recalibrates *which* generic-AI tells actually matter for this brand — an intensifier-heavy, hyperbolic brand may tolerate what a reserved, precise one can't. Judge each tell against these, not a universal list. |
-| `slangPolicy` / `formattingConstraints` | The structural-check thresholds (casing, emoji, hashtags, register) become this brand's actual rules rather than professional-copy defaults. |
-| `messagingPillars[]` | Optional note only — if a line drifts from a pillar, flag it as a strategy note, not a score deduction; the full tone/strategy red-line is `brand-guardrails-review`'s job, not this skill's. |
+| `bannedWords[]` · record `words_to_avoid` | **Replaces** the user-supplied list — the brand's own hard red-line. |
+| `safeWords[]` · record `words_to_use` | Vocabulary to reach for in every rewrite — the brand's own approved language. |
+| `tonalAttributes[]` · record `tone` | Recalibrates *which* generic-AI tells actually matter for this brand — an intensifier-heavy, hyperbolic brand may tolerate what a reserved, precise one can't. Judge each tell against these, not a universal list. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The structural-check thresholds (casing, emoji, hashtags, register) become this brand's actual rules rather than professional-copy defaults. |
+| `messagingPillars[]` · record `message_pillars` | Optional note only — if a line drifts from a pillar, flag it as a strategy note, not a score deduction; the full tone/strategy red-line is `brand-guardrails-review`'s job, not this skill's. |
 
 Drop the "unverified site read" URL step entirely once connected — the DNA record supplies directly what that step was inferring.
 

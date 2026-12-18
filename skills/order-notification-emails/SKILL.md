@@ -93,13 +93,15 @@ Each call adds to the procedure above; none replaces a step, and the emails stil
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
 | `brandName` | The sender name and the text's first word. |
-| `tonalAttributes[]` / `slangPolicy` | The voice of every line and the sign-off. |
-| `formattingConstraints` | Casing, emoji and punctuation. These override the defaults above. |
-| `painPoints[]` | The worry the confirmation and shipping emails settle first. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` | The voice of every line and the sign-off. |
+| `formattingConstraints` · record `writing_rules` | Casing, emoji and punctuation. These override the defaults above. |
+| `painPoints[]` · record `pain_points` | The worry the confirmation and shipping emails settle first. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "order notification emails", "audience": "customers who just ordered" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become step 1 questions, never filled yourself. When its advice disagrees with this skill's rules on facts, times or claims, this skill's rules win.
 4. **Before any use or care line** — `get_brand_products({ slug })` (Brand plan and up, when listed). `oneLineDescription` and `category` say how each product is used; `ingredientsContents` backs a storage line only where the entry says so; `subscription_terms` set the confirmation's line for a subscription order; `certificationsClaims` is the only source for a claim, and order emails rarely need one.

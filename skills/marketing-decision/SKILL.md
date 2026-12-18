@@ -113,14 +113,16 @@ Each call adds to the procedure above; none replaces a step, and the decision st
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` / `brandEnemy` | "Sharpen or blur the edge": a call that makes the brand sound like what it stands against fails brand fit. |
-| `tribes[]` | Which customers feel it first, and gift or tax, read off each group's motivation. |
-| `painPoints` | Whether the call solves a pain the record names or one the team assumes. |
-| `messagingPillars[]` | Easier or harder to explain: a call that cuts against the lead message says so. |
-| `mission` / `coreValues` / `archetype` | Brand and identity calls: does it serve what the brand says it stands for, or only the quarter. |
-| `tonalAttributes[]` / `bannedWords[]` / `slangPolicy` | Brand and creative calls: an off-voice move or banned word inside the thing being decided. |
+| `positioningWedge` · record `positioning` / `brandEnemy` · record `stands_against` | "Sharpen or blur the edge": a call that makes the brand sound like what it stands against fails brand fit. |
+| `tribes[]` · record `customer_groups` | Which customers feel it first, and gift or tax, read off each group's motivation. |
+| `painPoints` · record `pain_points` | Whether the call solves a pain the record names or one the team assumes. |
+| `messagingPillars[]` · record `message_pillars` | Easier or harder to explain: a call that cuts against the lead message says so. |
+| `mission` · record `mission` / `coreValues` · record `core_values` / `archetype` · record `archetype` | Brand and identity calls: does it serve what the brand says it stands for, or only the quarter. |
+| `tonalAttributes[]` · record `tone` / `bannedWords[]` · record `words_to_avoid` / `slangPolicy` · record `slang_policy` | Brand and creative calls: an off-voice move or banned word inside the thing being decided. |
 
    The record says how the brand describes itself and its customers, not how customers behave. It never stands in for the user's numbers on cost, results or timing.
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the decision in plain words>", "format": "marketing decision", "audience": "<who decides, if known>" }`. Its `do` and `dont` lines become rules. Its `unknowns` and `coverage.gaps` are what the record does not know: when the call rests on one, it goes in the check line, never filled by you. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.

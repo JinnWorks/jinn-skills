@@ -89,14 +89,16 @@ Each call adds to the procedure above; none replaces a step, and the audit still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tonalAttributes[]` | The voice of the new words. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check on the new words, and the words to reach for. |
-| `slangPolicy` / `formattingConstraints` | Register, casing and emoji in the new words. |
-| `painPoints` | The doubts a buyer needs answered; each unanswered one is a candidate fix. |
-| `tribes[]` / `demographicSpectrum` | Who the buyer is, which decides what the first screen must say. |
-| `positioningWedge` / `messagingPillars[]` | Whether the page says what is truly different; never pasted in as a headline. |
+| `tonalAttributes[]` · record `tone` | The voice of the new words. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check on the new words, and the words to reach for. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Register, casing and emoji in the new words. |
+| `painPoints` · record `pain_points` | The doubts a buyer needs answered; each unanswered one is a candidate fix. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who the buyer is, which decides what the first screen must say. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | Whether the page says what is truly different; never pasted in as a headline. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "product page audit", "audience": "<buyer, if known>" }`. Its `do` and `dont` lines become rules for the new words; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself; it becomes a named blank. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before judging any claim or writing any fact** — `get_brand_products({ slug })` (Brand plan and up, when listed). Match the page to the product by its exact name. `price_single_unit`, `subscription_terms` and `bundle_opportunities` say what the page should show for price; `heroIngredients` and `ingredientsContents` back what is in it; `certificationsClaims` is the only record source for a benefit or certification claim; `review_themes_negative` names the doubts a page must answer and `review_themes_positive` the proof worth moving up, never as quotes. A null field means the record backs no claim of that kind.

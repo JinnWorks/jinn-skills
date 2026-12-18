@@ -110,16 +110,18 @@ Each call adds to the procedure above; none replaces a step, and the plan still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Which pattern fits this kind of brand when the ask names none. |
-| `tribes[]` | Which rows are worth a page: keep the values a real audience would search, drop the rest. A tribe's name never appears on a page. |
-| `painPoints` | The row-specific problem each page answers, so the row's fact does a job. |
-| `positioningWedge` | The angle every page argues from. Never a product fact, and never pasted in as a title or first line. |
-| `messagingPillars[]` | What the hub page reinforces. Never a page's first line. |
-| `brandEnemy` | The old way, for alternatives pages. Never a named rival. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice and casing of titles, the first page and shared copy. |
-| `bannedWords[]` / `safeWords[]` | One filter over every title and shared block, checked once for the set. |
+| `industryCategory` · record `category` | Which pattern fits this kind of brand when the ask names none. |
+| `tribes[]` · record `customer_groups` | Which rows are worth a page: keep the values a real audience would search, drop the rest. A tribe's name never appears on a page. |
+| `painPoints` · record `pain_points` | The row-specific problem each page answers, so the row's fact does a job. |
+| `positioningWedge` · record `positioning` | The angle every page argues from. Never a product fact, and never pasted in as a title or first line. |
+| `messagingPillars[]` · record `message_pillars` | What the hub page reinforces. Never a page's first line. |
+| `brandEnemy` · record `stands_against` | The old way, for alternatives pages. Never a named rival. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice and casing of titles, the first page and shared copy. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | One filter over every title and shared block, checked once for the set. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "programmatic page set plan", "audience": "<searcher, if known>" }`. Its `do` and `dont` lines become rules. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a row fact, a product or a claim, never fill it yourself; it becomes a placeholder and a line in the check list. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product fact in a row or on the first page** — `get_brand_products({ slug })` (Brand plan and up, when listed). In a product-led pattern this is the data source: one product per row, named exactly. `heroIngredients` and `ingredientsContents` back what is in it, and only the full `ingredientsContents` list backs what is not, the notes' `price_single_unit` backs price, and `certificationsClaims` is the only record source for a certification, benefit or result. A null field means no page makes that kind of claim from the record.

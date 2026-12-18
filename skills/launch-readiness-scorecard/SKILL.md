@@ -108,13 +108,15 @@ Each call adds to the procedure above; none replaces a step, and the scorecard s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | Whether the plan's core message is the brand's real one. A plan can agree with itself and still be off the brand's line; that moves **One message** to AT RISK. |
-| `messagingPillars[]` | Whether each claim in the plan's assets traces to something the brand stands for, or was made up for this launch. |
-| `tribes[]` / `painPoints` | Whether the plan's audience is one the brand has described, whether awareness assets open on a worry the brand knows, and which known complaint this launch could set off. Moves **Channels**, **Assets** and **Stage gates**. |
-| `brandEnemy` | Whether an attack line in the plan aims at the brand's real enemy, or names a competitor nobody signed off. |
-| `bannedWords[]` / `tonalAttributes[]` / `formattingConstraints` | Any copy quoted in the plan that breaks a banned word or the brand's register is a gap under **One message**. |
+| `positioningWedge` · record `positioning` | Whether the plan's core message is the brand's real one. A plan can agree with itself and still be off the brand's line; that moves **One message** to AT RISK. |
+| `messagingPillars[]` · record `message_pillars` | Whether each claim in the plan's assets traces to something the brand stands for, or was made up for this launch. |
+| `tribes[]` · record `customer_groups` / `painPoints` · record `pain_points` | Whether the plan's audience is one the brand has described, whether awareness assets open on a worry the brand knows, and which known complaint this launch could set off. Moves **Channels**, **Assets** and **Stage gates**. |
+| `brandEnemy` · record `stands_against` | Whether an attack line in the plan aims at the brand's real enemy, or names a competitor nobody signed off. |
+| `bannedWords[]` · record `words_to_avoid` / `tonalAttributes[]` · record `tone` / `formattingConstraints` · record `writing_rules` | Any copy quoted in the plan that breaks a banned word or the brand's register is a gap under **One message**. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "launch readiness scorecard", "audience": "<launch audience, if known>" }`. Its `do` and `dont` lines become checks on the plan's copy. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself, and say which grades they leave unchecked. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before treating any product claim in the plan as backed** (an ingredient, a certification, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in it, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A claim with no backing field is a gap under **One message** and goes in the check-before-launching line.

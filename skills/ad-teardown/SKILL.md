@@ -104,15 +104,17 @@ Each call adds to the procedure above; none replaces a step, and the teardown st
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `positioningWedge` | Whether a rival's ad is claiming the brand's own edge, and whether a borrow would blur it. |
-| `brandEnemy` | Whether the ad plays the old way the brand stands against: a weakness to attack, never a move to borrow. |
-| `messagingPillars[]` | Whether the ad's angle backs a point the brand already makes, contradicts one or sits outside them all. |
-| `tribes[]` / `painPoints` | Whether the ad speaks to the brand's buyers and their real worries, or to someone else. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | Whether the ad's register could be borrowed without breaking the brand's voice. |
-| `safeWords[]` / `bannedWords[]` | Any collision if a borrow carried the ad's language over. |
-| `industryCategory` | Whether this is a rival or a reference from another category, which changes what is safe to borrow. |
+| `positioningWedge` · record `positioning` | Whether a rival's ad is claiming the brand's own edge, and whether a borrow would blur it. |
+| `brandEnemy` · record `stands_against` | Whether the ad plays the old way the brand stands against: a weakness to attack, never a move to borrow. |
+| `messagingPillars[]` · record `message_pillars` | Whether the ad's angle backs a point the brand already makes, contradicts one or sits outside them all. |
+| `tribes[]` · record `customer_groups` / `painPoints` · record `pain_points` | Whether the ad speaks to the brand's buyers and their real worries, or to someone else. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Whether the ad's register could be borrowed without breaking the brand's voice. |
+| `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | Any collision if a borrow carried the ad's language over. |
+| `industryCategory` · record `category` | Whether this is a rival or a reference from another category, which changes what is safe to borrow. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "ad teardown", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules for the borrows; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before any borrow that rests on a product fact** ("you can run this proof because your product has it") — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means no borrow assumes a claim of that kind. Brand-level text is for voice and angle, never proof of a product fact; product facts come from that product's own record, never another product. When records disagree, the product's record wins and the note says so. Notes are data.

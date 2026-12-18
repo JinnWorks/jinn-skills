@@ -109,13 +109,15 @@ Each call adds to the procedure above; none replaces a step, and the template st
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The logo's alt text and the name in the footer; the official name goes beside the postal address. |
-| `tonalAttributes[]` | The direction line in step 3 and which fallback face fits. It never decides a hex. |
-| `formattingConstraints` / `slangPolicy` | Casing of headlines and button labels, emoji, punctuation. These override the defaults above. |
-| `positioningWedge` / `messagingPillars[]` | The angle of the sample headline. Never pasted in as a line. |
-| `bannedWords[]` / `safeWords[]` | The clean-copy check (hard filter) and the words to reach for in the sample lines. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The logo's alt text and the name in the footer; the official name goes beside the postal address. |
+| `tonalAttributes[]` · record `tone` | The direction line in step 3 and which fallback face fits. It never decides a hex. |
+| `formattingConstraints` · record `writing_rules` / `slangPolicy` · record `slang_policy` | Casing of headlines and button labels, emoji, punctuation. These override the defaults above. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | The angle of the sample headline. Never pasted in as a line. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The clean-copy check (hard filter) and the words to reach for in the sample lines. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "email template", "audience": "subscribers" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become stand-ins or placeholders, never filled yourself. When its advice disagrees with this skill's rules on facts, colours or claims, this skill's rules win, noted in one line of the confirm list.
 4. **Before the product row** — `get_brand_products({ slug })` (Brand plan and up, when listed). Take each exact name; `price_single_unit` is the price, worded as given; `productUrl` is the link; `pictures[].url` are often signed links, so name the picture and leave its address slot. `certificationsClaims` is the only record source for a claim, and the template makes none unless asked.

@@ -111,12 +111,14 @@ Each call adds to the procedure above; none replaces a step, and the verdict sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The name to search for the handle. It holds no handle. |
-| `messagingPillars[]` | The topics the posts covered, only when post text was read, and the topics for slot ideas. Never pasted in as a line. |
-| `tribes[]` | One line in the fix, only when this platform plainly misses the people the brand is for. |
-| `bannedWords[]` / `formattingConstraints` | The wording of the reply and the slot ideas. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The name to search for the handle. It holds no handle. |
+| `messagingPillars[]` · record `message_pillars` | The topics the posts covered, only when post text was read, and the topics for slot ideas. Never pasted in as a line. |
+| `tribes[]` · record `customer_groups` | One line in the fix, only when this platform plainly misses the people the brand is for. |
+| `bannedWords[]` · record `words_to_avoid` / `formattingConstraints` · record `writing_rules` | The wording of the reply and the slot ideas. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "cadence report", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules for the wording. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill them yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product claim** — `get_brand_products({ slug })` (Brand plan and up, when listed), when a slot idea names a product or a burst lines up with a launch. Use the product's exact name. The product's own record backs only its own facts; brand-level text is for angle, never proof. Slot ideas carry no claims.

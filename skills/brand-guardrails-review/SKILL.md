@@ -110,15 +110,17 @@ Each call adds to the procedure above; none replaces a step, and the review stil
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `bannedWords[]` / `safeWords[]` | The banned-words lens, added to any list the user gave (every hit is a must-fix), and the words rewrites reach for. |
-| `tonalAttributes[]` | What on-voice means. A tone flag quotes the attribute the line breaks. |
-| `slangPolicy` / `formattingConstraints` | Casing, emoji, hashtags and slang, over your defaults. Legal text named here goes into the required-text lens. |
-| `positioningWedge` / `brandEnemy` / `messagingPillars[]` | The strategy lens: a line that argues against the wedge or adopts the enemy's frame is off-strategy. A pillar or enemy name never appears in a rewrite, and a pillar is never pasted in as a fix. |
-| `foundingStory` | The only source for an origin claim. A draft's origin story that the record does not hold is a claim to cut or confirm. |
-| `brandName` / `officialName` | The brand's name spelled exactly. |
-| `mission` / `coreValues` / `archetype` | A backstop when a line feels wrong but trips no rule. Flag it only by naming the value it breaks. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words lens, added to any list the user gave (every hit is a must-fix), and the words rewrites reach for. |
+| `tonalAttributes[]` · record `tone` | What on-voice means. A tone flag quotes the attribute the line breaks. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Casing, emoji, hashtags and slang, over your defaults. Legal text named here goes into the required-text lens. |
+| `positioningWedge` · record `positioning` / `brandEnemy` · record `stands_against` / `messagingPillars[]` · record `message_pillars` | The strategy lens: a line that argues against the wedge or adopts the enemy's frame is off-strategy. A pillar or enemy name never appears in a rewrite, and a pillar is never pasted in as a fix. |
+| `foundingStory` · record `founding_story` | The only source for an origin claim. A draft's origin story that the record does not hold is a claim to cut or confirm. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The brand's name spelled exactly. |
+| `mission` · record `mission` / `coreValues` · record `core_values` / `archetype` · record `archetype` | A backstop when a line feels wrong but trips no rule. Flag it only by naming the value it breaks. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "red-line a <kind of copy> before it ships", "format": "<kind of copy>", "audience": "<reader, if known>" }`. Describe the job; never paste the draft in. Its `do` and `dont` lines become rules the lenses check; its `guidance` lines quote the record text they rest on, so name that text when a flag rests on it. Its `unknowns` and `coverage.gaps` are what the record does not know: a claim in the draft that lands in a gap is not confirmed by the record, and you say so. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the note in one line, outside its line limit.
 4. **Before judging any product claim or offer** (an ingredient, a certification, a price, a pack, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field backs nothing of its kind. An offer's terms come from the record's price and pack where it holds them.

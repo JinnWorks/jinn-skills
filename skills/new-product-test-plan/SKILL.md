@@ -103,14 +103,16 @@ Each call adds to the procedure above; none replaces a step, and the plan still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Which tests fit (a consumable can pre-order; a regulated category tightens the claims check). |
-| `tribes[]` / `demographicSpectrum` | Who counts in the conversations and who the ad reaches. A tribe's name never appears in copy. |
-| `painPoints` | Starting words for the buyer's problem, as an inference to test, never a fact. |
-| `positioningWedge` | Whether the new product fits what the brand stands for; one line in the plan. Never pasted in as a headline. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice and casing of every piece. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `industryCategory` · record `category` | Which tests fit (a consumable can pre-order; a regulated category tightens the claims check). |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who counts in the conversations and who the ad reaches. A tribe's name never appears in copy. |
+| `painPoints` · record `pain_points` | Starting words for the buyer's problem, as an inference to test, never a fact. |
+| `positioningWedge` · record `positioning` | Whether the new product fits what the brand stands for; one line in the plan. Never pasted in as a headline. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice and casing of every piece. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "new product test plan", "audience": "<buyers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it is worked from the user's figures or takes a working figure from step 4. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the answer does not mention the disagreement.
 4. **Before any price or range fact** — `get_brand_products({ slug })` (Brand plan and up, when listed). `price_single_unit` gives the range's prices, worded as given: the new price is set against them, never taken from them. A product in the record close to the idea is named once as a risk of selling one instead of the other. `certificationsClaims` belong to their own product: never carry a range claim onto the new one. `review_themes_positive` and negative themes suggest the problem to test, never as a quote.

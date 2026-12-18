@@ -107,6 +107,8 @@ Two calls, climbing as far as the token supports:
 1. `get_token_context` → confirm the token and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+   On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 Then call each design tool on its own and use whichever answers — one missing piece never drops the others:
 
 - `get_brand_design_tokens({ slug })` and `get_brand_design_md({ slug })` — listed on every tier. They serve on Connected and up for every brand on your token's allowlist; a demo token reads them only for brands that opted in to public design export. Whatever answers drives color, type, and layout direction **verbatim**, not an inference. Otherwise the call returns `tier_required` — the normal answer for a demo token on a brand that hasn't opted in. Don't retry: derive that piece from the personality fields instead, **label it an unverified inference** in the delivery note, and name the upgrade path (`data.upgrade_url`).
@@ -119,12 +121,12 @@ Where only `get_brand_dna_public` succeeds, derive a color and type *direction* 
 | `get_brand_design_tokens` — color / type / spacing / radius (DTCG, when it answers) | Connected and up; demo: opted-in brands only | The color-block and banner-overlay treatments — exact hexes and font stack, never approximated. |
 | `get_brand_kit` — logo, wordmark (when listed) | Brand | Logo/watermark placement and lockup on every pin. |
 | `get_brand_design_md` — layout conventions (when it answers) | Connected and up; demo: opted-in brands only | Overrides the step-2 layout-role guidance on any conflict. |
-| `positioningWedge` | Any | The angle every bottom-of-funnel pin leads with — the brand's own wedge, in place of the angle you'd pick at step 6. |
-| `painPoints[]` | Any | Feeds the top-of-funnel discovery pins' hooks. |
-| `tribes[]` (`{name, description, motivation}`) | Any | Which pins are aimed at which audience — match overlay framing to a tribe's real motivation. |
-| `messagingPillars[]` (`{pillar, description}`) | Any | Spread pillars across the batch so the set proves the brand's real benefits, not one repeated. |
-| `tonalAttributes[]` | Any | Voice of every title, description, and overlay headline. |
-| `safeWords[]` / `bannedWords[]` | Any | Diction on every copy field — prefer one set, hard-filter the other. |
+| `positioningWedge` · record `positioning` | Any | The angle every bottom-of-funnel pin leads with — the brand's own wedge, in place of the angle you'd pick at step 6. |
+| `painPoints[]` · record `pain_points` | Any | Feeds the top-of-funnel discovery pins' hooks. |
+| `tribes[]` · record `customer_groups` (`{name, description, motivation}`) | Any | Which pins are aimed at which audience — match overlay framing to a tribe's real motivation. |
+| `messagingPillars[]` · record `message_pillars` (`{pillar, description}`) | Any | Spread pillars across the batch so the set proves the brand's real benefits, not one repeated. |
+| `tonalAttributes[]` · record `tone` | Any | Voice of every title, description, and overlay headline. |
+| `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | Any | Diction on every copy field — prefer one set, hard-filter the other. |
 
 Connected, the delivery note states the rung reached (which design tools answered verbatim vs. what was DNA-inferred), and — for each pin — which pillar and tribe it's aimed at. That's the visible proof the brand's own record fed through, not an assertion.
 

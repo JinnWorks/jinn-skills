@@ -63,19 +63,21 @@ Read the brand straight off its own record. Two calls:
 1. `get_token_context` → confirm the token and grab a slug from `brand_slugs`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection.
 
+   On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 Field → decision map:
 
 | Projection field | Drives |
 |------------------|--------|
-| `archetype` / `secondaryArchetype` | **The premium-vs-value call in step 3.** There is no pricing or commercial field on the public projection — pricing posture is an *inference* from archetype plus `coreValues` plus `positioningWedge`, and the delivered doc must label it as inferred, never as verified pricing data. |
-| `coreValues` | **Filters which framings are in-bounds** — a brand whose stated values include something like transparency shouldn't run manufactured urgency; check the framing set against these before delivering. |
-| `positioningWedge` | **The real promise inside every example line** — the brand's own wedge takes the place of step 1's stated product benefit. |
-| `brandEnemy` | **Sharpens the anchoring and loss-framed rows** — contrast against the named enemy, not a generic alternative. |
-| `messagingPillars[]` | **Proof language for authority, social-proof, and anchoring** — lead with whichever pillar has the most concrete backing. |
-| `painPoints` | **Feeds the reciprocity and loss-framed rows** — the ache the free-first give, or the cost-of-inaction line, names a real stated pain. |
-| `tonalAttributes[]` | **Register of every example line.** |
-| `safeWords[]` / `bannedWords[]` | **Claim-language filter** — prefer/exclude across all 10 rows; recheck the table after substitution. |
-| `tribes[]` ({name, description, motivation}) | **Audience specificity for the identity/belonging row** — the tribe's own self-description, not a generic persona. |
+| `archetype` · record `archetype` / `secondaryArchetype` | **The premium-vs-value call in step 3.** There is no pricing or commercial field on the public projection — pricing posture is an *inference* from archetype plus `coreValues` plus `positioningWedge`, and the delivered doc must label it as inferred, never as verified pricing data. |
+| `coreValues` · record `core_values` | **Filters which framings are in-bounds** — a brand whose stated values include something like transparency shouldn't run manufactured urgency; check the framing set against these before delivering. |
+| `positioningWedge` · record `positioning` | **The real promise inside every example line** — the brand's own wedge takes the place of step 1's stated product benefit. |
+| `brandEnemy` · record `stands_against` | **Sharpens the anchoring and loss-framed rows** — contrast against the named enemy, not a generic alternative. |
+| `messagingPillars[]` · record `message_pillars` | **Proof language for authority, social-proof, and anchoring** — lead with whichever pillar has the most concrete backing. |
+| `painPoints` · record `pain_points` | **Feeds the reciprocity and loss-framed rows** — the ache the free-first give, or the cost-of-inaction line, names a real stated pain. |
+| `tonalAttributes[]` · record `tone` | **Register of every example line.** |
+| `safeWords[]` · record `words_to_use` / `bannedWords[]` · record `words_to_avoid` | **Claim-language filter** — prefer/exclude across all 10 rows; recheck the table after substitution. |
+| `tribes[]` · record `customer_groups` ({name, description, motivation}) | **Audience specificity for the identity/belonging row** — the tribe's own self-description, not a generic persona. |
 
 Connected, the delta is concrete: all 10 example lines carry the brand's real `positioningWedge` and pass the `bannedWords` filter, the identity row speaks to a named `tribe`, and the lead recommendation in step 4 is checked against a stated (labeled-as-inferred) pricing posture. State which fields shaped the set when you deliver.
 
@@ -85,9 +87,9 @@ Connected, the delta is concrete: all 10 example lines carry the brand's real `p
 
 | Full-DNA field | Tier needed | Drives |
 |----------------|-------------|--------|
-| `pricing` | Brand | **Replaces the inferred posture in step 3** when it holds a value: the premium-vs-value call reads from the brand's recorded pricing, labeled "from the brand's record." Empty → keep the inference and its label. |
-| `valueProposition` | Brand | **The promise inside every example line**, ahead of `positioningWedge` when both are present. |
-| `competitors` / `differentiationMatrix` | Brand | **The anchoring and loss-framed rows**: contrast against the alternatives the brand itself recorded, labeled as the brand's own record, not verified market fact. |
+| `pricing` · record `pricing` | Brand | **Replaces the inferred posture in step 3** when it holds a value: the premium-vs-value call reads from the brand's recorded pricing, labeled "from the brand's record." Empty → keep the inference and its label. |
+| `valueProposition` · record `tagline` and `value_proposition` | Brand | **The promise inside every example line**, ahead of `positioningWedge` when both are present. |
+| `competitors` · record `competitors` / `differentiationMatrix` · record `differentiation` | Brand | **The anchoring and loss-framed rows**: contrast against the alternatives the brand itself recorded, labeled as the brand's own record, not verified market fact. |
 | `absentFields` | Brand | **What the record doesn't hold.** Name each empty field the angle set wanted (often `pricing` and `valueProposition`) instead of filling it. |
 
 Only the fields in the first table exist on a public token. There is no competitor, differentiation, platform-fit, or pricing/commercial data in the projection, so below Brand tier the "pricing posture" call is always an inference from archetype and values, never a stored fact; on the Brand plan `get_brand_dna` carries the brand's recorded `pricing` (Brand tier step above). Don't reference or request pricing data your tier doesn't serve.

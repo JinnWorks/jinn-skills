@@ -109,17 +109,19 @@ Each call adds to the procedure above; none replaces a step, and the brief still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tribes[]` | The one reader. The other tribes are the groups the audience-fit check protects. |
-| `painPoints` | The reader questions and the problem the piece opens on. |
-| `messagingPillars[]` | Which pillar the argument stands on. The argument says something new on top of it, never the pillar's words. |
-| `positioningWedge` | What ours adds over the usual take. |
-| `brandEnemy` | The belief the argument pushes against. Never a named competitor. |
-| `foundingStory` | Proof for a founder piece only, in the record's own facts. Empty: no origin story in the brief. |
-| `mission` / `coreValues` | Whether the brand has a right to speak on this topic. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice line and house style. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned words line and the hard filter on titles and headings. |
+| `tribes[]` · record `customer_groups` | The one reader. The other tribes are the groups the audience-fit check protects. |
+| `painPoints` · record `pain_points` | The reader questions and the problem the piece opens on. |
+| `messagingPillars[]` · record `message_pillars` | Which pillar the argument stands on. The argument says something new on top of it, never the pillar's words. |
+| `positioningWedge` · record `positioning` | What ours adds over the usual take. |
+| `brandEnemy` · record `stands_against` | The belief the argument pushes against. Never a named competitor. |
+| `foundingStory` · record `founding_story` | Proof for a founder piece only, in the record's own facts. Empty: no origin story in the brief. |
+| `mission` · record `mission` / `coreValues` · record `core_values` | Whether the brand has a right to speak on this topic. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice line and house style. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned words line and the hard filter on titles and headings. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "content brief", "audience": "<reader, if known>" }`. Its `do` and `dont` lines shape the brief, and only one a writer could break goes into Claims to check; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a product, number or claim a proof slot wanted, never fill it yourself; make it a placeholder and tell the user the record is missing it. A fact the user gave you stays in, used exactly and named as theirs. Its `linked_assets` are picture candidates. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any product proof** (an ingredient, a certification, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name from the record. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` and `subscription_terms` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means the brief makes no claim of that kind from the record. The notes' `review_themes_positive` and `review_themes_negative` feed the reader questions and the doubt a section answers, never a quote.

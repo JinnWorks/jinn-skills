@@ -115,14 +115,16 @@ Each call adds to the procedure above; none replaces a step, and the rows still 
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | The `brand` cell and the brand word in titles: the name shoppers know, not the legal one. |
-| `industryCategory` | Which title order in step 4 applies, and where the `product_type` path starts. |
-| `tribes[]` / `painPoints[]` | Which attribute a buyer searches on, so which one leads after the noun. A tribe's name never appears in a row. |
-| `positioningWedge` / `messagingPillars[]` | The angle of a description's first sentence; never a product fact and never pasted in as a line. |
-| `tonalAttributes[]` / `formattingConstraints` | The voice of descriptions. The platforms' rules (no capitals for emphasis, Meta's title case) win where the two disagree. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The `brand` cell and the brand word in titles: the name shoppers know, not the legal one. |
+| `industryCategory` · record `category` | Which title order in step 4 applies, and where the `product_type` path starts. |
+| `tribes[]` · record `customer_groups` / `painPoints[]` · record `pain_points` | Which attribute a buyer searches on, so which one leads after the noun. A tribe's name never appears in a row. |
+| `positioningWedge` · record `positioning` / `messagingPillars[]` · record `message_pillars` | The angle of a description's first sentence; never a product fact and never pasted in as a line. |
+| `tonalAttributes[]` · record `tone` / `formattingConstraints` · record `writing_rules` | The voice of descriptions. The platforms' rules (no capitals for emphasis, Meta's title case) win where the two disagree. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "product feed rows", "audience": "shoppers on Google Shopping and Meta" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` go to the `missing` cells or the confirm list, never filled yourself. When its advice disagrees with this skill's rules on facts, identifiers, limits or claims, this skill's rules win, noted in one line of the confirm list.
 4. **Before any row** — `get_brand_products({ slug })` (Brand plan and up, when listed). Read every product: each one's name, variants, price and page address give a row per variant for the whole range. `price_single_unit` is the price, worded as given and written as number and currency; `heroIngredients` and `ingredientsContents` back what a description and its highlights say is in it; `certificationsClaims` is the only record source for a claim. A product whose entry holds only its name, variants and price still gets its full row: the title from its name and variant, a short true description (or one from its page, opened), and the one or two facts to confirm named in `missing`. The record holds no barcodes, stock or image addresses, and a record ID is never the feed's `id`: that comes from the store.

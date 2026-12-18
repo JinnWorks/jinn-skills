@@ -101,15 +101,17 @@ Each call adds to the procedure above; none replaces a step, and the program sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `industryCategory` | Consumable, subscription or one-off: the ask moment and the reward type. A health or regulated category tightens the claims check. |
-| `tribes[]` / `demographicSpectrum` | Who tells whom (gift buyers, parents, teams) and the moment of use the share message names. A tribe's name never appears in copy. |
-| `positioningWedge` | The one reason to try on the friend's page. Never pasted in as a headline. |
-| `painPoints` | The doubt the friend's page answers in one line. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice of the pages and emails, casing and emoji; the share message stays plainer, in a customer's voice. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `messagingPillars[]` / `mission` | Background for the refer page's one line. Never the opening line. |
+| `industryCategory` · record `category` | Consumable, subscription or one-off: the ask moment and the reward type. A health or regulated category tightens the claims check. |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who tells whom (gift buyers, parents, teams) and the moment of use the share message names. A tribe's name never appears in copy. |
+| `positioningWedge` · record `positioning` | The one reason to try on the friend's page. Never pasted in as a headline. |
+| `painPoints` · record `pain_points` | The doubt the friend's page answers in one line. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice of the pages and emails, casing and emoji; the share message stays plainer, in a customer's voice. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `messagingPillars[]` · record `message_pillars` / `mission` · record `mission` | Background for the refer page's one line. Never the opening line. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "referral program", "audience": "<customers, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: a gap is never filled yourself; it becomes a working default or a placeholder. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before sizing a reward or making any product claim** — `get_brand_products({ slug })` (Brand plan and up, when listed). The notes' `price_single_unit` sets the typical order, the reward and the minimum, worded as given; `subscription_terms` decide whether the reward is a free box or credit. `heroIngredients` and `ingredientsContents` back the friend's page sentence; `certificationsClaims` is the only record source for a benefit or result claim, and a null field means no claim of that kind. `review_themes_positive` choose the share message's reason, never as a quote.

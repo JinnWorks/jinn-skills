@@ -90,16 +90,18 @@ Each call adds to the procedure above; none replaces a step, and the answers sti
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `brandName` / `officialName` | How the brand and products are named in every answer and sign-off. |
-| `industryCategory` | Which FAQ groups apply and which questions are high harm (food and supplements: allergens and health; skincare: skin; software: security and data). |
-| `tribes[]` / `demographicSpectrum` | Who is asking: reading level, and whether the business-buyer groups apply. |
-| `painPoints` | The worries behind the questions, so which ones an FAQ must cover. |
-| `positioningWedge` | The honest core of a "how are you different" answer. A fact to stand behind, never pasted in as the answer. |
-| `tonalAttributes[]` | How the answers sound, kept calm and plain for support. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
-| `slangPolicy` / `formattingConstraints` | Casing, emoji and sign-off. These override the defaults above. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | How the brand and products are named in every answer and sign-off. |
+| `industryCategory` · record `category` | Which FAQ groups apply and which questions are high harm (food and supplements: allergens and health; skincare: skin; software: security and data). |
+| `tribes[]` · record `customer_groups` / `demographicSpectrum` · record `demographic_spectrum` | Who is asking: reading level, and whether the business-buyer groups apply. |
+| `painPoints` · record `pain_points` | The worries behind the questions, so which ones an FAQ must cover. |
+| `positioningWedge` · record `positioning` | The honest core of a "how are you different" answer. A fact to stand behind, never pasted in as the answer. |
+| `tonalAttributes[]` · record `tone` | How the answers sound, kept calm and plain for support. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
+| `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | Casing, emoji and sign-off. These override the defaults above. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "product answers", "audience": "<who is asking, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: sort each by step 3, never fill it yourself. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product answer** — `get_brand_products({ slug })` (Brand plan and up, when listed). Read every product, not the first few. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in it (say which one you used: a main-ingredients list is not a full list), the notes' `price_single_unit` and `subscription_terms` for price, subscription and the shipping terms they state, in their exact scope, and `certificationsClaims` as the only record source for a certification, benefit or result. A null field means no answer makes a claim of that kind from the record. Returns, replacements and refunds come only from the user or a stated term.

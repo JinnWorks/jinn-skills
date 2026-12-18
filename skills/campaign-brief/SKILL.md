@@ -93,16 +93,18 @@ Each call adds to the procedure above; none replaces a step, and the brief still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tribes[]` | The audience. Several tribes: pick one for this campaign and say why, or say where it should split. |
-| `painPoints` | The pain the brief leads with: the sharpest one the product answers. |
-| `messagingPillars[]` | Which pillar the message stands on. The message says something new on top of it, never the pillar's words. |
-| `positioningWedge` | The edge behind "Why believe it" and the line on what is different. |
-| `brandEnemy` | What the audience believes or does now, for the shift. Never a named competitor. |
-| `mission` / `coreValues` | A check that the objective serves the brand, and the right to a seasonal moment. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The hooks' voice, casing and emoji, and the voice line in Must-haves. |
-| `bannedWords[]` / `safeWords[]` | Must-haves, and the hard filter on the message and hooks. |
+| `tribes[]` · record `customer_groups` | The audience. Several tribes: pick one for this campaign and say why, or say where it should split. |
+| `painPoints` · record `pain_points` | The pain the brief leads with: the sharpest one the product answers. |
+| `messagingPillars[]` · record `message_pillars` | Which pillar the message stands on. The message says something new on top of it, never the pillar's words. |
+| `positioningWedge` · record `positioning` | The edge behind "Why believe it" and the line on what is different. |
+| `brandEnemy` · record `stands_against` | What the audience believes or does now, for the shift. Never a named competitor. |
+| `mission` · record `mission` / `coreValues` · record `core_values` | A check that the objective serves the brand, and the right to a seasonal moment. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The hooks' voice, casing and emoji, and the voice line in Must-haves. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | Must-haves, and the hard filter on the message and hooks. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "campaign brief", "audience": "<audience, if known>" }`. Its `do` and `dont` lines go into Must-haves; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` are what the record does not know: when a gap is a product, number, offer or claim the brief wanted, never fill it yourself; make it a placeholder and tell the user the record is missing it. A fact the user gave you stays in, used exactly and named as theirs. Its `linked_assets` are reference picture candidates. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the hand-over note in one line, outside its line limit.
 4. **Before any product claim** in "Why believe it" or a hook (an ingredient, a certification, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). Take the exact product name from the record. Each field backs only its own kind of fact: `heroIngredients` and `ingredientsContents` for what is in the product, the notes' `price_single_unit` and `subscription_terms` for price, and `certificationsClaims` as the only record source for a certification, benefit or result claim. A null field means the brief makes no claim of that kind from the record. The notes' `review_themes_positive` and `review_themes_negative` choose the proof and the doubt to answer, never as a quote.

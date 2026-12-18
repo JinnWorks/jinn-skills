@@ -102,14 +102,16 @@ Each call adds to the procedure above; none replaces a step, and the kit still s
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `foundingStory` / `mission` | "Why we are making it" and "who we are", only as far as the text says. |
-| `brandName` / `officialName` | The creator name on the page; the official name where the platform asks. |
-| `tribes[]` / `painPoints[]` | The moment the page opens on and who the launch note goes to. A tribe's name never appears in copy. |
-| `positioningWedge` / `brandEnemy` | What the product does better, said as the user's claim, never as tested fact. |
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The voice of every piece. These override the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the words to reach for. |
+| `foundingStory` · record `founding_story` / `mission` · record `mission` | "Why we are making it" and "who we are", only as far as the text says. |
+| `brandName` / `officialName` (absent on the new record: use `brandName`) | The creator name on the page; the official name where the platform asks. |
+| `tribes[]` · record `customer_groups` / `painPoints[]` · record `pain_points` | The moment the page opens on and who the launch note goes to. A tribe's name never appears in copy. |
+| `positioningWedge` · record `positioning` / `brandEnemy` · record `stands_against` | What the product does better, said as the user's claim, never as tested fact. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The voice of every piece. These override the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the words to reach for. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "crowdfunding campaign", "audience": "backers" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on, so keep that wording. Its `unknowns` and `coverage.gaps` become working defaults or placeholders, never filled yourself. When its advice disagrees with this skill's rules on facts, costs or claims, this skill's rules win, noted in one line of the check list.
 4. **Before any product or bundle line** — `get_brand_products({ slug })` (Brand plan and up, when listed). The new product is usually not on the record: say so and take its facts from the user. Existing products give the bundle tier: names and `price_single_unit` as given, `bundle_opportunities` for what goes together; `certificationsClaims` is the only record source for a claim; `review_themes_positive` say what backers who know the brand value, never as a quote. Costs are not in the record.

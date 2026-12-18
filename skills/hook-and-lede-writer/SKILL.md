@@ -106,15 +106,17 @@ Each call adds to the procedure above; none replaces a step, and the pairs still
 1. `get_token_context` → a slug from `brand_slugs` and the `tier`. (Fails → see **When a call fails**.)
 2. `get_brand_dna_public` with `{ "slug": "<slug>" }` → the bounded projection, on any token including demo:
 
+On a brand on Jinn's new record the answer holds `record.fields`, each with a `key` and its `entries`; read each row below by its record key, and each entry's `take` as the value. Other brands answer with the older field names. A field with no entries is unknown: leave its slot marked, never fill it.
+
 | Projection field | Decides |
 |------------------|---------|
-| `tonalAttributes[]` / `slangPolicy` / `formattingConstraints` | The register, casing and emoji of every pair, over the defaults above. |
-| `bannedWords[]` / `safeWords[]` | The banned-words check (hard filter) and the brand's own words to reach for. |
-| `painPoints` / `tribes[]` | The reader's real belief and worry, which the pick meets head on. |
-| `brandEnemy` | What the Enemy way in names. Never a named competitor. |
-| `positioningWedge` | The argument behind a Contrarian hook; never the hook itself. |
-| `foundingStory` | The only record source for a brand Story open or Confession. Empty: neither tells a brand story. |
-| `messagingPillars[]` | Which answer an opening can stand on. Never pasted in as a hook, never proof of a number. |
+| `tonalAttributes[]` · record `tone` / `slangPolicy` · record `slang_policy` / `formattingConstraints` · record `writing_rules` | The register, casing and emoji of every pair, over the defaults above. |
+| `bannedWords[]` · record `words_to_avoid` / `safeWords[]` · record `words_to_use` | The banned-words check (hard filter) and the brand's own words to reach for. |
+| `painPoints` · record `pain_points` / `tribes[]` · record `customer_groups` | The reader's real belief and worry, which the pick meets head on. |
+| `brandEnemy` · record `stands_against` | What the Enemy way in names. Never a named competitor. |
+| `positioningWedge` · record `positioning` | The argument behind a Contrarian hook; never the hook itself. |
+| `foundingStory` · record `founding_story` | The only record source for a brand Story open or Confession. Empty: neither tells a brand story. |
+| `messagingPillars[]` · record `message_pillars` | Which answer an opening can stand on. Never pasted in as a hook, never proof of a number. |
 
 3. **`brief_task`** (Connected and up, when listed) — one call per request: `{ "slug", "task": "<the ask in plain words>", "format": "<format> opening", "audience": "<reader, if known>" }`. Its `do` and `dont` lines become rules; its `guidance` lines quote the record text they rest on. Its `unknowns` and `coverage.gaps` are what the record does not know: never fill a gap yourself. A fact the user gave stays in, used exactly. When `brief_task`'s advice disagrees with this skill's rules on facts, claims, prices, quotes or proof, this skill's rules win, and the disagreement goes in the check list in one line, outside its line limit.
 4. **Before any product claim** (an ingredient, a certification, a price, a result) — `get_brand_products({ slug })` (Brand plan and up, when listed). `heroIngredients` and `ingredientsContents` back what is in the product, the notes' `price_single_unit` backs price, and `certificationsClaims` is the only record source for a benefit or result claim; whether a product is limited, seasonal or on sale can sit in its notes. A null field means no claim of that kind.
