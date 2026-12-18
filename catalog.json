@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 117,
+  "count": 121,
   "skills": [
     {
       "name": "ad-copy-variants",
@@ -193,6 +193,11 @@
       "category": "social-and-content"
     },
     {
+      "name": "corporate-gifting-program",
+      "description": "Set up bulk gift orders for companies that want your products as client or staff gifts: gift options built from your real products, quantity price tiers worked from your shelf prices with the sum shown so you can check each tier against your cost, the custom note card, the packaging options, order-by dates counted back from the day the gifts must arrive, delivery to one office or to many addresses, and payment and change terms. You get the terms on one screen, the price sheet, the order-by calendar, the order form an office fills in, the corporate gifts page for your site, the email to offices, note-card wording, the reply to 'do you do bulk orders?' and a worked quote for one enquiry. For Christmas, year-end, thank-yous and new-starter gifts. For shops that resell your products, use wholesale-program-kit. For a Christmas sale to the public, use seasonal-sale-kit. For cold emails to companies that have not asked, use outbound-message-writer. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
+    },
+    {
       "name": "creative-contrast-qa",
       "description": "Check whether the words on one finished ad, pin, story, Reel or carousel can actually be read: text over a face or the product, contrast worked out from real colours, copy hidden under the platform's own buttons and bars, type shrunk too small or cut, and on-image words that are misspelt or were never approved. Returns a pass, flag or fail verdict with one exact fix per problem. Use before a creative runs, not to judge its idea or its voice. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "ads-and-creative"
@@ -373,6 +378,11 @@
       "category": "partners-and-programs"
     },
     {
+      "name": "packaging-copy-kit",
+      "description": "Write the words printed on a pack: a box, carton, pouch or sleeve, or the label on a can, bottle, jar or tube. You get the finished copy panel by panel (front, back, sides, top or flap, and the legal block), the list of what the label must carry for your product type, with the official page behind each line for US food, cosmetics and supplement claims and for EU food, and who to ask anywhere else, a check of every claim on the pack (keep, reword or cut, with the line to print instead), and the brief your designer and printer work from, with a schedule worked back from your date when you give one. Covers a new pack, a new flavour, scent or shade in a range, a rewrite, a new market, and 'can we print this line?'. For online store and marketplace listings, use product-listing-writer. For a standing sheet of what the brand may claim anywhere, use claims-registry. For how the pack looks, use brand-story. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "store-and-product-pages"
+    },
+    {
       "name": "pin-brief-generator",
       "description": "Turn a product or URL into a batch of Pinterest-shaped pin briefs — 2:3 format, layout role, overlay text, Pinterest-native copy per pin. Not `swipe-brief-builder` (format-agnostic brief); not `ad-copy-variants` (platform ad copy); not `content-atomizer` (long-form repurposing). Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "ads-and-creative"
@@ -478,6 +488,11 @@
       "category": "partners-and-programs"
     },
     {
+      "name": "sampling-program-kit",
+      "description": "Run a sampling program that turns samples into sales, for a product you already sell: who gets samples and how many, what one sample really costs you, how many samples one sale has to pay for, and a keep-or-stop line fixed before the first one goes out. You get the plan on one screen with the sum worked from your own prices, the sample card with its offer and its QR or code, one code per place you hand them out, the words to say at a tasting table, the follow-up messages, and the count sheet that shows what each place sold. Covers tasting and demo days at shops, markets and events, a sample slipped into every order, and samples posted to people who ask. For testing whether to make a product at all, use new-product-test-plan. For a prize draw, use giveaway-kit. For sending product to creators, use creator-brief-pack. For asking for reviews, use review-requests-and-replies. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "launches-and-promotions"
+    },
+    {
       "name": "seasonal-sale-kit",
       "description": "Plan a whole seasonal sale and get it ready to run: Black Friday, Christmas, Mother's Day, a summer or birthday sale. First the dated run, counted back from the sale and the last day to order for delivery, with every message written out (teaser, early access, launch, mid-sale, last chance, thank-you) for email, text, social and the site banner. Then the offer and its floor worked from your real prices, what is in and out, the site checklist, a day-before ready check and how the sale ends. For one brief a team builds a campaign from, use campaign-brief. For whether one discount pays, or a better offer, use offer-rebuild. For a month of content slots, use calendar-planner. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "launches-and-promotions"
@@ -561,6 +576,11 @@
       "name": "tracking-plan",
       "description": "Know which posts, emails, ads, creators and partners actually bring sales, and check your store is counting them. You get a link sheet with every link for your channels already tagged and one naming rule everyone follows (newsletters, creators, podcasts, affiliates and printed QR codes included), the store events to count from product view to purchase and refund, step-by-step set-up for Shopify or WooCommerce with Google and Meta, and a test purchase with what you should see in each tool, so you know the numbers are real before you trust them. For one creator's deal and its code, use creator-brief-pack. For reading the site for Google search, use site-seo-audit. For testing two message versions, use messaging-ab-tester. Sharpest when connected to Jinn's Brand DNA over MCP.",
       "category": "store-and-product-pages"
+    },
+    {
+      "name": "trade-show-kit",
+      "description": "Get ready for a trade show where shop buyers walk the aisles: the show special for orders written at your table, worked from your wholesale price with its cost to you and one end date; what to take, sized to the table; the banner line and the words to say, from the first question to the close, with a spoken answer for what buyers ask (price, margin, minimum, lead time, who else stocks it); one lead sheet that grades every buyer A, B or C in under a minute; the follow-up message for each grade with the day it sends; the invite to buyers you already know; and the show-day running order with who does what. Also sorts a pile of cards after a show. For gift, food, beauty and home brands taking a table or stand to win stockists. For wholesale prices, terms, the line sheet and the order form, use wholesale-program-kit. For the handout and leave-behind, use sales-collateral-set or one-pager-builder. For cold emails to buyers you have not met, use outbound-message-writer. Sharpest when connected to Jinn's Brand DNA over MCP.",
+      "category": "partners-and-programs"
     },
     {
       "name": "ugc-script-writer",
