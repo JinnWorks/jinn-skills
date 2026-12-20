@@ -1,0 +1,18 @@
+{
+  "name": "jinn-skills",
+  "owner": {
+    "name": "Jinn",
+    "url": "https://jinn.works"
+  },
+  "description": "Jinn's marketing skills and connector for Claude Code, as one plugin.",
+  "plugins": [
+    {
+      "name": "jinn",
+      "source": "./",
+      "description": "Every Jinn marketing skill plus the Jinn connector. Your assistant picks the matching skill for marketing work, and the connector brings in your brand's record once you sign in with Jinn.",
+      "author": {
+        "name": "Jinn"
+      }
+    }
+  ]
+}
