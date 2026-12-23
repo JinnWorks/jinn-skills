@@ -34,7 +34,7 @@ Never invent a number, customer, quote, result, price, offer, date or history. F
 | A marketplace listing set (Amazon, Etsy, Shopify or another store) | The main image to that platform's rules, then about six more: detail, scale against a known object, in use, what comes in the box, the label or back, the variants side by side. |
 | A lifestyle or campaign shoot with people | 4 to 6 setups, plus the cast section: who, wardrobe pieces and colours, and what they are doing. |
 | The founder shooting on a phone | Few setups, one light source (a window), a white card to fill shadows, a plain backdrop, the phone on a stand. Every shot doable at a kitchen table. |
-| An AI image shoot | The same brief, plus a one-line prompt per shot built from the locked look. The product comes from a real photo of it, never drawn by the tool. |
+| An AI image shoot | The same brief, plus a prompt per shot built from the locked look and the brand's own photos (step 4). The product comes from a real photo of it, never drawn by the tool. |
 | Only a shot list, or only the light and mood | That part, finished, with the locked look in one line above it. |
 | A 360 spin or short product clips | Working figure: 24 or 36 frames at equal turns on a turntable, light and camera locked. Clips go to `storyboard-from-dna`. |
 | No channels named | Choose from where the brand sells and say which and why. |
@@ -72,7 +72,13 @@ Social shapes (4:5 and 1:1 feed, 9:16 stories) are working figures; check the pl
 
 **Delivery specs:** file type, size, colour profile, shapes per shot, file names (product, shot number, shape), how many edited finals, what retouching may fix (dust, stray threads, colour matched to the real product) and what it may never change (shape, colour, size, flaws), usage (the channels from the ask always written in; only term and territory may be left to agree, naming who settles them) and the due date.
 
-**AI render:** image models garble text and labels, so no words or logos go in a prompt; the real pack is placed in from a photo. A generated picture is setting and mood only.
+**AI render:** image models garble text and labels, so no words or logos go in a prompt; the real pack is placed in from a photo. A generated picture is setting and mood only. When the brand has photos of its own, they set the standard the new ones have to meet:
+
+- **Start from the brand's own photography.** Before any prompt, look at three to six of its real photos (not graphics with text on them, not pictures that were themselves generated) and write what they share into the locked look: the light and how hard its shadows are, the colour, the distance and angle, how tidy the scene is, how people are caught. Plain pack shots show the product, not a style; when that is all there is, say so and lock the look from the facts. No photos given: say which kind to send.
+- **Give the image tool two of them with every prompt,** one for the light and finish, one for the product or the setting, named on that shot's row. Never one that shows a recognisable person's face: a stranger's likeness is not yours to copy.
+- **Write each prompt as a photographer's job, then the scene:** the kind of photograph and who it is for, lens and distance, the light from the locked look, one action, the named objects, then real surfaces (skin with its lines, creased cloth, uneven browning). Tidy but placed by hand. Asking for "candid", "messy" or "imperfect" gets chaos, not realism.
+- **Give the product's size against something in the frame** ("about as long as two golf balls"), worked from its confirmed size. "Small" is not enough; the tool draws it too big.
+- **Compare before you deliver.** When you made the pictures, put each beside a real one at the same size. If you can tell which was generated, change one thing in the prompt and make it again. When someone else will make them, put this check in the brief. Never say a picture was compared when it was not.
 
 ### 5. Run the checks a model skips
 
